@@ -1,0 +1,490 @@
+[
+{
+"scene": "cold",
+"text": "Si alguna vez atraviesas una pared donde no deberías, puedes acabar aquí.",
+"say": "Si alguna vez atraviesas una pared donde no deberías, puedes acabar aquí.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "cold",
+"text": "Moqueta húmeda, papel pintado amarillo y el zumbido eterno de los fluorescentes. Este es el Nivel 0 de las Backrooms.",
+"say": "Moqueta húmeda, papel pintado amarillo, y el zumbido eterno de los fluorescentes. Este es el Nivel cero de las Backrooms.",
+"label": "NIVEL 0",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "cold2",
+"text": "Pero el Nivel 0 es solo el principio. Debajo hay cientos de niveles, y esta cinta baja por los cinco primeros.",
+"say": "Pero el Nivel cero es solo el principio. Debajo hay cientos de niveles, y esta cinta baja por los cinco primeros.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "title",
+"text": "Todo lo que vas a ver está sacado de la Backrooms Wiki. Y empieza un nivel más abajo.",
+"say": "Todo lo que vas a ver está sacado de la Backrooms Wiki. Y empieza un nivel más abajo.",
+"label": "BASADO EN LA BACKROOMS WIKI · CC BY-SA 3.0",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chapter:1",
+"text": "Nivel 1. La Zona Habitable.",
+"say": "Nivel uno. La Zona Habitable.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "enter",
+"text": "Se llega desde el Nivel 0. Los viajeros lo describen como una mezcla sin fin entre un aparcamiento subterráneo y un almacén abandonado.",
+"say": "Se llega desde el Nivel cero. Los viajeros lo describen como una mezcla sin fin, entre un aparcamiento subterráneo y un almacén abandonado.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "warehouse",
+"text": "Suelo y paredes de hormigón, pilares con las varillas de acero a la vista y kilómetros de espacio vacío.",
+"say": "Suelo y paredes de hormigón, pilares con las varillas de acero a la vista y kilómetros de espacio vacío.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "fog",
+"text": "Una niebla baja flota a ras de suelo sin que nadie sepa de dónde sale. Se condensa y deja charcos por todas partes.",
+"say": "Una niebla baja flota a ras de suelo sin que nadie sepa de dónde sale. Se condensa y deja charcos por todas partes.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "lights",
+"text": "Los fluorescentes de las paredes dan una luz débil. Pero aquí hay algo que casi ningún otro nivel tiene: agua y electricidad.",
+"say": "Los fluorescentes de las paredes dan una luz débil. Pero aquí hay algo que casi ningún otro nivel tiene: agua y electricidad.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "camp",
+"text": "Por eso es uno de los niveles más poblados. Hay bases, puestos de comercio… y hasta una cafetería.",
+"say": "Por eso es uno de los niveles más poblados. Hay bases, puestos de comercio… y hasta una cafetería.",
+"label": "M.E.G. BASE ALPHA · TRADER'S KEEP · TOM'S DINER",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "crate",
+"text": "Los suministros llegan en cajas que aparecen de la nada: comida, agua de almendras, pilas, medicinas…",
+"say": "Los suministros llegan en cajas que aparecen de la nada: comida, agua de almendras, pilas, medicinas…",
+"label": null,
+"fx": "hit",
+"speed": 0.93
+},
+{
+"scene": "odd",
+"text": "…o cosas sin ningún sentido: piezas de coche, ceras de colores, ratones vivos. Y desaparecen igual que llegaron.",
+"say": "O cosas sin ningún sentido: piezas de coche, ceras de colores, ratones vivos. Y desaparecen igual que llegaron.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "flicker",
+"text": "Pero lo más peligroso es el Parpadeo: de repente, todas las luces del nivel se apagan a la vez.",
+"say": "Pero lo más peligroso es el Parpadeo: de repente, todas las luces del nivel se apagan a la vez.",
+"label": "EL PARPADEO",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "flicker",
+"text": "Nadie sabe cuándo empieza ni cuánto va a durar. Y la oscuridad no es lo peor.",
+"say": "Nadie sabe cuándo empieza ni cuánto va a durar. Y la oscuridad no es lo peor.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "dark",
+"text": "Lo peor es lo que sale con ella. Durante el Parpadeo, las entidades salen a cazar.",
+"say": "Lo peor es lo que sale con ella. Durante el Parpadeo, las entidades salen a cazar.",
+"label": null,
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "dark2",
+"text": "Como los Dullers, figuras humanoides que vagan por los pasillos. Mira siempre a tu alrededor: al techo, al suelo… y detrás de ti.",
+"say": "Como los Dálers, figuras humanoides que vagan por los pasillos. Mira siempre a tu alrededor: al techo, al suelo... y detrás de ti.",
+"label": "ENTIDAD · DULLER",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "exit1",
+"text": "Si caminas lo bastante en una dirección, empiezan a aparecer tuberías y diales en las paredes. Sin darte cuenta, ya estás en el Nivel 2.",
+"say": "Si caminas lo bastante en una dirección, empiezan a aparecer tuberías y diales en las paredes. Sin darte cuenta, ya estás en el Nivel dos.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chapter:2",
+"text": "Nivel 2. Los Pasillos de Servicio Abandonados.",
+"say": "Nivel dos. Los Pasillos de Servicio Abandonados.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "tunnel",
+"text": "Túneles de mantenimiento estrechos, de hormigón gastado o ladrillo marrón y negro, que parecen no acabar nunca.",
+"say": "Túneles de mantenimiento estrechos, de hormigón gastado o ladrillo marrón y negro, que parecen no acabar nunca.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "turn",
+"text": "Pero siguen un patrón: giran en ángulos de 45 grados, y sus tramos miden múltiplos de unos cinco metros.",
+"say": "Pero siguen un patrón: giran en ángulos de cuarenta y cinco grados, y sus tramos miden múltiplos de unos cinco metros.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chalk",
+"text": "Las paredes parecen de tiza: si las tocas, te dejan polvo en la mano.",
+"say": "Las paredes parecen de tiza: si las tocas, te dejan polvo en la mano.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "machines",
+"text": "Hay máquinas que van del suelo al techo. Casi nunca funcionan, pero zumban en voz baja. Y tuberías gruesas que llevan líquidos, electricidad y gases.",
+"say": "Hay máquinas que van del suelo al techo. Casi nunca funcionan, pero zumban en voz baja. Y tuberías gruesas que llevan líquidos, electricidad y gases.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "series",
+"text": "La luz viene de fluorescentes conectados en serie: si se rompe una sola lámpara o un solo cable, toda la zona se queda a oscuras.",
+"say": "La luz viene de fluorescentes conectados en serie: si se rompe una sola lámpara o un solo cable, toda la zona se queda a oscuras.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "series2",
+"text": "Puede pasar por accidente, por sabotaje… o porque algo lo ha roto.",
+"say": "Puede pasar por accidente, por sabotaje... o porque algo lo ha roto.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "window",
+"text": "Al final de algunos pasillos hay ventanas. No te acerques: se consideran un peligro.",
+"say": "Al final de algunos pasillos hay ventanas. No te acerques: se consideran un peligro.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "doors",
+"text": "Y si ves puertas tapiadas y llenas de carteles, hazles caso. Llevan al Nivel 3. Los avisos te piden que vayas al 4.",
+"say": "Y si ves puertas tapiadas y llenas de carteles, hazles caso. Llevan al Nivel tres. Los avisos te piden que vayas al cuatro.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chapter:3",
+"text": "Nivel 3. La Estación Eléctrica.",
+"say": "Nivel tres. La Estación Eléctrica.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "station",
+"text": "Una vieja instalación eléctrica: paredes de ladrillo de colores que no encajan, suelos de hormigón llenos de polvo y fluorescentes débiles en el techo.",
+"say": "Una vieja instalación eléctrica: paredes de ladrillo de colores que no encajan, suelos de hormigón llenos de polvo y fluorescentes débiles en el techo.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "station",
+"text": "De fondo, un zumbido leve. Como el del Nivel 0.",
+"say": "De fondo, un zumbido leve. Como el del Nivel cero.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "wires",
+"text": "Hay cables, cajas y máquinas por todas partes, que zumban, chisporrotean y crujen. Algunas tuberías llevan un líquido negro.",
+"say": "Hay cables, cajas y máquinas por todas partes, que zumban, chisporrotean y crujen. Algunas tuberías llevan un líquido negro.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "narrow",
+"text": "Algunos pasillos miden apenas metro y medio de alto y 35 centímetros de ancho.",
+"say": "Algunos pasillos miden apenas metro y medio de alto, y treinta y cinco centímetros de ancho.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "bars",
+"text": "Y hay barrotes sin puerta que cortan el paso. Han probado motosierras, explosivos y ácido. Ni un arañazo.",
+"say": "Y hay barrotes sin puerta que cortan el paso. Han probado motosierras, explosivos y ácido. Ni un arañazo.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "brigade",
+"text": "Pero lo que hace temible al Nivel 3 son sus entidades. Son hiperinteligentes: tanto como un humano… o más.",
+"say": "Pero lo que hace temible al Nivel tres son sus entidades. Son hiperinteligentes: tanto como un humano... o más.",
+"label": null,
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "brigade2",
+"text": "Atacan en grupo, como brigadas militares, y conocen el nivel de memoria. Te empujan hacia un callejón sin salida… y allí te esperan.",
+"say": "Atacan en grupo, como brigadas militares, y conocen el nivel de memoria. Te empujan hacia un callejón sin salida... y allí te esperan.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "moths",
+"text": "Hay grabaciones de un enjambre de polillas de la muerte intentando entrar en la Base Gamma, el refugio de los exploradores del M.E.G.",
+"say": "Hay grabaciones de un enjambre de polillas de la muerte intentando entrar en la Base Gamma, el refugio de los exploradores del Meg.",
+"label": "DEATHMOTHS · BASE GAMMA",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "elevator",
+"text": "Casi nadie viene aquí a propósito. La salida más buscada son los ascensores: te llevan al Nivel 4 o al 5, al azar.",
+"say": "Casi nadie viene aquí a propósito. La salida más buscada son los ascensores: te llevan al Nivel cuatro o al cinco, al azar.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chapter:4",
+"text": "Nivel 4. La Oficina Abandonada.",
+"say": "Nivel cuatro. La Oficina Abandonada.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "office",
+"text": "Después del Nivel 3, esto es un respiro: un edificio de oficinas vacío, casi sin muebles.",
+"say": "Después del Nivel tres, esto es un respiro: un edificio de oficinas vacío, casi sin muebles.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "windows",
+"text": "Hay ventanas, pero casi todas están tapadas de negro.",
+"say": "Hay ventanas, pero casi todas están tapadas de negro.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "trap",
+"text": "Las que no lo están son trampas. Evítalas a toda costa.",
+"say": "Las que no lo están son trampas. Evítalas a toda costa.",
+"label": null,
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "cooler",
+"text": "Casi no hay entidades: solo se han visto Hounds y Dullers. Por eso es el mejor sitio para encontrar a otras personas.",
+"say": "Casi no hay entidades: solo se han visto Jáunds y Dálers. Por eso es el mejor sitio para encontrar a otras personas.",
+"label": "ENTIDADES · HOUNDS · DULLERS",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "cooler2",
+"text": "Hay fuentes, dispensadores y máquinas expendedoras con agua de almendras. Llévate toda la que puedas: la vas a necesitar en el Nivel 5.",
+"say": "Hay fuentes, dispensadores y máquinas expendedoras con agua de almendras. Llévate toda la que puedas: la vas a necesitar en el Nivel cinco.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "stairs",
+"text": "Las salidas son escaleras de oficina o ascensores. Pero si las pierdes de vista, pueden desaparecer.",
+"say": "Las salidas son escaleras de oficina o ascensores. Pero si las pierdes de vista, pueden desaparecer.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "stairs2",
+"text": "Y si encuentras una escalera antigua, de las de antes… síguela.",
+"say": "Y si encuentras una escalera antigua, de las de antes... síguela.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chapter:5",
+"text": "Nivel 5. El Hotel del Terror.",
+"say": "Nivel cinco. El Hotel del Terror.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "hotel",
+"text": "Un hotel infinito que parece construido en los años treinta, con muebles de los años veinte.",
+"say": "Un hotel infinito que parece construido en los años treinta, con muebles de los años veinte.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "hotel",
+"text": "Está impecable, casi sin polvo. Parece limpiarse solo: las manchas desaparecen a los pocos minutos.",
+"say": "Está impecable, casi sin polvo. Parece limpiarse solo: las manchas desaparecen a los pocos minutos.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "jazz",
+"text": "Por los pasillos suena jazz suave desde tocadiscos antiguos. Nadie sabe cómo, y la música cambia al azar.",
+"say": "Por los pasillos suena jazz suave desde tocadiscos antiguos. Nadie sabe cómo, y la música cambia al azar.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "hall5",
+"text": "Es el Gran Salón: papel pintado rojo caoba con adornos dorados, suelos de nogal, mármol o moqueta, sofás, estanterías y candelabros antiguos.",
+"say": "Es el Gran Salón: papel pintado rojo caoba con adornos dorados, suelos de nogal, mármol o moqueta, sofás, estanterías y candelabros antiguos.",
+"label": "THE MAIN HALL",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "doors5",
+"text": "Cada puerta tiene una placa dorada con un número al azar. Unas están cerradas con llave. Otras… se abren solas.",
+"say": "Cada puerta tiene una placa dorada con un número al azar. Unas están cerradas con llave. Otras... se abren solas.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "paint",
+"text": "Se oye una fiesta al otro lado de la pared, y susurros a tu espalda. Hay quien siente que le tocan el hombro estando solo. Y los cuadros… parecen mirarte.",
+"say": "Se oye una fiesta al otro lado de la pared, y susurros a tu espalda. Hay quien siente que le tocan el hombro estando solo. Y los cuadros... parecen mirarte.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "beverly",
+"text": "Algunas puertas llevan a la Sala Beverly, el salón de baile eterno. Hay puertas en las paredes, en el suelo y en el techo. Un viajero contó cientos.",
+"say": "Algunas puertas llevan a la Sala Béverli, el salón de baile eterno. Hay puertas en las paredes, en el suelo y en el techo. Un viajero contó cientos.",
+"label": "THE BEVERLY ROOM",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "mahjong",
+"text": "En el centro, bajo una lámpara de araña, hay una mesa con bebidas y una partida de mahjong sin terminar. Nadie ha podido acabarla: algo te obliga a alejarte.",
+"say": "En el centro, bajo una lámpara de araña, hay una mesa con bebidas, y una partida de mayong sin terminar. Nadie ha podido acabarla: algo te obliga a alejarte.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "boiler",
+"text": "Otras llevan a la Sala de Calderas: maquinaria antigua y tuberías que transportan agua de almendras y gotean por la presión.",
+"say": "Otras llevan a la Sala de Calderas: maquinaria antigua y tuberías que transportan agua de almendras y gotean por la presión.",
+"label": "THE BOILER ROOM",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "boiler",
+"text": "Hace calor, y todo está seco a pesar del vapor. Y desde los hornos llegan susurros.",
+"say": "Hace calor, y todo está seco a pesar del vapor. Y desde los hornos llegan susurros.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "moths5",
+"text": "Casi no hay entidades. Salvo las polillas de la muerte, que han anidado por todo el nivel.",
+"say": "Casi no hay entidades. Salvo las polillas de la muerte, que han anidado por todo el nivel.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "lobby",
+"text": "Y hay quien habla de una cuarta sala: el Vestíbulo. Nadie sabe cómo se entra. Los que han estado solo dicen: «No deberías saberlo».",
+"say": "Y hay quien habla de una cuarta sala: el Vestíbulo. Nadie sabe cómo se entra. Los que han estado, solo dicen: no deberías saberlo.",
+"label": null,
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "lobby2",
+"text": "Lo olvidan todo en pocas semanas. Así que puede que tú ya hayas estado allí… y no lo recuerdes.",
+"say": "Lo olvidan todo en pocas semanas. Así que puede que tú ya hayas estado allí... y no lo recuerdes.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "deeper",
+"text": "Si te adentras en la Sala de Calderas, llegarás al Nivel 6. Pero no se recomienda: el calor es extremo.",
+"say": "Si te adentras en la Sala de Calderas, llegarás al Nivel seis. Pero no se recomienda: el calor es extremo.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "outro",
+"text": "Fin de la cinta. Si quieres que bajemos al Nivel 6, déjalo en los comentarios.",
+"say": "Fin de la cinta. Si quieres que bajemos al Nivel seis, déjalo en los comentarios.",
+"label": null,
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "credits",
+"text": "Gracias a los autores de la Backrooms Wiki. Tienes los créditos en pantalla y en la descripción.",
+"say": "Gracias a los autores de la Backrooms Wiki. Tienes los créditos en pantalla y en la descripción.",
+"label": null,
+"fx": "",
+"speed": 0.93
+}
+]
