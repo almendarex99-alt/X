@@ -1,0 +1,82 @@
+[
+{
+"scene": "enter",
+"text": "Este es el primer lugar de las Backrooms donde se puede vivir. Y aun así, nadie quiere quedarse.",
+"cap1": "NIVEL 1",
+"cap2": "ZONA *HABITABLE*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "warehouse",
+"text": "Un almacén enorme, con suelo y paredes de hormigón, y varillas de acero a la vista.",
+"cap1": "HORMIGÓN",
+"cap2": "Y *ACERO*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "fog",
+"text": "Una niebla baja flota a ras de suelo, sin que se sepa de dónde sale. Se condensa, y deja charcos donde no debería haberlos.",
+"cap1": "NIEBLA",
+"cap2": "*SIN ORIGEN*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "lights",
+"text": "Hay fluorescentes débiles en las paredes. Y aquí sí hay agua y electricidad. Por eso se puede sobrevivir.",
+"cap1": "AGUA Y",
+"cap2": "*ELECTRICIDAD*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "crate",
+"text": "A veces, de la nada, aparecen cajas de suministros: comida, agua de almendras, pilas, medicinas...",
+"cap1": "CAJAS DE",
+"cap2": "*SUMINISTROS*",
+"fx": "hit",
+"speed": 0.93
+},
+{
+"scene": "odd",
+"text": "...y cosas sin sentido: piezas de coche, ceras de colores, ratones vivos. Y desaparecen igual que llegaron.",
+"cap1": "RATONES",
+"cap2": "*VIVOS*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "flicker",
+"text": "Pero las luces parpadean, y se apagan sin avisar.",
+"cap1": "LAS LUCES",
+"cap2": "*PARPADEAN*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "dark",
+"text": "Cuando se apagan, los suministros pueden desaparecer... y aparecen entidades hostiles.",
+"cap1": "Y APARECEN",
+"cap2": "*ENTIDADES*",
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "rule",
+"text": "Si llegas aquí: guarda agua, guarda pilas... y cuando parpadeen, no te quedes a oscuras.",
+"cap1": "CUANDO PARPADEEN",
+"cap2": "NO TE QUEDES *A OSCURAS*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "end",
+"text": "Basado en la wiki de las Backrooms, con licencia Creative Commons. ¿Quieres el Nivel dos? Coméntalo.",
+"cap1": "¿QUIERES EL",
+"cap2": "*NIVEL 2*?",
+"fx": "",
+"speed": 0.93
+}
+]
