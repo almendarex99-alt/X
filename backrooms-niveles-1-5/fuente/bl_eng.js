@@ -30,9 +30,37 @@ function drawWorld(g,K,Q,env){const items=[];
     if(q.grad&&it.all){const p0=K.P(...q.p[0]),p1=K.P(...q.p[1]);if(p0&&p1){const gr=g.createLinearGradient(p1[0],p1[1],p0[0],p0[1]);gr.addColorStop(0,`rgb(${r*.7|0},${gg*.7|0},${bb*.7|0})`);gr.addColorStop(.3,`rgb(${Math.min(255,r*1.5)|0},${Math.min(255,gg*1.5)|0},${Math.min(255,bb*1.5)|0})`);gr.addColorStop(1,`rgb(${r*.35|0},${gg*.35|0},${bb*.35|0})`);g.fillStyle=gr}else g.fillStyle=`rgb(${r|0},${gg|0},${bb|0})`}
     else g.fillStyle=`rgb(${clamp(r,0,255)|0},${clamp(gg,0,255)|0},${clamp(bb,0,255)|0})`;
     if(q.a!=null){g.globalAlpha=q.a;g.fill();g.globalAlpha=1}else g.fill();
-    if(q.f)q.f(g,K,it,q,env)}}
+    if(q.f){CUR={it,env};q.f(g,K,it,q,env);CUR=null}}}
 // dibuja un diseño 2D (dw×dh) sobre un cuadrilátero proyectado (A arriba-izq, B arriba-der, D abajo-izq)
 function onQuad(g,A,B,D,dw,dh,fn){g.save();g.transform((B[0]-A[0])/dw,(B[1]-A[1])/dw,(D[0]-A[0])/dh,(D[1]-A[1])/dh,A[0],A[1]);fn(g);g.restore()}
+// ---------- texturas con perspectiva real ----------
+// El dibujo 2D (dw×dh) se pinta en una textura y se proyecta sobre el rectángulo 3D P=[arriba-izq, arriba-der, abajo-izq, abajo-der]
+// subdividiéndolo en una malla: cada celda se proyecta en 3D, así puertas, cuadros y carteles siguen el ángulo de la cámara.
+const TEX=mk(1280,1600),tx=TEX.getContext('2d');let CUR=null;
+const faceW=(S,u,s0,s1,y0,y1)=>{const l=u<0,a=l?s0:s1,b=l?s1:s0;return [wp(S,u,y1,a),wp(S,u,y1,b),wp(S,u,y0,a),wp(S,u,y0,b)]};
+const tq4=(A,B,D)=>[A,B,D,[B[0]+D[0]-A[0],B[1]+D[1]-A[1],B[2]+D[2]-A[2]]];
+function texTri(g,s0,s1,s2,t0,t1,t2,tw,th){const den=(t1[0]-t0[0])*(t2[1]-t0[1])-(t2[0]-t0[0])*(t1[1]-t0[1]);if(Math.abs(den)<1e-9)return;
+  const a=((s1[0]-s0[0])*(t2[1]-t0[1])-(s2[0]-s0[0])*(t1[1]-t0[1]))/den,c=((s2[0]-s0[0])*(t1[0]-t0[0])-(s1[0]-s0[0])*(t2[0]-t0[0]))/den,
+    b=((s1[1]-s0[1])*(t2[1]-t0[1])-(s2[1]-s0[1])*(t1[1]-t0[1]))/den,d=((s2[1]-s0[1])*(t1[0]-t0[0])-(s1[1]-s0[1])*(t2[0]-t0[0]))/den,e=s0[0]-a*t0[0]-c*t0[1],f=s0[1]-b*t0[0]-d*t0[1];
+  const cx=(s0[0]+s1[0]+s2[0])/3,cy=(s0[1]+s1[1]+s2[1])/3,ex=p=>{const dx=p[0]-cx,dy=p[1]-cy,l=Math.hypot(dx,dy)||1;return [p[0]+dx/l*.8,p[1]+dy/l*.8]};
+  const q0=ex(s0),q1=ex(s1),q2=ex(s2);g.save();g.beginPath();g.moveTo(q0[0],q0[1]);g.lineTo(q1[0],q1[1]);g.lineTo(q2[0],q2[1]);g.closePath();g.clip();g.transform(a,b,c,d,e,f);
+  const sx=Math.max(0,Math.floor(Math.min(t0[0],t1[0],t2[0]))-1),sy=Math.max(0,Math.floor(Math.min(t0[1],t1[1],t2[1]))-1),sw=Math.min(tw,Math.ceil(Math.max(t0[0],t1[0],t2[0]))+1)-sx,sh=Math.min(th,Math.ceil(Math.max(t0[1],t1[1],t2[1]))+1)-sy;
+  if(sw>0&&sh>0)g.drawImage(TEX,sx,sy,sw,sh,sx,sy,sw,sh);g.restore()}
+function texQuad(g,K,P,dw,dh,fn,sh){const c=P.map(p=>K.P(p[0],p[1],p[2]));const vis=c.filter(Boolean);
+  const full=vis.length===4;let ex,ey,zr=1;
+  if(full){ex=Math.max(Math.hypot(c[1][0]-c[0][0],c[1][1]-c[0][1]),Math.hypot(c[3][0]-c[2][0],c[3][1]-c[2][1]));ey=Math.max(Math.hypot(c[2][0]-c[0][0],c[2][1]-c[0][1]),Math.hypot(c[3][0]-c[1][0],c[3][1]-c[1][1]));
+    const zs=c.map(p=>p[2]);zr=Math.max(...zs)/Math.min(...zs);if(c.every(p=>p[0]<-20)||c.every(p=>p[0]>W+20)||c.every(p=>p[1]<-20)||c.every(p=>p[1]>H+20))return}
+  else{const ww=Math.hypot(P[1][0]-P[0][0],P[1][1]-P[0][1],P[1][2]-P[0][2]),hh=Math.hypot(P[2][0]-P[0][0],P[2][1]-P[0][1],P[2][2]-P[0][2]);const zm=Math.max(.3,Math.min(...vis.map(p=>p[2]),9));ex=K.F*ww/zm;ey=K.F*hh/zm}
+  if(ex<1.5&&ey<1.5)return;const tw=Math.max(8,Math.min(1280,Math.ceil(ex*1.05))),th=Math.max(8,Math.min(1600,Math.ceil(ey*1.05)));
+  tx.setTransform(1,0,0,1,0,0);tx.globalCompositeOperation='source-over';tx.globalAlpha=1;tx.clearRect(0,0,tw+4,th+4);tx.save();tx.beginPath();tx.rect(0,0,tw,th);tx.clip();tx.scale(tw/dw,th/dh);fn(tx);tx.restore();
+  const s=sh===false?null:(sh||(CUR&&!CUR.it.q.e?{L:CUR.it.L,fk:CUR.it.fk,fc:CUR.env.fogC||[0,0,0]}:null));
+  if(s){tx.globalCompositeOperation='source-atop';const dk=clamp(1-s.L,0,.9);if(dk>0){tx.fillStyle=`rgba(0,0,0,${dk})`;tx.fillRect(0,0,tw,th)}if(s.fk>.01){tx.fillStyle=rgba(s.fc,s.fk);tx.fillRect(0,0,tw,th)}tx.globalCompositeOperation='source-over'}
+  let n=full?Math.min(12,Math.max(1,Math.ceil(Math.sqrt(Math.max(ex,ey)*(zr-1)/4)))):10;
+  if(n===1){const px=c[1][0]+c[2][0]-c[0][0],py=c[1][1]+c[2][1]-c[0][1];if(Math.hypot(px-c[3][0],py-c[3][1])<1){g.save();g.transform((c[1][0]-c[0][0])/tw,(c[1][1]-c[0][1])/tw,(c[2][0]-c[0][0])/th,(c[2][1]-c[0][1])/th,c[0][0],c[0][1]);g.drawImage(TEX,0,0,tw,th,0,0,tw,th);g.restore();return}n=2}
+  const l3=(a,b,k)=>[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k];const G=[];
+  for(let i=0;i<=n;i++){G.push([]);const top=l3(P[0],P[1],i/n),bot=l3(P[2],P[3],i/n);for(let j=0;j<=n;j++){const w=l3(top,bot,j/n);G[i].push(K.P(w[0],w[1],w[2]))}}
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){const a=G[i][j],b=G[i+1][j],cc=G[i][j+1],d=G[i+1][j+1];if(!a||!b||!cc||!d)continue;
+    const ta=[i/n*tw,j/n*th],tb=[(i+1)/n*tw,j/n*th],tc=[i/n*tw,(j+1)/n*th],td=[(i+1)/n*tw,(j+1)/n*th];texTri(g,a,b,cc,ta,tb,tc,tw,th);texTri(g,b,d,cc,tb,td,tc,tw,th)}}
 // cara de pared (u fijo) entre s0..s1 y y0..y1 → esquinas proyectadas (mirando hacia el centro del pasillo)
 function wallFace(K,S,u,s0,s1,y0,y1){const side=u<0?-1:1;const a=K.P(...wp(S,u,y1,side<0?s0:s1)),b=K.P(...wp(S,u,y1,side<0?s1:s0)),d=K.P(...wp(S,u,y0,side<0?s0:s1));return a&&b&&d?[a,b,d]:null}
 // vertical: cara perpendicular al pasillo (s fijo), de u0 a u1

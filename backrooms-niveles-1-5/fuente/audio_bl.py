@@ -1,8 +1,9 @@
 # Diseño de sonido del video largo de Backrooms (niveles 1-5), sincronizado con bl_cues.json
 # Cada nivel tiene su ambiente (zumbido, maquinaria, electricidad, oficina, jazz de tocadiscos, calderas)
-import json, os, wave, numpy as np
+import json, os, sys, wave, numpy as np
+V = sys.argv[1] if len(sys.argv) > 1 else 'bl'
 here = os.path.dirname(os.path.abspath(__file__))
-D = json.load(open(os.path.join(here, 'bl_cues.json'))); cues = D['cues']; DUR = float(D['dur'])
+D = json.load(open(os.path.join(here, f'{V}_cues.json'))); cues = D['cues']; DUR = float(D['dur'])
 SR = 48000; N = int(SR * DUR)
 rng = np.random.default_rng(23)
 L = np.zeros(N, np.float32); R = np.zeros(N, np.float32)
@@ -98,7 +99,7 @@ def jazz(n, t0, key, bpm, seed):
     return norm(out)
 
 l5 = [z for z in zones if z['kind'] in ('l5', 'bev')]
-jz = next(c for c in cues if c['type'] == 'jazzup')
+jz = next((c for c in cues if c['type'] == 'jazzup'), {'t': -1, 'end': -1})
 for z in l5:
     a, b = z['t'], z['end']; n = int((b - a) * SR)
     # el tema cambia de golpe a mitad del tramo (la música "cambia al azar")
@@ -235,6 +236,6 @@ def verb(x, big=False):
 L, R = verb(L), verb(np.roll(R, 37))
 f = int(.4 * SR); fd = np.ones(N, np.float32); fd[:f] = np.linspace(0, 1, f); fd[-f:] = np.linspace(1, 0, f); L *= fd; R *= fd
 mx = max(np.abs(L).max(), np.abs(R).max()); L, R = L / mx * .89, R / mx * .89
-with wave.open(os.path.join(here, 'bl_sfx.wav'), 'wb') as w:
+with wave.open(os.path.join(here, f'{V}_sfx.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.stack([L, R], 1) * 32767).astype(np.int16).tobytes())
-print('bl sfx ok', DUR)
+print(V, 'sfx ok', DUR)
