@@ -4,7 +4,8 @@
 - **Formato:** horizontal 1920x1080, unos 7 min 23 s con el cierre del canal.
 - **Estilo:** cinta de videocámara encontrada, con voz Piper de España, subtítulos incrustados y un ambiente sonoro distinto en cada nivel.
 - **Extras:**
-  - `portada.png`: la miniatura.
+  - `portada-youtube.jpg`: la miniatura lista para YouTube (1280x720, menos de 2 MB).
+  - `portada.png`: la misma miniatura en 1920x1080.
   - `backrooms-niveles-1-5.srt`: los subtítulos.
   - `fuente/`: el código y el guion.
 
