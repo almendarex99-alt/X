@@ -54,15 +54,15 @@ TikTok: Si te refugias en una mansión en el bosque… cuidado 🧟 #residentevi
 
 ## x5 · Título: Raccoon City: la ciudad que borraron del mapa
 ```
-Bajo Raccoon City, Umbrella fabricaba el virus T. En julio de 1998 se escapa en la mansión, el 29 de septiembre la ciudad ya está llena de zombis y el 1 de octubre un misil la borra del mapa.
+Raccoon City, "hogar de Umbrella". Bajo sus calles, Umbrella fabricaba el virus T. En julio de 1998 se escapa en la mansión del bosque y el equipo S.T.A.R.S. entra a investigar. El 29 de septiembre la ciudad ya está llena de zombis, la comisaría R.P.D. cae y Umbrella suelta a Némesis. Al amanecer del 1 de octubre, un misil la borra del mapa.
 
 ¿Habrías escapado? Comenta UMBRELLA 👇
 
 Fuentes: https://en.wikipedia.org/wiki/Resident_Evil_2 · https://en.wikipedia.org/wiki/Resident_Evil_3:_Nemesis
 
-#ResidentEvil #RaccoonCity #Shorts #Umbrella #VirusT #Lore #Zombies #TerrorGamer #Videojuegos #Terror
+#ResidentEvil #RaccoonCity #Shorts #Umbrella #VirusT #Nemesis #RPD #Lore #Zombies #TerrorGamer
 ```
-TikTok: Esta ciudad fue borrada del mapa 💥 #residentevil #raccooncity #umbrella #lore #zombies
+TikTok: Esta ciudad fue borrada del mapa 💥 #residentevil #raccooncity #umbrella #nemesis #zombies
 
 ## x6 · Título: Los secretos más aterradores de GTA V
 ```
