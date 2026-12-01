@@ -135,3 +135,20 @@ Si entras a un servidor vacío y alguien te habla por el chat de voz, no respond
 #Reglas #HistoriasDeTerror #Shorts #Gaming #TerrorGamer #Creepypasta #3AM #Terror #Miedo #VideoJuegos
 ```
 TikTok: Si entras a un servidor vacío y alguien te habla… 🎧 #historiasdeterror #reglas #gaming #creepypasta #terror
+
+Instagram (Reels):
+```
+Si entras a un servidor vacío y alguien te habla… no respondas 🎧
+
+5 reglas:
+1. No respondas, aunque diga tu nombre.
+2. Si en la lista de jugadores solo apareces tú… sal de la partida.
+3. Si no puedes salir, no te muevas. Solo ve lo que se mueve.
+4. Si oyes tu propio micrófono silenciado… quítate los cascos.
+5. Si tu partida tiene horas que no recuerdas… no la cargues.
+
+¿Te ha pasado? Comenta SERVIDOR 👇
+Sígueme para más terror y videojuegos 🎮🩸
+
+#historiasdeterror #reglas #creepypasta #terror #gaming #gamer #juegosdeterror #terrorgamer #servidor #chatdevoz #miedo #3am #horror #reels
+```

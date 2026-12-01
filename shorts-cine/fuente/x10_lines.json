@@ -5,7 +5,8 @@
 "cap1": "SERVIDOR",
 "cap2": "*VACÍO*",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.6
 },
 {
 "scene": "r1",
@@ -13,7 +14,8 @@
 "cap1": "1. NO",
 "cap2": "*RESPONDAS*",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.3
 },
 {
 "scene": "r2",
@@ -21,7 +23,8 @@
 "cap1": "2. SI SOLO",
 "cap2": "APARECES *TÚ*",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.5
 },
 {
 "scene": "r3",
@@ -29,7 +32,8 @@
 "cap1": "3. NO TE",
 "cap2": "*MUEVAS*",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.7
 },
 {
 "scene": "r4",
@@ -37,7 +41,8 @@
 "cap1": "4. QUÍTATE",
 "cap2": "LOS *CASCOS*",
 "fx": "stinger",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.6
 },
 {
 "scene": "r5",
@@ -45,7 +50,8 @@
 "cap1": "5. NO LA",
 "cap2": "*CARGUES*",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0.4
 },
 {
 "scene": "lobbyend",
@@ -53,6 +59,7 @@
 "cap1": "¿TE HA",
 "cap2": "*PASADO*?",
 "fx": "",
-"speed": 0.95
+"speed": 0.95,
+"pad": 0
 }
 ]
