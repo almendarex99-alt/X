@@ -64,6 +64,20 @@ Fuentes: https://en.wikipedia.org/wiki/Resident_Evil_2 · https://en.wikipedia.o
 ```
 TikTok: Esta ciudad fue borrada del mapa 💥 #residentevil #raccooncity #umbrella #nemesis #zombies
 
+Instagram (Reels):
+```
+Esta ciudad fue borrada del mapa 💥☣️
+
+Raccoon City era el "hogar de Umbrella". Bajo sus calles nació el virus T. En julio de 1998 se escapó en la mansión Spencer, el 29 de septiembre la ciudad ya estaba llena de zombis, cayó la comisaría R.P.D. y Umbrella soltó a Némesis para cazar a los S.T.A.R.S.
+
+Al amanecer del 1 de octubre de 1998… un misil la borró para siempre.
+
+¿Habrías escapado? Comenta UMBRELLA 👇
+Sígueme para más terror y videojuegos 🎮🩸
+
+#residentevil #raccooncity #umbrella #umbrellacorporation #nemesis #residentevil2 #residentevil3 #virust #zombies #survivalhorror #terrorgamer #juegosdeterror #lore #gaming #reels
+```
+
 ## x6 · Título: Los secretos más aterradores de GTA V
 ```
 El fantasma de Jolene Cranley-Evans en el monte Gordo (entre las 23:00 y la medianoche, con "JOCK" escrito con sangre), el ovni sobre el monte Chiliad a las 3 AM en noches de tormenta tras el 100 % y la caza del Bigfoot en The Last One.
