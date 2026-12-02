@@ -409,10 +409,12 @@ const NS=mkChar(NARR,{x:-2.45,z:.55,hy:.93,f:1,lean:.03,head:1,tilt:.05,feet:[[-
   {t:LT(59)+.2,dur:.8,set:{hy:.5,lean:.3,feet:[[2.1,.08],[2.22,.08]],hands:[W0(2.02,.55),W0(2.06,.6)],tilt:.2},snd:[[.3,'cloth']]},
   {t:LT(61)+.2,dur:.6,set:{hy:.93,lean:.05,feet:[[2.26,.08],[2.38,.08]],hands:[L0(.05,.86),L0(.28,1.0)],tilt:0},snd:[[.1,'cloth']]},
   {t:LT(61)+.85,dur:.5,step:1,set:{x:2.0,z:1.12,feet:[[1.96,.08],null]},snd:[[.45,'step',{surf:'wood'}]]},
-  {t:LT(61)+1.4,dur:.55,step:1,set:{x:2.3,z:1.55,feet:[null,[2.24,.08]]},snd:[[.5,'step',{surf:'wood',soft:1}]]},
-  {t:LT(61)+2.05,dur:.5,set:{hands:[touch(CS.closet,[1.67,1.0,1.0],1.55),null]}},
-  {t:LT(61)+3.5,dur:.7,set:{hy:.42,lean:.3,feet:[[2.08,.08],[2.14,.08]],hands:[W0(2.04,.5),W0(2.0,.55)],tilt:.25},snd:[[.2,'cloth']]},
-  {t:LT(88)+.35,dur:.6,set:{hy:.93,lean:.05,feet:[[2.24,.08],[2.36,.08]],hands:[L0(.05,.86),L0(.28,1.0)],tilt:0},snd:[[.1,'cloth']]},
+  {t:LT(61)+1.4,dur:.55,step:1,set:{x:2.36,z:1.74,feet:[null,[2.3,.08]]},snd:[[.5,'step',{surf:'wood',soft:1}]]},
+  {t:LT(61)+2.05,dur:.5,set:{hands:[touch(CS.closet,[1.67,1.0,1.0],1.74),null]}},
+  {t:LT(61)+3.5,dur:.9,set:{hy:.2,lean:.14,x:2.42,feet:[[1.99,.08],[2.05,.08]],hands:[W0(2.13,.44),W0(2.09,.47)],tilt:.25},snd:[[.2,'cloth']]},
+  {t:LT(63)+.3,dur:.6,set:{tilt:.35}},{t:LT(72)+.2,dur:.5,set:{tilt:.25}},{t:LT(80)+.2,dur:.4,set:{tilt:.05}},
+  {t:LT(86)+.3,dur:.5,set:{tilt:-.05}},{t:LT(87)+.4,dur:.6,set:{tilt:.42}},{t:LT(87)+2.6,dur:.5,set:{tilt:.08}},
+  {t:LT(88)+.35,dur:.6,set:{hy:.93,lean:.05,feet:[[2.3,.08],[2.42,.08]],hands:[L0(.05,.86),L0(.28,1.0)],tilt:0},snd:[[.1,'cloth']]},
   {t:LT(88)+.95,dur:.5,step:1,set:{x:1.98,z:1.12,feet:[[1.92,.08],null]},snd:[[.45,'step',{surf:'wood'}]]},
   {t:LT(88)+1.45,dur:.45,step:1,set:{x:1.92,z:.84,feet:[null,[1.98,.08]]},snd:[[.4,'step',{surf:'wood'}]]},
   {t:LT(88)+1.9,walk:{to:1.25,z:.3,v:1.3}},
@@ -429,9 +431,18 @@ const NF=mkChar(NARR,{x:.02,z:.48,hy:.17,f:1,lean:-.06,head:1,tilt:.15,feet:[[.6
   {t:LT(106)-.6,dur:.5,set:{hands:[null,W0(.35,.78)],phoneOn:1,tilt:.3}},{t:LT(108)+.2,dur:.4,set:{tilt:0}},
   {t:LT(109)+.2,dur:.4,set:{head:-1}},{t:LT(110)+.5,dur:.5,set:{head:1,tilt:.1}}]);
 // --- Lucía ---
-const LU=mkChar(LUCI,{x:1.84,z:1.62,hy:.2,f:1,lean:.25,head:1,tilt:.2,feet:[[2.08,.06],[2.02,.06]],hands:[W0(2.08,.35),W0(2.04,.32)],item:null,hs:'none',light:0,phoneOn:0,scared:1},[
+const LU=mkChar(LUCI,{x:1.84,z:1.48,hy:.2,f:1,lean:.25,head:1,tilt:.2,feet:[[2.08,.06],[2.02,.06]],hands:[W0(2.08,.35),W0(2.04,.32)],item:null,hs:'none',light:0,phoneOn:0,scared:1},[
   {t:LT(58)+1.6,dur:.6,set:{tilt:-.15}},
   {t:LT(59)+.5,dur:.4,set:{tilt:0}},{t:LT(60)+3.0,dur:.4,set:{tilt:.25}},
+  {t:LT(63)+.2,dur:.7,set:{lean:.34,tilt:.32,hands:[W0(2.0,.4),W0(1.97,.38)]},snd:[[.2,'cloth']]},
+  {t:LT(66)-.7,dur:.6,set:{lean:.28,tilt:.45,hands:[W0(2.05,.5),W0(2.09,.47)]},snd:[[.1,'cloth']]},
+  {t:LT(72)+.15,dur:.5,set:{tilt:.15,hands:[W0(2.11,.45),null]}},
+  {t:LT(73)+.2,dur:.5,set:{tilt:.45,hands:[W0(2.05,.5),null]}},
+  {t:LT(80)-.6,dur:.35,set:{hands:[W0(2.0,.12),W0(1.98,.1)],tilt:.3},snd:[[.35,'thud',{soft:1}]]},
+  {t:LT(80)-.2,dur:.45,set:{lean:.25,tilt:0,hands:[W0(2.04,.67),W0(2.03,.62)]},snd:[[.3,'cloth']]},
+  {t:LT(82)+.5,dur:.6,set:{tilt:.2}},
+  {t:LT(86)+.2,dur:.5,set:{tilt:-.15,head:1,hands:[W0(2.0,.42),W0(1.96,.4)]}},
+  {t:LT(86)+3.2,dur:.45,set:{head:-1,tilt:0}},{t:LT(87)+1.2,dur:.5,set:{head:1,tilt:-.1}},
   {t:LT(95)-2.0,dur:.6,set:{hy:.67,lean:.05,feet:[[1.9,.06],[1.8,.06]],hands:[L0(.05,.62),L0(-.02,.64)],tilt:0},snd:[[.1,'cloth']]},
   {t:LT(95)-1.35,dur:.45,step:1,set:{x:1.9,z:1.15,feet:[[1.96,.06],null]},snd:[[.4,'step',{surf:'wood',kid:1}]]},
   {t:LT(95)-.9,dur:.45,step:1,set:{x:1.95,z:.68,feet:[null,[1.9,.06]]},snd:[[.4,'step',{surf:'wood',kid:1}]]},
@@ -605,7 +616,28 @@ function closetPOV(g,t,k,o={}){const ss=sisState(t);sisRoom(g,t,hh(t,{x:1.98,y:.
   g.fillStyle='#050405';g.fillRect(W*.27,0,34,H);g.fillRect(0,0,70,H);g.fillRect(W-70,0,70,H);const vg=g.createRadialGradient(W*.55,H/2,250,W*.55,H/2,1150);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.7)');g.fillStyle=vg;g.fillRect(0,0,W,H);g.restore();
   if(o.lucia)lucProfile(g,260+Math.sin(t*1.1)*3,H*.58+(o.lucia==='mouth'?0:Math.sin(t*9)*1.5),1.25,o.lucia,t);
   if(o.hand){g.save();g.translate(W-330,H-60);g.rotate(-.3);g.fillStyle='#120e0d';rr(g,-120,-160,240,320,80);g.fill();g.fillStyle='#1c1513';rr(g,-200,-80,160,120,50);g.fill();g.restore()}}
+// dentro del armario: plano medio de los dos hermanos agachados, luz de las rendijas y del vigilabebés
+function monInHand(lu,t){if(t<LT(66)-.15)return null;if(t<LT(80)-.25){const a=handW(lu,lu.hands[0]),b=handW(lu,lu.hands[1]),near=Math.hypot(a[0]-b[0],a[1]-b[1])<.12;const h=near?[(a[0]+b[0])/2,(a[1]+b[1])/2]:b;return [h[0]+.02,h[1]+.03,lu.z-.04]}return [1.98,.04,1.5]}
+function closetIn(g,t,ks,L,o={}){const ss=sisState(t);const cam=hh(t,{x:2.04,y:.7,z:-.5,yaw:0,pitch:-.07,F:1300},.35);
+  const st=charState(NS,t,{breath:1}),lu=charState(LU,t,{breath:1,shake:(t>LT(63)&&t<LT(66))||(t>LT(80)-.2&&t<LT(84))?.004:.0015});
+  const mp=monInHand(lu,t),mon=mp&&t>LT(66)+.8;
+  const light=K=>{const src=[[2.1,1.05,1.25,[255,205,150],.13]];if(mon)src.push([mp[0],mp[1]+.08,mp[2],[110,255,140],.12]);return {dark:.36,src:lsrc(K,src)}};
+  const r=sisRoom(g,t,cam,Object.assign({},ss,{noClosetDoors:1,extra:(Q,env)=>{
+    Q.push({p:[[lu.x,.4,lu.z],[lu.x,.4,lu.z],[lu.x,.4,lu.z]],c:[0,0,0],a:0,bias:.25,f:(g,K)=>drawPerson(g,K,lu,LUCI,light(K),t)});
+    Q.push({p:[[st.x,.5,st.z],[st.x,.5,st.z],[st.x,.5,st.z]],c:[0,0,0],a:0,bias:.3,f:(g,K)=>drawPerson(g,K,st,NARR,light(K),t)});
+    if(mp)Q.push({p:[mp,mp,mp],c:[0,0,0],a:0,bias:.6,f:(g,K)=>{const a=K.P(...mp);if(!a)return;const sc=K.F/a[2];g.save();g.translate(a[0],a[1]);g.rotate(t<LT(80)-.25?-.15:0);
+      g.fillStyle='#d9d4ca';rr(g,-sc*.07,-sc*.05,sc*.14,sc*.1,sc*.015);g.fill();g.fillStyle=mon?'#4cbf62':'#16181a';rr(g,-sc*.058,-sc*.04,sc*.116,sc*.07,sc*.008);g.fill();
+      if(mon){g.fillStyle='rgba(20,60,25,.8)';g.fillRect(-sc*.01,-sc*.03,sc*.02,sc*.05);g.fillStyle='rgba(200,255,200,.5)';g.fillRect(-sc*.055,-sc*.038,sc*.11,sc*.006)}
+      g.fillStyle='#bdb8ae';g.fillRect(sc*.045,-sc*.09,sc*.012,sc*.045);g.restore();if(mon){g.save();g.globalCompositeOperation='lighter';glowAt(g,a[0],a[1]-sc*.02,sc*.45,[90,255,120],.16);g.restore()}}});
+    env.lights.push({x:2.1,y:.9,z:1.15,i:.5,on:1});if(mon)env.lights.push({x:mp[0],y:mp[1]+.1,z:mp[2]-.05,i:.25,on:1})}}));
+  const K=r.K,c=[[1.6,2.1],[2.6,2.1],[2.6,0],[1.6,0]].map(([x,y])=>K.P(x,y,1.3));
+  // marco del armario: todo lo de fuera queda a oscuras (estamos dentro, con las puertas cerradas)
+  g.save();g.filter='blur(18px)';g.fillStyle='rgba(2,2,3,.97)';g.beginPath();g.rect(-60,-60,W+120,H+120);c.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fill('evenodd');g.restore();
+  // luz que entra por las rendijas: franjas suaves y difusas
+  g.save();g.globalCompositeOperation='screen';g.filter='blur(9px)';for(let i=0;i<14;i++){const y=c[0][1]+(i+.5)*(c[3][1]-c[0][1])/14+Math.sin(t*.4)*3;g.fillStyle=`rgba(255,200,140,${.05+.02*Math.sin(t*.7+i)})`;g.beginPath();g.moveTo(c[0][0],y);g.lineTo(c[1][0],y+18);g.lineTo(c[1][0],y+32);g.lineTo(c[0][0],y+14);g.closePath();g.fill()}g.restore();
+  noise(g,.04,t)}
 // cuarto de Lucía · cámaras
+
 const SC={
   eas1:(g,t)=>easFeed(g,t,'eas1'),eas2:(g,t)=>easFeed(g,t,'eas2'),eas_end:(g,t)=>easFeed(g,t,'end'),eas_final:(g,t)=>easFeed(g,t,'final'),
   title:(g,t,ks)=>titleCard(g,t,ks),
@@ -628,8 +660,8 @@ const SC={
   sis_wide:(g,t,ks)=>sisShot(g,t,Object.assign({},CS.wide,{z:CS.wide.z+ks*.05})),sis_draw:(g,t,ks)=>drawShot(g,t,ks),
   sis_enter:(g,t)=>sisShot(g,t,CS.wide),sis_closet:(g,t)=>sisShot(g,t,CS.wide),sis_open:(g,t)=>sisShot(g,t,CS.closet),sis_talk:(g,t,ks)=>sisShot(g,t,Object.assign({},CS.talk,{z:CS.talk.z+ks*.03})),
   sis_hide:(g,t)=>sisShot(g,t,CS.closet,{closetFG:1}),
-  closet_pov:(g,t,ks,L)=>closetPOV(g,t,ks,{lucia:L.i===80?'mouth':(L.i===86||L.i===87)?'look':(L.i===63?'look':null),hand:L.i===72}),
-  closet_mon:(g,t,ks)=>closetMonShot(g,t,ks),monitor1:(g,t,ks)=>monShot(g,t,ks),monitor2:(g,t,ks)=>monShot(g,t,ks),monitor3:(g,t,ks)=>monShot(g,t,ks),
+  closet_pov:(g,t,ks,L)=>[63,72,80,86,87].includes(L.i)?closetIn(g,t,ks,L):closetPOV(g,t,ks,{}),
+  closet_mon:(g,t,ks,L)=>closetIn(g,t,ks,L,{mon:1}),monitor1:(g,t,ks)=>monShot(g,t,ks),monitor2:(g,t,ks)=>monShot(g,t,ks),monitor3:(g,t,ks)=>monShot(g,t,ks),
   sis_door:(g,t,ks)=>sisShot(g,t,Object.assign({},CS.door,{z:CS.door.z+ks*.02}),{closetFG:0}),
   sis_bang:(g,t)=>{let sh=0;BANGS.forEach(b=>{const d=t-b;if(d>0&&d<.4)sh+=Math.exp(-d*10)*Math.sin(d*70)*.02});return sisShot(g,t,Object.assign({},CS.door,{x:CS.door.x+sh,y:CS.door.y+sh*.6}))},
   sis_hold:(g,t)=>{const x=evalChar(NS,t).x;return sisShot(g,t,Object.assign({},CS.hold,{x:clamp(x+1.3,-.6,2.2),yaw:lerp(-.42,-.05,clamp((x+.6)/2.8))}))},sis_dark:(g,t)=>sisShot(g,t,CS.hold),
