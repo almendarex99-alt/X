@@ -1,0 +1,211 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Si tu conductor no se parece a la foto de la aplicación… no te subas.",
+"say": "Si tu conductor no se parece a la foto de la aplicación... no te subas.",
+"cap1": "NO SE PARECE",
+"cap2": "*A LA FOTO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "app",
+"voice": "n",
+"text": "Eran las tres de la mañana. Pedí un coche para volver a casa.",
+"say": "Eran las tres de la mañana. Pedí un coche para volver a casa.",
+"cap1": "3:00 AM",
+"cap2": "",
+"pad": 0.25,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "app",
+"voice": "n",
+"text": "Andrés. Cuatro coma nueve estrellas. Sedán gris.",
+"say": "Andrés. Cuatro coma nueve estrellas. Sedán gris.",
+"cap1": "ANDRÉS",
+"cap2": "*★ 4,9*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "arrive",
+"voice": "n",
+"text": "La matrícula coincidía. Así que subí.",
+"say": "La matrícula coincidía. Así que subí.",
+"cap1": "LA MATRÍCULA",
+"cap2": "*COINCIDÍA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "inside",
+"voice": "n",
+"text": "El conductor llevaba la gorra muy bajada. No dijo ni una palabra.",
+"say": "El conductor llevaba la gorra muy bajada. No dijo ni una palabra.",
+"cap1": "NI UNA",
+"cap2": "*PALABRA*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lock",
+"voice": "n",
+"text": "Al arrancar, oí el seguro de las puertas.",
+"say": "Al arrancar, oí el seguro de las puertas.",
+"cap1": "",
+"cap2": "",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "mirror",
+"voice": "n",
+"text": "Por el retrovisor, sus ojos no miraban la carretera. Me miraban a mí.",
+"say": "Por el retrovisor, sus ojos no miraban la carretera. Me miraban a mí.",
+"cap1": "ME MIRABAN",
+"cap2": "*A MÍ*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "map",
+"voice": "n",
+"text": "En el mapa, el coche se salió de la ruta.",
+"say": "En el mapa, el coche se salió de la ruta.",
+"cap1": "FUERA",
+"cap2": "*DE LA RUTA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "notif",
+"voice": "n",
+"text": "Entonces vibró el móvil. «Andrés ha cancelado tu viaje.»",
+"say": "Entonces vibró el móvil. Andrés ha cancelado tu viaje.",
+"cap1": "HA CANCELADO",
+"cap2": "*TU VIAJE*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "thump",
+"voice": "n",
+"text": "Y desde el maletero, alguien golpeó tres veces.",
+"say": "Y desde el maletero, alguien golpeó tres veces.",
+"cap1": "EL",
+"cap2": "*MALETERO*",
+"pad": 1.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "door",
+"voice": "n",
+"text": "Tiré de la manilla. Bloqueada.",
+"say": "Tiré de la manilla. Bloqueada.",
+"cap1": "",
+"cap2": "*BLOQUEADA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "call",
+"voice": "n",
+"text": "Pulsé «llamar al conductor».",
+"say": "Pulsé: llamar al conductor.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "ring",
+"voice": "n",
+"text": "Y su móvil empezó a sonar… dentro del maletero.",
+"say": "Y su móvil empezó a sonar... dentro del maletero.",
+"cap1": "SONABA",
+"cap2": "*EN EL MALETERO*",
+"pad": 1.0,
+"fx": "stinger",
+"speed": 0.97
+},
+{
+"scene": "radio",
+"voice": "n",
+"text": "El hombre de la gorra subió la radio. Y habló, sin girarse.",
+"say": "El hombre de la gorra subió la radio. Y habló, sin girarse.",
+"cap1": "",
+"cap2": "",
+"pad": 0.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "radio",
+"voice": "d",
+"text": "Abróchate el cinturón. Ya queda poco.",
+"say": "Abróchate el cinturón. Ya queda poco.",
+"cap1": "YA QUEDA",
+"cap2": "*POCO*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.9
+},
+{
+"scene": "police",
+"voice": "n",
+"text": "En un semáforo, paró una patrulla a nuestro lado. Golpeé el cristal con todas mis fuerzas.",
+"say": "En un semáforo, paró una patrulla a nuestro lado. Golpeé el cristal con todas mis fuerzas.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "after",
+"voice": "n",
+"text": "Encontraron a Andrés en el maletero. Vivo. El de la gorra huyó a pie.",
+"say": "Encontraron a Andrés en el maletero. Vivo. El de la gorra huyó a pie.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "rating",
+"voice": "n",
+"text": "Esa noche, la aplicación ya tenía una valoración mía. Del conductor.",
+"say": "Esa noche, la aplicación ya tenía una valoración mía. Del conductor.",
+"cap1": "UNA",
+"cap2": "*VALORACIÓN*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "final",
+"voice": "n",
+"text": "Cinco estrellas. «Pasajero tranquilo. Repetiría.»",
+"say": "Cinco estrellas. Pasajero tranquilo. Repetiría.",
+"cap1": "«REPETIRÍA»",
+"cap2": "",
+"pad": 0.3,
+"fx": "stinger",
+"speed": 0.97
+}
+]
