@@ -139,7 +139,7 @@ function doorA(t){
 function chairPose(t){let dx=.3,dz=0,th=0;
   const a=LT(5)+3.65;if(t>=a)dx=lerp(.3,0,ease(clamp((t-a)/.8)));
   if(t>=T_PUSH1)dz=-lerp(0,.05,ease(clamp((t-T_PUSH1)/.5)));if(t>=T_PUSH2)dz=-lerp(.05,.16,ease(clamp((t-T_PUSH2)/.6)));
-  if(t>=T_OPEN)th=lerp(0,1.9,ease(clamp((t-T_OPEN)/.5)));
+  if(t>=T_OPEN)dx-=lerp(0,.08,ease(clamp((t-T_OPEN)/.4)));
   return {dx,dz,th}}
 const RING=[[LT(0)+2.7,LT(0)+5.4,'listen'],[LT(7)+2.5,LT(8)+.4,'listen'],[LT(10)+.3,LT(11)+.0,'listen'],[LT(11)+.05,LT(11)+1.3,'speak'],[LT(12)+.2,LT(12)+1.7,'listen'],[LT(12)+1.7,LT(13)+.9,'think'],[LT(14)+.1,LT(14)+3.95,'speak'],[LT(14)+3.95,LT(14)+4.7,'listen'],[LT(22)+.05,LT(22)+1.95,'listen']];
 function ringAt(t){for(const [a,b,m] of RING)if(t>=a&&t<b)return {mode:m,k:t-a,i:m==='speak'?.85+.15*Math.sin((t-a)*16):m==='think'?.75:.6,left:b-t};return {mode:'off',k:0,i:0}}
@@ -211,38 +211,42 @@ function livingSet(g,t,cam,o={}){const Q=[],QF=[];const day=!!o.day,tn=day?[1,.9
   quadW(Q,[[WA0,.02,WZ],[WA1,.02,WZ],[WA1,.02,RZ1],[WA0,.02,RZ1]],[14,12,14],{bias:-.1});
   lineItem(Q,[[WA0,1.85,4.0],[1.5,1.85,4.0],[WA1,1.85,4.0]],[70,70,76],.015,{bias:.2});
   [[.82,36],[1.0,30],[1.22,40],[1.7,34],[1.95,30],[2.18,38]].forEach(([x,g1],i)=>lineItem(Q,[[x,1.82,4.05],[x+.03*(i%2?1:-1),1.4,4.05],[x,.95+hash(i)*.2,4.05]],[g1,g1-3,g1+4],.12+hash(i)*.04,{bias:.25}));
-  lineItem(Q,[[1.0,.02,4.185],[1.0,.9,4.185],[1.0,1.7,4.185],[2.0,1.7,4.185],[2.0,.9,4.185],[2.0,.02,4.185]],[44,40,46],.006,{bias:.3});
+  lineItem(Q,[[1.65,.02,4.185],[1.65,.9,4.185],[1.65,1.7,4.185],[2.3,1.7,4.185],[2.3,.9,4.185],[2.3,.02,4.185]],[44,40,46],.006,{bias:.3});
   // hojas del armario (delante de la figura) y la silla
-  const lc=day?'#a89878':'#5a5040';wardLeaf(QF,WA0,1,doorA(t),lc);wardLeaf(QF,WA1,-1,0,lc);const cp=chairQ(QF,t);
+  const lc=day?'#a89878':'#5a5040';wardLeaf(QF,WA0,1,0,lc);wardLeaf(QF,WA1,-1,doorA(t),lc);const cp=chairQ(QF,t);
   const K=cam3(cam);drawWorld(g,K,Q,env);return {K,env,QF,ring,cp}}
 // ---------- el hombre del armario ----------
 const HOMc=Object.assign({},NARR,{hoodUp:1,noFace:1,top:[38,40,50],pants:[28,30,40],shoe:[58,58,64],skin:[186,180,172],s:1.04,hood:1,surf:'wood'});
-const HOM=mkChar(HOMc,{x:.95,z:3.85,hy:.97,f:-1,lean:.04,head:1,tilt:.05,feet:[[.99,.085],[.89,.085]],hands:[L0(.05,.9),L0(.0,.9)],item:null,hs:'none',light:0},[
-  {t:LT(9)+.5,walk:{to:-.95,z:3.42,v:1.0,surf:'wood',creak:1}},
+const HOM=mkChar(HOMc,{x:1.95,z:3.85,hy:.97,f:-1,lean:.04,head:1,tilt:.05,feet:[[1.99,.085],[1.89,.085]],hands:[L0(.05,.9),L0(.0,.9)],item:null,hs:'none',light:0},[
+  {t:LT(9)+.4,dur:.5,step:1,set:{x:1.95,z:3.25,feet:[[2.0,.085],[1.9,.085]]},snd:[[.2,'step',{surf:'wood',soft:1}]]},
+  {t:LT(9)+.9,dur:.5,step:1,set:{x:1.95,z:2.5,feet:[[1.98,.085],[1.92,.085]]},snd:[[.2,'step',{surf:'wood'}]]},
+  {t:LT(9)+1.45,walk:{to:-.75,z:3.1,v:1.4,surf:'wood',creak:1}},
   {t:LT(10)+.2,dur:.5,set:{lean:.2,tilt:.12}},{t:LT(11)+.5,dur:.6,set:{lean:.05,tilt:0}},
   {t:LT(12)+.0,dur:.45,set:{lean:.2,tilt:.12}},{t:LT(12)+1.7,dur:.6,set:{lean:.03,tilt:0}},
   {t:LT(14)+2.3,dur:.8,set:{lean:-.02,tilt:-.05}},
   {t:LT(15)+.3,dur:.4,set:{head:-1}},{t:LT(15)+1.15,dur:.55,flip:1,step:1,set:{f:1,head:1,lean:.05},snd:[[.3,'step',{surf:'wood',soft:1}]]},
   {t:LT(15)+1.8,walk:{to:2.98,z:1.45,v:1.25,surf:'wood'}},
   {t:LT(17)+.1,dur:.05,set:{x:2.98,z:1.45,f:-1,head:1,feet:[[2.95,.085],[3.01,.085]]}},
-  {t:LT(18)+1.2,walk:{to:1.15,z:3.42,v:1.1,surf:'wood'}},
-  {t:LT(18)+2.85,dur:.5,step:1,set:{x:1.0,z:3.86,f:-1,lean:.08,feet:[[1.04,.085],[.94,.085]]},snd:[[.1,'step',{surf:'wood',soft:1}]]}]);
+  {t:LT(18)+1.2,walk:{to:2.05,z:2.45,v:1.1,surf:'wood'}},
+  {t:LT(18)+2.1,dur:.5,step:1,set:{x:1.98,z:3.2,feet:[[2.02,.085],[1.94,.085]]},snd:[[.2,'step',{surf:'wood',soft:1}]]},
+  {t:LT(18)+2.6,dur:.5,step:1,set:{x:1.95,z:3.86,lean:.08,feet:[[1.99,.085],[1.89,.085]]},snd:[[.2,'step',{surf:'wood',soft:1}]]}]);
 function figVisible(t){return (t>T_OPEN+.12&&t<LT(17))||(t>LT(18)+.8&&t<T_CLOSE0+.75)}
 // ---------- vista de la grabación (el móvil apoyado en la estantería) ----------
 const CAMC={x:-.6,y:2.0,z:-.3,yaw:.14,pitch:-.3,F:960};
 const [CB,cbx]=OFF(W,H);
 const ME5=Object.assign({},NARR,{surf:'wood'});const DAYC={x:-.3,y:1.5,z:.6,yaw:.27,pitch:-.12,F:880};
 const MEC=mkChar(ME5,{x:-.3,z:3.05,hy:.93,f:1,lean:.04,head:1,tilt:.05,feet:[[-.25,.08],[-.37,.08]],hands:[L0(.05,.86),L0(.05,.86)],item:null,hs:'none',light:0},[
-  {t:LT(5)+.1,walk:{to:.8,z:3.05,v:1.0,surf:'wood'}},
-  {t:LT(5)+1.9,dur:.45,set:{hands:[touch(DAYC,[1.41,1.05,3.31],3.05),null],lean:.12,tilt:.08}},
+  {t:LT(5)+.1,walk:{to:.9,z:3.05,v:1.0,surf:'wood'}},
+  {t:LT(5)+1.9,dur:.45,set:{hands:[touch(DAYC,[1.56,1.05,3.31],3.05),null],lean:.12,tilt:.08}},
   {t:LT(5)+2.6,dur:.45,set:{hands:[touch(DAYC,[1.5,1.05,3.58],3.05),null],lean:.15}},
-  {t:LT(5)+3.1,dur:.4,step:1,set:{hands:[L0(.05,.86),null],lean:.04,tilt:0,x:.95,feet:[[1.0,.08],[.9,.08]]},snd:[[.1,'step',{surf:'wood',soft:1}]]},
+  {t:LT(5)+3.1,dur:.4,set:{hands:[L0(.05,.86),null],lean:.04,tilt:0}},
   {t:LT(5)+3.55,dur:.1,set:{hands:[touch(DAYC,[1.5,.95,3.48],3.05),null],lean:.1,tilt:.1}},
   {t:LT(5)+3.65,dur:.8,set:{hands:[touch(DAYC,[1.2,.95,3.48],3.05),null],lean:.08}},
-  {t:LT(5)+4.55,dur:.45,step:1,set:{hands:[L0(.05,.86),null],lean:.03,tilt:0,x:.8,feet:[[.85,.08],[.75,.08]]},snd:[[.1,'step',{surf:'wood',soft:1}]]}]);
+  {t:LT(5)+4.55,dur:.45,set:{hands:[L0(.05,.86),null],lean:.03,tilt:0}}]);
 function livingFrame(t,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000';cbx.fillRect(0,0,W,H);const cam=o.cam||hh(t,o.day?DAYC:CAMC,.3);const r=livingSet(cbx,t,cam,o);const K=r.K;const rg=r.ring;
-  if(!o.day&&figVisible(t)){const st=charState(HOM,t,{breath:1});drawPerson(cbx,K,st,HOMc,{dark:.28,src:lsrc(K,[[SPK[0]+.2,SPK[1]+.3,SPK[2]-.5,[70,150,255],.55*rg.i],[-1.0,1.7,3.0,[170,190,255],.1]])},t)}
-  drawWorld(cbx,K,r.QF,r.env);
+  const hv=!o.day&&figVisible(t),hst=hv?charState(HOM,t,{breath:1}):null;const hdraw=()=>drawPerson(cbx,K,hst,HOMc,{dark:.28,src:lsrc(K,[[SPK[0]+.2,SPK[1]+.3,SPK[2]-.5,[70,150,255],.55*rg.i],[-1.0,1.7,3.0,[170,190,255],.1]])},t);
+  if(hv&&hst.z>=3.45)hdraw();
+  drawWorld(cbx,K,r.QF,r.env);if(hv&&hst.z<3.45)hdraw();
   if(o.day){const st=charState(MEC,t,{breath:1});drawPerson(cbx,K,st,ME5,{dark:.5,src:[]},t)}
   return K}
 function camLook(g,t,o={}){g.save();g.translate(W/2,H/2);const z=o.zoom||1;g.scale(z,z);g.translate(-(o.cx??W/2),-(o.cy??H/2));g.filter=o.day?'none':`saturate(.6) contrast(1.1) brightness(${(1.42-.2*ringAt(t).i).toFixed(2)})`;g.drawImage(CB,0,0);g.filter='none';g.restore()}
@@ -385,8 +389,8 @@ const SC={
   wardrobe:(g,t,ks)=>{livingFrame(t,{day:1});g.fillStyle='#000';g.fillRect(0,0,W,H);camLook(g,t,{day:1})},
   rec:(g,t,ks)=>{livingFrame(t,{});g.fillStyle='#000';g.fillRect(0,0,W,H);camLook(g,t,{zoom:1+Math.sin(t*.9)*.004});cctvShotWith(g,t,{zoom:1})},
   blue:(g,t,ks)=>zshot(g,t,ks,[SPK[0],SPK[1]+.1,SPK[2]],1.25,2.6,3.0),
-  chair:(g,t,ks)=>zshot(g,t,ks,[1.4,.9,3.3],1.5,2.0,3.5),
-  emerge:(g,t,ks)=>zshot(g,t,ks,[1.0,1.0,3.5],2.1,1.2,2.6,[.2,1.0,3.3]),
+  chair:(g,t,ks)=>zshot(g,t,ks,[1.7,.9,3.3],1.5,2.0,3.5),
+  emerge:(g,t,ks)=>zshot(g,t,ks,[1.9,1.0,3.3],2.0,1.25,2.6,[.5,1.0,3.3]),
   speak:(g,t,ks)=>zshot(g,t,ks,[-1.2,1.05,3.6],1.7,2.1,6.5),
   speak2:(g,t,ks)=>zshot(g,t,ks,[-1.15,1.3,3.6],2.1,2.9,4.5),
   watch:(g,t,ks)=>watchInsert(g,t,ks),
@@ -412,7 +416,7 @@ function COVER(g){const bg=g.createLinearGradient(0,H*.6,0,H);bg.addColorStop(0,
   ex.push([T_DAYCLOSE+.3,'wardclose'],[LT(5)+3.65,'scrape'],[LT(5)+4.5,'bump']);
   ex.push([LT(6)+.2,'ffwd',{end:LE(6)-.25}]);
   ex.push([T_PUSH1+.05,'scrape'],[T_PUSH1+.3,'creak'],[T_PUSH2+.05,'scrape'],[T_PUSH2+.3,'creak',{long:1}]);
-  ex.push([T_OPEN+.02,'bump'],[T_OPEN+.1,'wardslam'],[T_OPEN+.42,'thud'],[T_OPEN+.55,'chairroll']);
+  ex.push([T_OPEN+.02,'bump'],[T_OPEN+.1,'wardslam']);
   ex.push([LT(7)+2.5,'heart',{end:LE(17),bpm0:62,bpm1:142}]);
   ex.push([LT(13)+1.9,'cloth'],[LT(13)+2.2,'buzz'],[LT(15)+1.15,'cloth']);
   ex.push([LT(16)+.1,'creak',{long:1}],[LT(16)+1.0,'breath3',{end:LE(16)}]);

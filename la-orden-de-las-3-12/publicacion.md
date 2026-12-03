@@ -8,7 +8,7 @@
   2. En el historial de voz, todas de madrugada y con "voz no reconocida": «desactiva la alarma», «¿cuánto tarda un somnífero en hacer efecto?» y «¿Mario está dormido?».
   3. Desde que se mudó, el armario del salón amanecía entreabierto. Lo cerraba con una silla.
   4. Esa noche deja el móvil grabando y finge dormir. A las 3:12 el anillo del altavoz se enciende en azul.
-  5. La silla se mueve sola y de dentro del armario sale un hombre. Le da órdenes al altavoz y le pregunta si Mario sigue dormido.
+  5. La silla se mueve sola y el hombre abre la puerta del armario desde dentro, sale por el hueco y rodea la silla. Le da órdenes al altavoz y le pregunta si Mario sigue dormido.
   6. El reloj de Mario mide el pulso mientras finge dormir. El altavoz responde en voz alta: "El pulso de Mario es de ciento diez. Probablemente esté despierto".
   7. El hombre echa a andar hacia el dormitorio y su sombra se para en la puerta. Mario pulsa el SOS bajo la manta. El pitido hace que el hombre vuelva al armario sin prisa.
   8. La policía encuentra un tabique falso, un colchón, botellas, un enchufe con cargador y una libreta con los horarios de Mario. Del hombre no hay rastro.
