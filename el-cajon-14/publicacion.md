@@ -1,7 +1,7 @@
 # EL CAJÓN 14 · short de terror analógico (muy gráfico)
 
 - **Archivo:** `el-cajon-14.mp4`
-- **Formato:** vertical 1080x1920, 1 min 40 s con el cierre del canal.
+- **Formato:** vertical 1080x1920, 1 min 40 s con el cierre del canal, 95 MB.
 - **Estilo:** grabaciones de las cámaras de seguridad de un hospital en 1997. La cámara 2 está en el depósito y la cámara 3 en el cuarto de control. Cuando se va la luz, ambas pasan a infrarrojos. Lleva rótulos CAM 2 / CAM 3, REC, fecha y hora del grabador y ZOOM digital. Entre medias salen dos fotos del expediente (tórax y cajón 14) y el monitor de urgencias. Voz Piper de España, efectos por encima de la voz y subtítulos incrustados.
 - **Base real:**
   - El **síndrome de Lázaro** existe. Hay casos documentados en los que el corazón vuelve a latir solo minutos después de parar la reanimación. Por eso se recomienda esperar y vigilar varios minutos antes de certificar la muerte.
