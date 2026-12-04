@@ -1,0 +1,222 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Hay radios que llevan décadas leyendo números sin parar. Y nadie sabe para quién.",
+"say": "Hay radios que llevan décadas leyendo números sin parar. Y nadie sabe para quién.",
+"cap1": "NÚMEROS",
+"cap2": "*SIN PARAR*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "find",
+"voice": "n",
+"text": "Son emisoras de números: mensajes en clave para espías. Yo encontré una a las tres de la madrugada.",
+"say": "Son emisoras de números: mensajes en clave para espías. Yo encontré una a las tres de la madrugada.",
+"cap1": "3:00 AM",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "radio",
+"voice": "r",
+"text": "Atención. Atención. Cuatro, siete, nueve. Cero, dos, uno.",
+"say": "Atención. Atención. Cuatro, siete, nueve. Cero, dos, uno.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.9
+},
+{
+"scene": "rec",
+"voice": "n",
+"text": "La grabé en una cinta y apunté los números en mi libreta.",
+"say": "La grabé en una cinta y apunté los números en mi libreta.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "key",
+"voice": "n",
+"text": "Pegada a la tapa trasera de la radio de mi abuelo, había una tabla de claves.",
+"say": "Pegada a la tapa trasera de la radio de mi abuelo, había una tabla de claves.",
+"cap1": "UNA TABLA",
+"cap2": "*DE CLAVES*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "decode",
+"voice": "n",
+"text": "Con la tabla, los números se convirtieron en letras. La primera palabra fue mi nombre.",
+"say": "Con la tabla, los números se convirtieron en letras. La primera palabra fue mi nombre.",
+"cap1": "MI",
+"cap2": "*NOMBRE*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "msg1",
+"voice": "n",
+"text": "«Daniel. No abras la puerta.»",
+"say": "Daniel. No abras la puerta.",
+"cap1": "NO ABRAS",
+"cap2": "*LA PUERTA*",
+"pad": 1.0,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "knock",
+"voice": "n",
+"text": "Entonces llamaron. Tres golpes, muy despacio.",
+"say": "Entonces llamaron. Tres golpes, muy despacio.",
+"cap1": "",
+"cap2": "",
+"pad": 1.1,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "neigh",
+"voice": "w",
+"text": "Daniel… soy Carmen, la del cuarto. Ábreme, por favor. Tengo miedo.",
+"say": "Daniel... soy Carmen, la del cuarto. Ábreme, por favor. Tengo miedo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.9
+},
+{
+"scene": "decode2",
+"voice": "n",
+"text": "La radio seguía leyendo. Y mi lápiz seguía escribiendo.",
+"say": "La radio seguía leyendo. Y mi lápiz seguía escribiendo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "msg2",
+"voice": "n",
+"text": "«No es tu vecina.»",
+"say": "No es tu vecina.",
+"cap1": "NO ES",
+"cap2": "*TU VECINA*",
+"pad": 0.8,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "peep",
+"voice": "n",
+"text": "Me acerqué a la mirilla. Era Carmen. Pero sus pies apuntaban hacia atrás.",
+"say": "Me acerqué a la mirilla. Era Carmen. Pero sus pies apuntaban hacia atrás.",
+"cap1": "SUS PIES",
+"cap2": "*HACIA ATRÁS*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lips",
+"voice": "n",
+"text": "Y sus labios se movían al ritmo de la radio.",
+"say": "Y sus labios se movían al ritmo de la radio.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "digits",
+"voice": "r",
+"text": "Siete. Tres. Ocho.",
+"say": "Siete. Tres. Ocho.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.9
+},
+{
+"scene": "ask",
+"voice": "n",
+"text": "Susurré, pegado a la puerta: «¿Quién eres?»",
+"say": "Susurré, pegado a la puerta: ¿Quién eres?",
+"cap1": "",
+"cap2": "",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "msg3",
+"voice": "n",
+"text": "«Ya tiene tu voz.»",
+"say": "Ya tiene tu voz.",
+"cap1": "YA TIENE",
+"cap2": "*TU VOZ*",
+"pad": 0.5,
+"fx": "stinger",
+"speed": 0.97
+},
+{
+"scene": "off",
+"voice": "n",
+"text": "Apagué la radio. No abrí. Pasé la noche en el suelo.",
+"say": "Apagué la radio. No abrí. Pasé la noche en el suelo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dawn",
+"voice": "n",
+"text": "A las siete volvió la verdadera Carmen, con su maleta. Llevaba una semana fuera.",
+"say": "A las siete volvió la verdadera Carmen, con su maleta. Llevaba una semana fuera.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Anoche, a las tres, la radio se encendió sola.",
+"say": "Anoche, a las tres, la radio se encendió sola.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "final",
+"voice": "m",
+"text": "Daniel… soy yo. Ábreme.",
+"say": "Daniel... soy yo. Ábreme.",
+"cap1": "«ÁBREME»",
+"cap2": "",
+"pad": 0.3,
+"fx": "stinger",
+"speed": 0.97
+}
+]
