@@ -20,14 +20,15 @@ const HALC=Object.assign({},NARR,{surf:'wood'});
 const HAL=mkChar(HALC,{x:3.7,z:HAZ,hy:.93,f:-1,lean:.12,head:1,tilt:0,feet:[[3.68,.08],[3.76,.08]],hands:[L0(.06,.86),{l:[.3,1.1],keep:1}],item:null,hs:'none',light:0},[
  // línea 7: corre por el pasillo hacia el cuarto con el monitor en la mano (la lejana)
  {t:T_HALL,walk:{to:-3.0,z:HAZ,v:3.1,surf:'wood'}},
- // línea 13: sale de espaldas con Lía en el pecho, empuja la puerta con la mano libre y la cierra
- {t:LT(13)-.05,dur:.02,set:{x:-4.25,z:HAZ,f:-1,hy:.93,lean:.06,feet:[[-4.2,.08],[-4.3,.08]],hands:[L0(.04,.84),W0(-4.55,1.28)]}},
- {t:LT(13)+.05,dur:.3,step:1,set:{x:-3.95,feet:[[-3.9,.08],[-4.0,.08]],hands:[L0(.04,.84),W0(-4.25,1.3)]},snd:STP},{t:LT(13)+.4,dur:.3,step:1,set:{x:-3.65,feet:[[-3.6,.08],[-3.7,.08]],hands:[L0(.04,.84),W0(-3.95,1.3)]},snd:STP},
- {t:LT(13)+.75,dur:.3,step:1,set:{x:-3.35,feet:[[-3.3,.08],[-3.4,.08]],hands:[L0(.04,.84),W0(-3.65,1.3)]},snd:[[.2,'step',{surf:'wood',soft:1}]]},
- {t:LT(13)+1.0,dur:.2,set:{x:-3.3,lean:.1,hands:[W0(-3.85,1.0),W0(-3.65,1.3)]}},
- {t:LT(13)+1.2,dur:.5,step:1,set:{x:-3.7,lean:.14,feet:[[-3.64,.08],[-3.78,.08]],hands:[W0(-4.2,1.0),W0(-3.9,1.3)]},snd:STP},
- {t:LT(13)+1.75,dur:.4,set:{x:-3.7,lean:.08,hands:[W0(-4.22,1.0),W0(-3.95,1.32)]}},
- {t:LT(13)+2.2,dur:.5,set:{lean:.04,tilt:.12,hands:[L0(.04,.84),W0(-3.98,1.32)]}}]);
+ // línea 13: sale de espaldas con Lía contra el pecho (antebrazo cercano bajo ella) y el monitor delante; como tiene las dos manos ocupadas, cierra la puerta con el pie
+ {t:LT(13)-.05,dur:.02,set:{x:-4.25,z:HAZ,f:-1,hy:.93,lean:.06,feet:[[-4.2,.08],[-4.3,.08]],hands:[L0(.27,1.0),L0(.47,1.3)]}},
+ {t:LT(13)+.05,dur:.3,step:1,set:{x:-3.95,feet:[[-3.9,.08],[-4.0,.08]]},snd:STP},{t:LT(13)+.4,dur:.3,step:1,set:{x:-3.65,feet:[[-3.6,.08],[-3.7,.08]]},snd:STP},
+ {t:LT(13)+.75,dur:.3,step:1,set:{x:-3.35,feet:[[-3.3,.08],[-3.4,.08]]},snd:[[.2,'step',{surf:'wood',soft:1}]]},
+ // levanta el pie cercano hasta la hoja de la puerta y la empuja hasta que encaja
+ {t:LT(13)+1.05,dur:.28,set:{x:-3.42,lean:-.04,feet:[[-3.62,.3],[-3.36,.08]]}},
+ {t:LT(13)+1.33,dur:.34,set:{x:-3.56,lean:-.08,feet:[[-4.12,.32],[-3.4,.08]]}},
+ {t:LT(13)+1.8,dur:.35,set:{x:-3.52,lean:.05,feet:[[-3.62,.08],[-3.44,.08]]},snd:[[.3,'step',{surf:'wood',soft:1}]]},
+ {t:LT(13)+2.2,dur:.5,set:{lean:.04,tilt:.12,hands:[L0(.27,1.0),L0(.45,1.34)]}}]);
 const halScared=t=>t>=T_HALL;
 
 // ================== EL NARRADOR SOBRE EL TABURETE (amanecer) ==================
@@ -61,10 +62,9 @@ function overlayBundle(g,K,st,t,o={}){const f=st.f,hip=st.x,lit=o.lit??1;let cx,
 function kitFrame(t,cam,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000';cbx.fillRect(0,0,W,H);irFeed(t,{});const cm=hh(t,cam,o.hhA??.22);
   const r=kitchenSet(cbx,t,cm,o),K=r.K;const st=charState(KIT,t,{breath:1});st.scared=kitScared(t);
   const night=r.night,mon=r.mon,gl=night&&(t<T_TAPE||t>=LT(16));
-  drawPerson(cbx,K,st,NAR,{dark:night?.5:.28,src:lsrc(K,[[MONX,1.05,MONZ-.15,[110,255,150],gl?.42:.12],[.55,1.9,2.9,[255,200,130],t<LT(2)?.34:0],[-.7,1.7,3.7,[130,170,255],night?.14:.05]])},t);
+  drawPerson(cbx,K,st,NAR,{dark:night?.5:.28,src:lsrc(K,[[MONX,1.05,MONZ-.15,[110,255,150],gl?.42:.12],[.55,1.9,2.9,[255,200,130],t<LT(2)?.34:0],[-.7,1.7,3.7,[130,170,255],night?.14:.05]]),elb:t>=LT(16)-.05?[1,0]:null,mid:t>=LT(16)-.05?liaHook({t,lit:1.1,backHand:1,eyes:t>=LT(17)+.05?2:0,smile:ease(clamp((t-(LT(17)+1.5))/1.8))}):null},t);
   drawWorld(cbx,K,r.QF,r.env);
   if(mon.mode==='hand')overlayMonitor(cbx,K,st,t,{lit:night?.9:1});
-  if(t>=LT(16)-.05)overlayBundle(cbx,K,st,t,{mode:'kit',dx:.15,cy:1.0,ang:-1.1,lit:.62,eyes:t>=LT(17)?2:0});
   r.st=st;return K}
 function nurFrame(t,cam,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000';cbx.fillRect(0,0,W,H);irFeed(t,{});const cm=hh(t,cam,o.hhA??.18),mode=o.mode||nurMode(t);
   const r=nurseryWorld(cbx,t,cm,{mode,tape:tapeN(t),stool:o.stool}),K=r.K;let st=null;
@@ -72,12 +72,11 @@ function nurFrame(t,cam,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000'
     // taburete
     drawPerson(cbx,K,st,TAPC,{dark:.2,src:lsrc(K,[[1.4,1.2,.6,[255,190,130],.3]])},t);
     // rollo de cinta en la mano libre
-    const h=st.hands[1].w,p=K.P(h[0],h[1],st.z);if(p){const sc=K.F/p[2];cbx.fillStyle='#111';cbx.beginPath();cbx.arc(p[0]+sc*.02,p[1],sc*.04,0,7);cbx.fill();cbx.fillStyle='#8a8a90';cbx.beginPath();cbx.arc(p[0]+sc*.02,p[1],sc*.018,0,7);cbx.fill()}}
+    const h=st.hands[1].w,p=(h[0]-st.x)*st.f>.17?K.P(h[0],h[1],st.z):null;if(p){const sc=K.F/p[2];cbx.fillStyle='#111';cbx.beginPath();cbx.arc(p[0]+sc*.02,p[1],sc*.04,0,7);cbx.fill();cbx.fillStyle='#8a8a90';cbx.beginPath();cbx.arc(p[0]+sc*.02,p[1],sc*.018,0,7);cbx.fill()}}
   else if(t<T_LIFT+2.6){st=charState(NUR,t,{breath:1});st.scared=nurScared(t);const dark=mode==='lit'?.2:.55;
-    drawPerson(cbx,K,st,NURC,{dark,src:lsrc(K,[[st.hands[1].w[0],st.hands[1].w[1],st.z,[110,255,150],mode==='lit'?.1:.5],[2.1,.4,3.4,[255,170,90],.12],[.5,2.3,1.9,[255,226,160],mode==='lit'?.3:0]])},t);
+    drawPerson(cbx,K,st,NURC,{dark,src:lsrc(K,[[st.hands[1].w[0],st.hands[1].w[1],st.z,[110,255,150],mode==='lit'?.1:.5],[2.1,.4,3.4,[255,170,90],.12],[.5,2.3,1.9,[255,226,160],mode==='lit'?.3:0]]),elb:t>=T_LIFT+.3?[1,0]:null,mid:t>=LIA_X0?liaHook({t,k:babyCarry(t),lit:1.15,alpha:liaMix(t)}):null},t);
     drawWorld(cbx,K,r.QF,r.env);
     const nz=nurMonVisible(t);if(nz)overlayMonitor(cbx,K,st,t,{lit:mode==='lit'?1:.95});
-    if(t>=T_LIFT&&t<T_LIFT+2.6)overlayBundle(cbx,K,st,t,{mode:'crib',lit:mode==='lit'?1:.45,eyes:0});
     r.st=st;return K}
   drawWorld(cbx,K,r.QF,r.env);
   if(o.who==='tap'){/* nada más */}
@@ -85,10 +84,9 @@ function nurFrame(t,cam,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000'
 const nurMonVisible=t=>t>=LT(8)-.1&&t<T_LIFT+2.6;
 function hallFrame(t,cam,o={}){cbx.setTransform(1,0,0,1,0,0);cbx.fillStyle='#000';cbx.fillRect(0,0,W,H);irFeed(t,{});const st0=charState(HAL,t,{breath:1});const cm=hh(t,cam,o.hhA??.2);cm.x+=o.cx??0;
   const r=hallSet(cbx,t,cm,{hx:st0.x}),K=r.K;const st=st0;st.scared=true;
-  drawPerson(cbx,K,st,HALC,{dark:.5,src:lsrc(K,[[st.hands[1].w[0],st.hands[1].w[1],st.z,[110,255,150],.55],[-.4,1.85,2.8,[255,210,140],.2]])},t);
+  drawPerson(cbx,K,st,HALC,{dark:.5,src:lsrc(K,[[st.hands[1].w[0],st.hands[1].w[1],st.z,[110,255,150],.55],[-.4,1.85,2.8,[255,210,140],.2]]),elb:t>=LT(13)-.05?[1,0]:null,mid:t>=LT(13)-.05?liaHook({t,lit:1.15}):null},t);
   drawWorld(cbx,K,r.QF||[],r.env);
   overlayMonitor(cbx,K,st,t,{lit:.95});
-  if(t>=LT(13)-.05)overlayBundle(cbx,K,st,t,{mode:'hall',dx:.18,cy:1.16,ang:-1.25,lit:.45,eyes:0});
   r.st=st;return K}
 function camLook(g,o={}){g.save();g.translate(W/2,H/2);const z=o.zoom||1;g.scale(z,z);const cx=clamp(o.cx??W/2,W/(2*z),W-W/(2*z)),cy=clamp(o.cy??H/2,H/(2*z),H-H/(2*z));g.translate(-cx,-cy);g.filter=`contrast(1.08) saturate(.95) brightness(${o.br??1.2})`;g.drawImage(CB,0,0);g.filter='none';g.restore()}
 function zshotG(g,t,ks,frame,cam,P0,z0,z1,dur,P1,o={}){const K=frame(t,cam,o),k=ease(clamp(ks/dur)),P=P1?P0.map((v,i)=>lerp(v,P1[i],k)):P0,p=K.P(...P);g.fillStyle='#000';g.fillRect(0,0,W,H);camLook(g,{zoom:lerp(z0,z1,k),cx:p?p[0]:W/2,cy:p?p[1]:H/2,br:o.br})}

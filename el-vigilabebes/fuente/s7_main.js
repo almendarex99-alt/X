@@ -21,7 +21,7 @@ const SC={
   close:(g,t,ks)=>ks<1.9?zshotG(g,t,ks,hallFrame,CAMH2,[-3.85,1.15,2.15],1.2,1.5,1.9,null,{br:1.6}):monitorShot(g,t,ks-1.9,{s0:2.05,s1:2.15,dur:2.0,fz0:1.1,fz1:1.3,focus:()=>irPt(.45,.9,3.05),hands:1,glowBg:1,cy0:960}),
   tape:(g,t,ks)=>ks<1.4?zshotG(g,t,ks,(tt,c,o)=>nurFrame(tt,c,Object.assign({who:'tap',stool:1,mode:'dawn'},o)),CAMT,[2.3,1.9,.9],1.15,1.5,1.4,null,{br:1.15}):t<LT(14)+3.4?camClose(g,t,ks-1.4):monitorShot(g,t,t-LT(14)-3.4,{s0:2.1,s1:2.2,dur:2.0,fz0:1.1,hands:1,glowBg:1,cy0:960,focus:()=>irPt(.45,.9,3.05)}),
   black:(g,t,ks)=>blackMon(g,t,ks,{s0:2.0,s1:2.25,dur:3.0,glowBg:.5}),
-  night2:(g,t,ks)=>zshotG(g,t,ks,kitFrame,CAMK,[.08,.98,2.55],1.35,1.95,5.8,null,{br:1.75}),
+  night2:(g,t,ks)=>zshotG(g,t,ks,kitFrame,CAMK,[-.05,.98,2.55],1.35,1.95,5.8,null,{br:1.75}),
   smile:(g,t,ks)=>babyFaceShot(g,t,ks),
   lull:(g,t,ks)=>blackMon(g,t,ks,{s0:2.2,s1:2.45,dur:3.6,glowBg:.8,over:(g2,t2,k2,m)=>{const e=clamp((t2-(LT(18)+1.9))/1.1);if(e<=0)return;const sx=m.bx,sy=m.by-140*m.s;[-1,1].forEach(d=>{glowAt(g2,sx+d*36*m.s,sy-22*m.s,34*m.s,[230,255,235],.55*e);g2.fillStyle=`rgba(240,255,245,${.9*e})`;g2.beginPath();g2.arc(sx+d*36*m.s,sy-22*m.s,3.4*m.s,0,7);g2.fill()})}})};
 // ================== MARCAS DE LA VISTA ==================
@@ -30,7 +30,7 @@ window.DATE=(L,t)=>clockStr(t);
 window.GLITCH=(t,L,k)=>{let a=0;
   if(t>T_ENT-.05&&t<T_ENT+.55)a=Math.max(a,.55);if(t>T_TURN1-.05&&t<T_TURN1+.2)a=Math.max(a,.5);if(L.i===6&&k<.3)a=Math.max(a,.4);
   if(L.i===11&&k<.4)a=Math.max(a,.5);if(t>T_FING-.05&&t<T_FING+.2)a=Math.max(a,.3);
-  if(t>T_TAPE-.05&&t<T_TAPE+.4)a=Math.max(a,.6);if(t>T_LON-.03&&t<T_LON+.15)a=Math.max(a,.25);if(t>T_LOFF-.03&&t<T_LOFF+.12)a=Math.max(a,.25);
+  if(t>T_TAPE-.05&&t<T_TAPE+.4)a=Math.max(a,.6);
   if(L.i===3&&k<.25)a=Math.max(a,.35);if(L.i===18&&k<.3)a=Math.max(a,.5);if(t>T_STAND+.5&&t<T_STAND+.65)a=Math.max(a,.4);
   return a};
 function osd(g,t,date){if(!date)return;g.save();g.font='60px VT';g.shadowColor='rgba(0,0,0,.8)';g.shadowBlur=6;

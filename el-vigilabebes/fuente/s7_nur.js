@@ -4,7 +4,7 @@ const CRX0=.35,CRX1=1.55,CRZ0=2.7,CRZ1=3.4;            // cuna contra la pared d
 const ENX=-.4,ENZ=3.05;                                  // dónde está la criatura (entre la cuna y el balancín)
 const RKX=-1.4,RKZ=3.0;                                  // balancín, mirando a la cuna
 const IRCAM={x:2.44,y:2.2,z:.4,yaw:-.8,pitch:-.45,F:540}; // la cámara del vigilabebés, montada alta en la pared derecha
-const babyIn=t=>t<T_LIFT;
+const babyIn=t=>t<LT(12)+.8;
 const rockAng=t=>{const k=clamp((t-(T_ENT-.5))/1.2);return t>T_TAPE+4?0:(.03*k)*Math.sin(t*1.7)+.004*Math.sin(t*.6)};
 const gridZ=(Q,x0,x1,y0,y1,z,c,o={})=>{const sx=o.sx||.6,sy=o.sy||.6;for(let x=x0;x<x1-1e-6;x+=sx){const x2=Math.min(x1,x+sx);for(let y=y0;y<y1-1e-6;y+=sy){const y2=Math.min(y1,y+sy);quadW(Q,[[x,y,z],[x,y2,z],[x2,y2,z],[x2,y,z]],c,o.f?{f:o.f,x0:x,x1:x2}:{})}}};
 const gridX=(Q,x,z0,z1,y0,y1,c,o={})=>{const sz=o.sz||.6,sy=o.sy||.6,dir=o.dir||1;for(let z=z0;z<z1-1e-6;z+=sz){const z2=Math.min(z1,z+sz);for(let y=y0;y<y1-1e-6;y+=sy){const y2=Math.min(y1,y+sy);quadW(Q,dir>0?[[x,y,z2],[x,y2,z2],[x,y2,z],[x,y,z]]:[[x,y,z],[x,y2,z],[x,y2,z2],[x,y,z2]],c)}}};
@@ -18,7 +18,7 @@ function rocker(Q,t,col){const th=rockAng(t),r=1.0,C0=[RKX,r],Cx=RKX+r*th,cs=Mat
   const S=[R(RKX-.3,.46,RKZ-.27),R(RKX+.28,.46,RKZ-.27),R(RKX+.28,.46,RKZ+.27),R(RKX-.3,.46,RKZ+.27)];Q.push({p:S,c:[170,140,112],bias:.15});
   lineItem(Q,[R(RKX-.3,.5,RKZ-.26),R(RKX-.33,1.0,RKZ-.26)],col.map(v=>v*1.05),.032,{bias:.14});lineItem(Q,[R(RKX-.3,.5,RKZ+.26),R(RKX-.33,1.0,RKZ+.26)],col.map(v=>v*1.05),.032,{bias:.14});
   for(let i=0;i<4;i++){const y=.62+i*.1;lineItem(Q,[R(RKX-.31-i*.004,y,RKZ-.26),R(RKX-.31-i*.004,y,RKZ+.26)],col,.018,{bias:.14})}}
-function nurseryWorld(g,t,cam,o={}){const Q=[],QF=[],mode=o.mode||'dark',ir=mode==='ir',lit=mode==='lit';
+function nurseryWorld(g,t,cam,o={}){const Q=[],QF=[],QB=[],QD=[],mode=o.mode||'dark',ir=mode==='ir',lit=mode==='lit';
   const env={lights:[],amb:.04,fall:.4,tint:[1,1,1],max:1.35};
   if(ir){env.amb=.03;env.fall=.2;env.lights.push({x:IRCAM.x-.1,y:IRCAM.y-.1,z:IRCAM.z+.1,i:(o.irPow??1)*2.7,on:1});env.max=1.05}
   else if(lit){env.amb=.17;env.fall=.34;env.max=1.1;env.tint=[1.06,1.0,.9];env.lights.push({x:.5,y:1.9,z:1.9,i:1.15,on:1});env.lights.push({x:-1.0,y:2.0,z:2.0,i:.4,on:1})}
@@ -26,28 +26,28 @@ function nurseryWorld(g,t,cam,o={}){const Q=[],QF=[],mode=o.mode||'dark',ir=mode
   else{env.amb=.06;env.fall=.5;env.tint=[.78,.9,1.18];env.lights.push({x:-.4,y:1.75,z:3.35,i:.4,on:1});env.lights.push({x:2.1,y:.5,z:3.38,i:.55*(o.nl??1),on:1})}
   const wallC=ir?[150,150,150]:[222,200,150],floorC=ir?[125,125,125]:[158,120,86],ceilC=ir?[140,140,140]:[226,226,222];
   // suelo y techo en cuadrículas finas (la luz de la cámara infrarroja se degrada con la distancia) y se extienden hacia delante (no hay pared frontal)
-  const NZ0=-3;for(let x=NX0;x<NX1-1e-6;x+=.5)for(let z=NZ0;z<NZ1-1e-6;z+=.5){const x2=Math.min(NX1,x+.5),z2=Math.min(NZ1,z+.5);quadW(Q,[[x,0,z2],[x2,0,z2],[x2,0,z],[x,0,z]],floorC,{f:plankF});quadW(Q,[[x,NH,z],[x2,NH,z],[x2,NH,z2],[x,NH,z2]],ceilC)}
-  gridZ(Q,NX0,NX1,0,NH,NZ1,wallC);gridX(Q,NX0,NZ0,NZ1,0,NH,wallC.map(v=>v*.92),{sz:.75});
+  const NZ0=-3;for(let x=NX0;x<NX1-1e-6;x+=.5)for(let z=NZ0;z<NZ1-1e-6;z+=.5){const x2=Math.min(NX1,x+.5),z2=Math.min(NZ1,z+.5);quadW(QB,[[x,0,z2],[x2,0,z2],[x2,0,z],[x,0,z]],floorC,{f:plankF});quadW(QB,[[x,NH,z],[x2,NH,z],[x2,NH,z2],[x,NH,z2]],ceilC)}
+  gridZ(QB,NX0,NX1,0,NH,NZ1,wallC);gridX(QB,NX0,NZ0,NZ1,0,NH,wallC.map(v=>v*.92),{sz:.75});
   // pared derecha con el hueco de la puerta
-  gridX(Q,NX1,NZ0,DOORN[0],0,NH,wallC.map(v=>v*.88),{dir:-1,sz:.75});gridX(Q,NX1,DOORN[1],NZ1,0,NH,wallC.map(v=>v*.88),{dir:-1});gridX(Q,NX1,DOORN[0],DOORN[1],2.05,NH,wallC.map(v=>v*.88),{dir:-1,sz:.9,sy:.45});
-  [[DOORN[0]-.07,DOORN[0]],[DOORN[1],DOORN[1]+.07]].forEach(([a,b])=>quadW(Q,[[NX1-.01,0,b],[NX1-.01,2.12,b],[NX1-.01,2.12,a],[NX1-.01,0,a]],ir?[230,230,230]:[236,232,222],{bias:.03}));
-  quadW(Q,[[NX1-.01,2.05,DOORN[1]],[NX1-.01,2.12,DOORN[1]],[NX1-.01,2.12,DOORN[0]],[NX1-.01,2.05,DOORN[0]]],ir?[230,230,230]:[236,232,222],{bias:.03});
-  quadW(Q,[[NX0,.01,NZ1-.005],[NX0,.11,NZ1-.005],[NX1,.11,NZ1-.005],[NX1,.01,NZ1-.005]],ir?[235,235,235]:[240,236,226],{bias:.05});
+  gridX(QB,NX1,NZ0,DOORN[0],0,NH,wallC.map(v=>v*.88),{dir:-1,sz:.75});gridX(QB,NX1,DOORN[1],NZ1,0,NH,wallC.map(v=>v*.88),{dir:-1});gridX(QB,NX1,DOORN[0],DOORN[1],2.05,NH,wallC.map(v=>v*.88),{dir:-1,sz:.9,sy:.45});
+  [[DOORN[0]-.07,DOORN[0]],[DOORN[1],DOORN[1]+.07]].forEach(([a,b])=>quadW(QD,[[NX1-.01,0,b],[NX1-.01,2.12,b],[NX1-.01,2.12,a],[NX1-.01,0,a]],ir?[230,230,230]:[236,232,222],{bias:.03}));
+  quadW(QD,[[NX1-.01,2.05,DOORN[1]],[NX1-.01,2.12,DOORN[1]],[NX1-.01,2.12,DOORN[0]],[NX1-.01,2.05,DOORN[0]]],ir?[230,230,230]:[236,232,222],{bias:.03});
+  quadW(QD,[[NX0,.01,NZ1-.005],[NX0,.11,NZ1-.005],[NX1,.11,NZ1-.005],[NX1,.01,NZ1-.005]],ir?[235,235,235]:[240,236,226],{bias:.05});
   // el hueco de la puerta deja ver el pasillo (luz tenue)
-  Q.push({p:[[NX1+1.0,0,DOORN[0]],[NX1+1.0,2.05,DOORN[0]],[NX1+1.0,2.05,DOORN[1]],[NX1+1.0,0,DOORN[1]]],c:ir?[90,90,90]:(lit?[190,160,110]:[40,36,40]),e:ir?.4:(lit?.5:.35),bias:-.5});
+  QB.push({p:[[NX1+1.0,0,DOORN[0]],[NX1+1.0,2.05,DOORN[0]],[NX1+1.0,2.05,DOORN[1]],[NX1+1.0,0,DOORN[1]]],c:ir?[90,90,90]:(lit?[190,160,110]:[40,36,40]),e:ir?.4:(lit?.5:.35),bias:-.5});
   // ventana con cortinas (ciudad de noche / luz de amanecer)
   const WP=[[-.85,2.15,NZ1-.012],[.05,2.15,NZ1-.012],[-.85,1.2,NZ1-.012],[.05,1.2,NZ1-.012]],dawn=mode==='dawn';
-  Q.push({p:[WP[0],WP[1],WP[3],WP[2]],c:[0,0,0],a:0,bias:.05,f:(g2,K)=>texQuad(g2,K,WP,300,320,x=>{if(ir){x.fillStyle='#050505';x.fillRect(0,0,300,320);x.strokeStyle='#bbb';x.lineWidth=12;x.strokeRect(0,0,300,320);x.beginPath();x.moveTo(150,0);x.lineTo(150,320);x.stroke();return}
+  QD.push({p:[WP[0],WP[1],WP[3],WP[2]],c:[0,0,0],a:0,bias:.05,f:(g2,K)=>texQuad(g2,K,WP,300,320,x=>{if(ir){x.fillStyle='#050505';x.fillRect(0,0,300,320);x.strokeStyle='#bbb';x.lineWidth=12;x.strokeRect(0,0,300,320);x.beginPath();x.moveTo(150,0);x.lineTo(150,320);x.stroke();return}
     const sk=x.createLinearGradient(0,0,0,320);sk.addColorStop(0,dawn?'#f2b98a':'#0b1630');sk.addColorStop(1,dawn?'#ffe2b8':'#233a68');x.fillStyle=sk;x.fillRect(0,0,300,320);if(!dawn){x.fillStyle='rgba(235,240,250,.95)';x.beginPath();x.arc(80,70,20,0,7);x.fill();x.fillStyle='rgba(255,205,125,.85)';[[200,250],[230,262],[60,270]].forEach(([a,b])=>x.fillRect(a,b,6,8))}
     x.fillStyle=dawn?'#6a5a52':'#04060c';x.fillRect(0,250,90,70);x.fillRect(150,225,110,95);x.strokeStyle=ir?'#bbb':'#e8e8ea';x.lineWidth=12;x.strokeRect(0,0,300,320);x.beginPath();x.moveTo(150,0);x.lineTo(150,320);x.stroke()},false)});
-  [[-.98,-.85],[.05,.18]].forEach(([a,b],i)=>quadW(Q,[[a,2.3,NZ1-.02],[b,2.3,NZ1-.02],[b,.9,NZ1-.02],[a,.9,NZ1-.02]].map(p=>p),ir?[200,200,200]:[150,190,205],{bias:.08}));
+  [[-.98,-.85],[.05,.18]].forEach(([a,b],i)=>quadW(QD,[[a,2.3,NZ1-.02],[b,2.3,NZ1-.02],[b,.9,NZ1-.02],[a,.9,NZ1-.02]].map(p=>p),ir?[200,200,200]:[150,190,205],{bias:.08}));
   // luna y estrellas pintadas sobre la cuna
   const MP=[[.55,2.0,NZ1-.012],[1.35,2.0,NZ1-.012],[.55,1.3,NZ1-.012],[1.35,1.3,NZ1-.012]];
-  Q.push({p:[MP[0],MP[1],MP[3],MP[2]],c:[0,0,0],a:0,bias:.05,f:(g2,K,it)=>texQuad(g2,K,MP,320,280,x=>{x.fillStyle=ir?'#ddd':'#f4e6a8';x.beginPath();x.arc(150,130,66,0,7);x.fill();x.fillStyle=ir?'#bbb':'#e2d08a';x.beginPath();x.arc(172,112,56,0,7);x.fill();x.fillStyle=ir?'#ddd':'#f4e6a8';x.beginPath();x.arc(122,138,50,0,7);x.fill();
+  QD.push({p:[MP[0],MP[1],MP[3],MP[2]],c:[0,0,0],a:0,bias:.05,f:(g2,K,it)=>texQuad(g2,K,MP,320,280,x=>{x.fillStyle=ir?'#ddd':'#f4e6a8';x.beginPath();x.arc(150,130,66,0,7);x.fill();x.fillStyle=ir?'#bbb':'#e2d08a';x.beginPath();x.arc(172,112,56,0,7);x.fill();x.fillStyle=ir?'#ddd':'#f4e6a8';x.beginPath();x.arc(122,138,50,0,7);x.fill();
     [[40,40],[270,50],[60,230],[262,210],[210,24],[30,150]].forEach(([a,b])=>{x.save();x.translate(a,b);x.beginPath();for(let i=0;i<10;i++){const r=i%2?7:16,an=i*Math.PI/5-Math.PI/2;x.lineTo(Math.cos(an)*r,Math.sin(an)*r)}x.closePath();x.fill();x.restore()})},{L:clamp((it.L||.3)*1.15+.04,0,1.1),fk:0,fc:[0,0,0]})});
   // alfombra redonda
   if(!ir){const RG=[[-.8,.006,1.4],[1.0,.006,1.4],[-.8,.006,2.4],[1.0,.006,2.4]];
-  Q.push({p:[RG[0],RG[1],RG[3],RG[2]],c:[0,0,0],a:0,bias:-.2,f:(g2,K,it)=>texQuad(g2,K,RG,360,200,x=>{x.fillStyle=ir?'#8a8a8a':'#7aa088';x.beginPath();x.ellipse(180,100,176,96,0,0,7);x.fill();x.strokeStyle=ir?'#ddd':'#e8e0c8';x.lineWidth=9;x.beginPath();x.ellipse(180,100,150,80,0,0,7);x.stroke()},{L:clamp((it.L||.3)*1.1,0,1.1),fk:0,fc:[0,0,0]})})}
+  QD.push({p:[RG[0],RG[1],RG[3],RG[2]],c:[0,0,0],a:0,bias:-.2,f:(g2,K,it)=>texQuad(g2,K,RG,360,200,x=>{x.fillStyle=ir?'#8a8a8a':'#7aa088';x.beginPath();x.ellipse(180,100,176,96,0,0,7);x.fill();x.strokeStyle=ir?'#ddd':'#e8e0c8';x.lineWidth=9;x.beginPath();x.ellipse(180,100,150,80,0,0,7);x.stroke()},{L:clamp((it.L||.3)*1.1,0,1.1),fk:0,fc:[0,0,0]})})}
   // cómoda contra la pared izquierda
   const dc=ir?[215,215,215]:[232,226,212];cube(Q,S0,NX0+.02,NX0+.55,0,.86,2.5,3.45,dc);for(let i=0;i<3;i++)quadW(Q,[[NX0+.56,.1+i*.25,2.55],[NX0+.56,.3+i*.25,2.55],[NX0+.56,.3+i*.25,3.4],[NX0+.56,.1+i*.25,3.4]],dc.map(v=>v*.86),{bias:.2});
   // ---- cuna: patas, colchón, barrotes delanteros/traseros/laterales, barandilla
@@ -58,7 +58,7 @@ function nurseryWorld(g,t,cam,o={}){const Q=[],QF=[],mode=o.mode||'dark',ir=mode
   for(let z=CRZ0+.08;z<CRZ1-.04;z+=.082){lineItem(Q,[[CRX0,.56,z],[CRX0,1.02,z]],cw,.014,{bias:.08});lineItem(Q,[[CRX1,.56,z],[CRX1,1.02,z]],cw,.014,{bias:.08})}
   cube(Q,S0,CRX0-.01,CRX0+.01,1.0,1.06,CRZ0,CRZ1,cw,{bias:.1});cube(Q,S0,CRX1-.01,CRX1+.01,1.0,1.06,CRZ0,CRZ1,cw,{bias:.1});
   // Lía dentro de la cuna (entre el colchón y los barrotes delanteros)
-  if(babyIn(t)){const bx=1.0,bz=3.0;Q.push({p:[[bx-.28,.56,bz],[bx+.28,.56,bz],[bx+.28,.74,bz]],c:[0,0,0],a:0,bias:.02,f:(g2,K,it)=>{const p=K.P(bx,.66,bz);if(!p)return;const sc=K.F/p[2];const br=1+.012*Math.sin(t*2.6);bundleDraw(g2,p[0],p[1],sc*1.0,0,{lit:ir?1.25:clamp((it.L||.2)*1.5+.15,.25,1.25),eyes:ir?1:1,fx:0});}})}
+  if(babyIn(t)){const bx=1.0,bz=3.0;Q.push({p:[[bx-.28,.56,bz],[bx+.28,.56,bz],[bx+.28,.74,bz]],c:[0,0,0],a:0,bias:.02,f:(g2,K,it)=>{const M=liaLyingM(K);if(!M)return;liaLayer(g2,M,{t,lit:ir?1.25:clamp((it.L||.2)*1.5+.15,.25,1.25),eyes:0},o.who==='tap'?1:1-liaMix(t))}})}
   // barrotes delanteros (por delante de Lía)
   for(let x=CRX0+.07;x<CRX1-.03;x+=.082)lineItem(QF,[[x,.56,CRZ0+.02],[x,1.02,CRZ0+.02]],cw,.014,{bias:.05});cube(QF,S0,CRX0,CRX1,1.0,1.06,CRZ0,CRZ0+.04,cw,{bias:.1});
   // móvil colgado sobre la cuna: sus figuras giran muy despacio
@@ -72,12 +72,12 @@ function nurseryWorld(g,t,cam,o={}){const Q=[],QF=[],mode=o.mode||'dark',ir=mode
     Q.push({p:[[2.1,.4,3.48],[2.15,.4,3.48],[2.15,.3,3.48]],c:[0,0,0],a:0,bias:.3,f:(g2,K)=>{const p=K.P(2.12,.35,3.48);if(!p)return;const sc=K.F/p[2];g2.fillStyle='#ffcc88';g2.beginPath();g2.arc(p[0],p[1],sc*.04,0,7);g2.fill();glowAt(g2,p[0],p[1],sc*(lit?.5:1.1),[255,170,90],lit?.25:.55*(o.nl??1))}})}
   if(o.stool)cube(Q,S0,TSTX-.22,TSTX+.22,0,STH,TSTZ-.22,TSTZ+.22,[168,128,84],{bias:.05});
   // interruptor junto a la puerta (pared derecha)
-  quadW(Q,[[NX1-.012,1.38,1.64],[NX1-.012,1.38,1.54],[NX1-.012,1.24,1.54],[NX1-.012,1.24,1.64]].map(p=>p),ir?[240,240,240]:[240,238,230],{bias:.1});
+  quadW(QD,[[NX1-.012,1.38,1.64],[NX1-.012,1.38,1.54],[NX1-.012,1.24,1.54],[NX1-.012,1.24,1.64]].map(p=>p),ir?[240,240,240]:[240,238,230],{bias:.1});
   // la cámara del vigilabebés, montada alta en la pared derecha: con su anillo de LED infrarrojos (se ven rojos muy tenues)
   if(!ir){const cx=NX1-.1,cy=2.2,cz=IRCAM.z,tp=o.tape||0;cube(Q,S0,cx-.04,cx+.1,cy-.05,cy+.05,cz-.06,cz+.06,[236,236,232],{bias:.08});
     Q.push({p:[[cx-.045,cy+.05,cz-.06],[cx-.045,cy+.05,cz+.06],[cx-.045,cy-.05,cz+.06],[cx-.045,cy-.05,cz-.06]],c:[0,0,0],a:0,bias:.15,f:(g2,K,it)=>{const p=K.P(cx-.045,cy,cz);if(!p)return;const sc=K.F/p[2];g2.fillStyle='#0a0a0c';g2.beginPath();g2.arc(p[0],p[1],sc*.032,0,7);g2.fill();g2.fillStyle='#223';g2.beginPath();g2.arc(p[0],p[1],sc*.018,0,7);g2.fill();
       for(let i=0;i<8;i++){const a=i*Math.PI/4,lx=p[0]+Math.cos(a)*sc*.046,ly=p[1]+Math.sin(a)*sc*.046,cov=tp>=3||(tp>=2&&i>=2&&i<6)||(tp>=1&&i<3);g2.fillStyle=cov?'#050505':'#3a0808';g2.beginPath();g2.arc(lx,ly,Math.max(1.2,sc*.008),0,7);g2.fill();if(!cov&&mode!=='lit'&&mode!=='dawn')glowAt(g2,lx,ly,Math.max(3,sc*.03),[255,40,30],.5)}}})}
-  const K=cam3(cam);drawWorld(g,K,Q,env);return {K,env,QF,mode}}
+  const K=cam3(cam);drawWorld(g,K,QB,env);drawWorld(g,K,QD,env);drawWorld(g,K,Q,env);return {K,env,QF,mode}}
 
 // ================== LA CRIATURA (solo existe en la imagen infrarroja) ==================
 const ENTC={s:1.22,top:[232,235,232],pants:[232,235,232],shoe:[232,235,232],skin:[238,240,236],hair:'#101010',longHair:1,dress:1,headK:.9,surf:'wood',noFace:1};
@@ -122,7 +122,7 @@ const NUR=mkChar(NURC,{x:3.3,z:2.3,hy:.93,f:-1,lean:.04,head:1,tilt:0,feet:[[3.2
  // línea 12: da un paso, se inclina sobre la cuna, recoge a Lía con el brazo libre y se retira de espaldas sin soltar el monitor
  {t:LT(12)+.1,dur:.4,step:1,set:{x:1.85,lean:.3,feet:[[1.92,.08],[1.8,.08]],hands:[W0(1.5,1.12),W0(1.2,1.36)]},snd:STP},
  {t:LT(12)+.5,dur:.55,set:{x:1.85,hy:.78,lean:.6,tilt:.2,feet:[[1.95,.08],[1.75,.08]],hands:[W0(1.16,.86),W0(1.2,1.36)]}},
- {t:T_LIFT,dur:.65,set:{x:1.85,hy:.93,lean:.1,tilt:.08,feet:[[1.92,.08],[1.8,.08]],hands:[L0(.19,1.16),L0(.47,1.38)]}},
+ {t:T_LIFT,dur:.65,set:{x:1.85,hy:.93,lean:.1,tilt:.08,feet:[[1.92,.08],[1.8,.08]],hands:[L0(.27,1.0),L0(.47,1.38)]}},
  {t:T_LIFT+.7,dur:.3,step:1,set:{x:2.05,lean:.04,feet:[[2.12,.08],[2.0,.08]]},snd:STP},{t:T_LIFT+1.05,dur:.3,step:1,set:{x:2.3,feet:[[2.37,.08],[2.25,.08]]},snd:STP},{t:T_LIFT+1.4,dur:.3,step:1,set:{x:2.55,feet:[[2.62,.08],[2.5,.08]]},snd:STP},
  {t:T_LIFT+1.75,dur:.3,step:1,set:{x:2.8,feet:[[2.87,.08],[2.75,.08]]},snd:STP},{t:T_LIFT+2.1,dur:.3,step:1,set:{x:3.05,feet:[[3.12,.08],[3.0,.08]]},snd:STP}]);
 const nurScared=t=>t>=LT(8)+2.0;
@@ -139,7 +139,7 @@ function irFeed(t,o={}){
   if(on){const cam=Object.assign({},IRCAM);if(zr>1.05){cam.yaw+=Math.atan((fx-540)/IRCAM.F)*.97;cam.pitch-=Math.atan((fy-405)/IRCAM.F)*.97;cam.F=IRCAM.F*zr}
     const r=nurseryWorld(irw,t,cam,{mode:'ir',irPow:Math.max(.12,pw)}),K=r.K;
     // quién está en la habitación en este instante (la cámara los ve a todos, y ellos no ven a la criatura)
-    if(t>=LT(12)-.5&&t<T_LIFT+1.2){const st=charState(NUR,t,{breath:1});st.scared=true;const cfgN=Object.assign({},NURC,{top:[170,172,180],pants:[160,164,176],shoe:[230,230,230]});drawPerson(irw,K,st,cfgN,{dark:.1,src:[]},t);r.nst=st}
+    if(t>=LT(12)-.5&&t<T_LIFT+1.2){const st=charState(NUR,t,{breath:1});st.scared=true;const cfgN=Object.assign({},NURC,{top:[170,172,180],pants:[160,164,176],shoe:[230,230,230]});drawPerson(irw,K,st,cfgN,{dark:.1,src:[],elb:t>=T_LIFT+.3?[1,0]:null,mid:t>=LIA_X0?liaHook({t,k:babyCarry(t),lit:1.2,alpha:liaMix(t)}):null},t);r.nst=st}
     if(entVis(t)&&entityFlicker(t)){const st=charState(ENT,t,{breath:1});const fc=entFace(t);const head=lerp(1,.3,Math.min(1,fc*1.6));st.head=head;const cfgE=Object.assign({},ENTC);drawPerson(irw,K,st,cfgE,{dark:.0,src:[]},t);
       if(fc>.25){const hw=headW(st,ENTC);const pr=K.P(hw[0],hw[1]+.01,st.z);if(pr){const sc=K.F/pr[2],rr0=sc*.1*ENTC.s*.95;
         // tapa la cabeza de perfil con la de frente (el giro: la cara pasa de ser un perfil estrecho a mostrarse entera)

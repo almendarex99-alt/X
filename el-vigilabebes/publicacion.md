@@ -10,7 +10,7 @@
   3. En la pantalla, Lía duerme. Junto al balancín hay alguien de pie. Cree que es la sombra, hasta que gira la cabeza hacia la cámara.
   4. Coge el monitor y corre por el pasillo. Enciende la luz del cuarto: Lía duerme y el rincón está vacío.
   5. Apaga la luz y mira la pantalla: sigue ahí, a dos pasos de la cuna, con un dedo sobre los labios: «No la despiertes».
-  6. Coge a Lía y sale de espaldas sin quitar los ojos de la pantalla. Cierra la puerta. En la pantalla, ella se queda mirando la cuna vacía.
+  6. Coge a Lía y sale de espaldas sin quitar los ojos de la pantalla. Con las dos manos ocupadas (Lía en un brazo, el monitor en la otra), cierra la puerta empujándola con el pie. En la pantalla, ella se queda mirando la cuna vacía.
   7. Al amanecer tapa con cinta los LED infrarrojos de la cámara. Sin esa luz ya no puede verla. La pantalla se queda negra y entonces es peor: por el altavoz se oye una respiración.
   8. A la noche siguiente, con Lía en brazos, el monitor sigue sin mostrar nada, pero el altavoz sigue encendido. Lía abre los ojos y sonríe a algo por encima de su hombro.
   9. El monitor, apagado, susurra: «Duérmete ya…».
@@ -22,10 +22,14 @@
   - El reloj de pared de la cocina: 10:00, 2:59, 3:00 y otra vez 3:00.
 - **Cada acción tiene su sonido:**
   - El monitor al apoyarse en la mesa, el siseo analógico y el chasquido de apertura de VOX cuando «habla».
-  - Los pasos por el pasillo, el interruptor, la puerta y el pestillo.
+  - Los pasos por el pasillo, el interruptor, la puerta (empujada con el pie) y el pestillo.
   - La cinta al despegarse y al pegarse sobre cada LED.
   - La respiración de Lía y, después, la que sale del altavoz al ritmo de la barra de LED.
 - **Hitbox y coherencia:** la silla, la mesa, la cuna, el balancín y el marco de la puerta son sólidos del escenario 3D. La criatura nunca cruza muebles ni paredes: aparece y desaparece por el rincón y por la puerta abierta, y el narrador retrocede sin atravesar la cuna.
+  - Lía en brazos: va en vertical contra el pecho del padre, sentada sobre su antebrazo y con la cabeza junto a su cuello, con la otra mano en la espalda. El brazo la rodea por delante y no la atraviesa. Lleva el mismo gorrito azul y la misma manta que en el primer plano. Al levantarla de la cuna, gira y sube en un arco continuo, y la luz verde del monitor le llega cuando el padre se inclina sobre ella.
+  - En la noche siguiente, la silla está un poco más atrás para que Lía no choque con el canto de la mesa.
+  - Los personajes tienen cadera y glúteos: al sentarse, la pelvis se apoya en el asiento y los muslos salen de ella sin huecos.
+  - La ventana del cuarto y su cortina van encima de la pared y no se mezclan con los paneles, ni con la luz normal ni en infrarrojo.
 
 ## Título (YouTube Shorts)
 Mi vigilabebés mostró a alguien junto a la cuna… pero en la habitación no había nadie 👶📺😨 #shorts
