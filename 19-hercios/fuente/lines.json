@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara uno del taller de una fábrica. El que está de espaldas soy yo. Lo que tengo detrás, no.",
+"say": "Esta es la cámara uno del taller de una fábrica. El que está de espaldas soy yo. Lo que tengo detrás, no.",
+"cap1": "LO QUE TENGO",
+"cap2": "*DETRÁS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tandy",
+"voice": "n",
+"text": "En mil novecientos noventa y ocho, un ingeniero inglés explicó por qué su laboratorio parecía encantado.",
+"say": "En mil novecientos noventa y ocho, un ingeniero inglés explicó por qué su laboratorio parecía encantado.",
+"cap1": "1998",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hz",
+"voice": "n",
+"text": "Un extractor nuevo vibraba a diecinueve hercios. No se oye, pero hace temblar el ojo. Y se ven figuras grises.",
+"say": "Un extractor nuevo vibraba a diecinueve hercios. No se oye, pero hace temblar el ojo. Y se ven figuras grises.",
+"cap1": "19",
+"cap2": "*HERCIOS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "job",
+"voice": "n",
+"text": "Ese año yo era vigilante de noche en una fábrica. En marzo instalaron un extractor nuevo en el taller.",
+"say": "Ese año yo era vigilante de noche en una fábrica. En marzo instalaron un extractor nuevo en el taller.",
+"cap1": "UN EXTRACTOR",
+"cap2": "*NUEVO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dread",
+"voice": "n",
+"text": "Desde entonces, en cada ronda sentía frío en la nuca, y algo gris en el borde de la vista.",
+"say": "Desde entonces, en cada ronda sentía frío en la nuca, y algo gris en el borde de la vista.",
+"cap1": "ALGO",
+"cap2": "*GRIS*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "turn",
+"voice": "n",
+"text": "Me giraba con la linterna, y no había nadie.",
+"say": "Me giraba con la linterna, y no había nadie.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "vise",
+"voice": "n",
+"text": "Una noche vi que la hoja de sierra del tornillo de banco temblaba sola.",
+"say": "Una noche vi que la hoja de sierra del tornillo de banco temblaba sola.",
+"cap1": "TEMBLABA",
+"cap2": "*SOLA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "off",
+"voice": "n",
+"text": "Apagué el extractor. La hoja se quedó quieta, y el frío desapareció.",
+"say": "Apagué el extractor. La hoja se quedó quieta, y el frío desapareció.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tapes",
+"voice": "n",
+"text": "Para estar seguro, revisé las cintas de las cámaras de esas noches.",
+"say": "Para estar seguro, revisé las cintas de las cámaras de esas noches.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noeyes",
+"voice": "n",
+"text": "Pero las cámaras no tienen ojos que vibren.",
+"say": "Pero las cámaras no tienen ojos que vibren.",
+"cap1": "NO TIENEN",
+"cap2": "*OJOS*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "closer",
+"voice": "n",
+"text": "Estaba en todas las cintas. Detrás de mí. Cada noche, un poco más cerca.",
+"say": "Estaba en todas las cintas. Detrás de mí. Cada noche, un poco más cerca.",
+"cap1": "CADA NOCHE",
+"cap2": "*MÁS CERCA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "letme",
+"voice": "n",
+"text": "El extractor no me hacía ver cosas. Me dejaba verlo.",
+"say": "El extractor no me hacía ver cosas. Me dejaba verlo.",
+"cap1": "ME DEJABA",
+"cap2": "*VERLO*",
+"pad": 0.6,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "tonight",
+"voice": "n",
+"text": "Esta noche lo he dejado apagado. En la cámara uno, el taller está vacío.",
+"say": "Esta noche lo he dejado apagado. En la cámara uno, el taller está vacío.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cold",
+"voice": "n",
+"text": "Pero hace un rato que vuelvo a sentir el frío en la nuca.",
+"say": "Pero hace un rato que vuelvo a sentir el frío en la nuca.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "chair",
+"voice": "n",
+"text": "Y en la cámara tres, la de esta sala, hay alguien de pie detrás de mi silla.",
+"say": "Y en la cámara tres, la de esta sala, hay alguien de pie detrás de mi silla.",
+"cap1": "DETRÁS DE",
+"cap2": "*MI SILLA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "No pienso girarme.",
+"say": "No pienso girarme.",
+"cap1": "NO PIENSO",
+"cap2": "*GIRARME*",
+"pad": 0,
+"fx": "stinger",
+"speed": 0.97,
+"tail": 6.2
+}
+]
