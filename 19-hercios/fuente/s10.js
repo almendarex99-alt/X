@@ -933,6 +933,7 @@ window.DATE=()=>'';
 const CAMCUTS=[1,2,3,4,6,8,9,10,12,13].map(LT);
 const CUTS=[MT1,LT(11),LT(2)+3.75,LT(2)+5.25,LT(13)+N6_LOOK,LT(13)+N6_LOST,...CAMCUTS];
 window.GLITCH=(t,L,k)=>{let a=0;CUTS.forEach((c,i)=>{const d=t-c;if(d>-.04&&d<.16)a=Math.max(a,(1-Math.abs(d-.03)/.13)*(i<6?.6:.45))});return a};
+window.TEXT_OFF=WT(15,2.2);   // la cosa termina de inclinarse y mira a cámara sin texto encima
 // ================== SONIDO (cada efecto anclado a lo que se ve) ==================
 // NEV: sucesos de cada noche en su tiempo (u). Cada noche se oye en los planos que la enseñan en directo
 // (las cintas de CCTV no graban sonido: en las cintas solo suena el vídeo).

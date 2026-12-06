@@ -22,9 +22,10 @@ function scene(g,t,forLoop){
   // franjas de cine arriba y abajo con degradado
   const tg=g.createLinearGradient(0,0,0,360);tg.addColorStop(0,'rgba(0,0,0,.75)');tg.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=tg;g.fillRect(0,0,W,360);
   const bg=g.createLinearGradient(0,H-520,0,H);bg.addColorStop(0,'rgba(0,0,0,0)');bg.addColorStop(1,'rgba(0,0,0,.8)');g.fillStyle=bg;g.fillRect(0,H-520,W,520);
-  if(!forLoop){if(L.cap1)big(g,L.cap1,(window.CAP_Y||[560,705])[0],L.cap1.length>16?96:120,k-.08);if(L.cap2)big(g,L.cap2,(window.CAP_Y||[560,705])[1],L.cap2.length>16?92:124,k-.35)}
+  const txtOff=window.TEXT_OFF!=null&&t>=window.TEXT_OFF;   // opcional: quitar rótulos y subtítulos antes del susto final
+  if(!forLoop&&!txtOff){if(L.cap1)big(g,L.cap1,(window.CAP_Y||[560,705])[0],L.cap1.length>16?96:120,k-.08);if(L.cap2)big(g,L.cap2,(window.CAP_Y||[560,705])[1],L.cap2.length>16?92:124,k-.35)}
   if(window.SMALLS&&window.SMALLS[L.i])small(g,window.SMALLS[L.i],1210,k-.9,{size:38});
-  if(window.SUBS&&!forLoop){g.save();g.font='700 50px Inter';g.textAlign='center';g.lineJoin='round';const words=L.text.split(' ');const lines=[];let cur='';
+  if(window.SUBS&&!forLoop&&!txtOff){g.save();g.font='700 50px Inter';g.textAlign='center';g.lineJoin='round';const words=L.text.split(' ');const lines=[];let cur='';
     words.forEach(w=>{const tr=cur?cur+' '+w:w;if(g.measureText(tr).width>820&&cur){lines.push(cur);cur=w}else cur=tr});lines.push(cur);
     const per=Math.max(1,Math.ceil(lines.length/Math.ceil(lines.length/2)));const chunk=Math.min(Math.floor((k/Math.max(L.dur,.1))*Math.ceil(lines.length/2)),Math.ceil(lines.length/2)-1);
     const show=lines.slice(chunk*2,chunk*2+2);show.forEach((l,i)=>{const y=(window.SUBS_Y||1270)+i*66;g.strokeStyle='rgba(0,0,0,.95)';g.lineWidth=10;g.strokeText(l,W/2-30,y);g.fillStyle='#f2ece0';g.fillText(l,W/2-30,y)});g.restore()}
