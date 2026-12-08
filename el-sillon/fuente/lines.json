@@ -1,0 +1,170 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de mi salón. Nadie lo empuja. Y ahora, alguien se acaba de sentar.",
+"say": "Esta es la cámara de mi salón. Nadie lo empuja. Y ahora, alguien se acaba de sentar.",
+"cap1": "ALGUIEN SE",
+"cap2": "*HA SENTADO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "police",
+"voice": "n",
+"text": "En mil novecientos setenta y siete, en Enfield, Londres, una policía vio una silla deslizarse sola más de un metro. Lo firmó en su declaración.",
+"say": "En mil novecientos setenta y siete, en Enfield, Londres, una policía vio una silla deslizarse sola más de un metro. Lo firmó en su declaración.",
+"cap1": "UNA POLICÍA",
+"cap2": "*LO VIO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tape",
+"voice": "n",
+"text": "Luego, una niña de la casa empezó a hablar con la voz ronca de un hombre muerto. Decía: «Me morí en el sillón de la esquina».",
+"say": "Luego, una niña de la casa empezó a hablar con la voz ronca de un hombre muerto. Decía:",
+"cap1": "LA VOZ",
+"cap2": "*DE UN MUERTO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97,
+"quote": "Me morí en el sillón de la esquina."
+},
+{
+"scene": "ad",
+"voice": "n",
+"text": "En dos mil tres alquilé un piso viejo en Zaragoza. Venía con un sillón. El inquilino anterior había muerto sentado en él.",
+"say": "En dos mil tres alquilé un piso viejo en Zaragoza. Venía con un sillón. El inquilino anterior había muerto sentado en él.",
+"cap1": "MURIÓ",
+"cap2": "*SENTADO EN ÉL*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cams",
+"voice": "n",
+"text": "Lo dejé en su esquina y puse dos cámaras: una en el salón y otra en el pasillo.",
+"say": "Lo dejé en su esquina y puse dos cámaras: una en el salón y otra en el pasillo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "first",
+"voice": "n",
+"text": "La primera noche, a las tres y treinta y tres, se movió diez centímetros. Por la mañana había dos rayas en el parquet.",
+"say": "La primera noche, a las tres y treinta y tres, se movió diez centímetros. Por la mañana había dos rayas en el parquet.",
+"cap1": "DOS RAYAS",
+"cap2": "*EN EL PARQUET*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "sat",
+"voice": "n",
+"text": "La segunda noche salió de la esquina, se giró hacia la cámara, y el cojín se hundió.",
+"say": "La segunda noche salió de la esquina, se giró hacia la cámara, y el cojín se hundió.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hall",
+"voice": "n",
+"text": "La tercera noche apareció en el pasillo, delante de la puerta de mi cuarto.",
+"say": "La tercera noche apareció en el pasillo, delante de la puerta de mi cuarto.",
+"cap1": "DELANTE DE",
+"cap2": "*MI PUERTA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "street",
+"voice": "n",
+"text": "Lo bajé a la calle, junto al contenedor. Esa noche llovió.",
+"say": "Lo bajé a la calle, junto al contenedor. Esa noche llovió.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "back",
+"voice": "n",
+"text": "A las tres y treinta y tres, la puerta de casa se abrió sola, y el sillón entró, empapado.",
+"say": "A las tres y treinta y tres, la puerta de casa se abrió sola, y el sillón entró, empapado.",
+"cap1": "ENTRÓ",
+"cap2": "*EMPAPADO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "chain",
+"voice": "n",
+"text": "Volvió a su esquina. Lo até al radiador con una cadena.",
+"say": "Volvió a su esquina. Lo até al radiador con una cadena.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "sit",
+"voice": "n",
+"text": "Anoche me senté en él, para demostrarme que no pasaba nada. Me dormí.",
+"say": "Anoche me senté en él, para demostrarme que no pasaba nada. Me dormí.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "throw",
+"voice": "n",
+"text": "A las tres y treinta y tres, la cadena se tensó, y el sillón me tiró al suelo.",
+"say": "A las tres y treinta y tres, la cadena se tensó, y el sillón me tiró al suelo.",
+"cap1": "ME TIRÓ",
+"cap2": "*AL SUELO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "voice",
+"voice": "n",
+"text": "El cojín se hundió. Y el micrófono grabó una voz ronca: «Es mi sitio».",
+"say": "El cojín se hundió. Y el micrófono grabó una voz ronca:",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97,
+"quote": "Es mi sitio."
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Hoy el dueño me ha dicho la verdad. Al de antes no lo encontraron en el sillón. Lo encontraron en el suelo, delante de él.",
+"say": "Hoy el dueño me ha dicho la verdad. Al de antes no lo encontraron en el sillón. Lo encontraron en el suelo, delante de él.",
+"cap1": "EN EL SUELO",
+"cap2": "*DELANTE DE ÉL*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 3.6
+}
+]
