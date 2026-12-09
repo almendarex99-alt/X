@@ -8,5 +8,6 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | Nº | Título | Carpeta |
 |----|--------|---------|
 | 1 | NO LE HAGAS FOTOS | `no-le-hagas-fotos/` |
+| 2 | NINGUNA VOLVÍA | `ninguna-volvia/` |
 
-**Siguiente número: Nº 2/100.**
+**Siguiente número: Nº 3/100.**
