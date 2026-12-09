@@ -11,8 +11,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 2 | NINGUNA VOLVÍA | `ninguna-volvia/` |
 | 3 | DI MI NOMBRE | `di-mi-nombre/` |
 | 4 | NO LA MIRES | `no-la-mires/` |
+| 5 | LA DEL ESPEJO | `la-del-espejo/` |
 
-**Siguiente número: Nº 5/100.**
+**Siguiente número: Nº 6/100** (tipo A).
 
 ## Rotación de tipos
 
