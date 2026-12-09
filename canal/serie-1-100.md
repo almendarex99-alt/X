@@ -10,8 +10,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 1 | NO LE HAGAS FOTOS | `no-le-hagas-fotos/` |
 | 2 | NINGUNA VOLVÍA | `ninguna-volvia/` |
 | 3 | DI MI NOMBRE | `di-mi-nombre/` |
+| 4 | NO LA MIRES | `no-la-mires/` |
 
-**Siguiente número: Nº 4/100.**
+**Siguiente número: Nº 5/100.**
 
 ## Rotación de tipos
 
