@@ -9,5 +9,29 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 |----|--------|---------|
 | 1 | NO LE HAGAS FOTOS | `no-le-hagas-fotos/` |
 | 2 | NINGUNA VOLVÍA | `ninguna-volvia/` |
+| 3 | DI MI NOMBRE | `di-mi-nombre/` |
 
-**Siguiente número: Nº 3/100.**
+**Siguiente número: Nº 4/100.**
+
+## Rotación de tipos
+
+Cada vídeo tiene la misma calidad y el mismo formato (cámara, voz, subtítulos, cartela con su número). Lo que cambia es el tipo de terror, por turnos:
+
+| Tipo | Qué es | Cámara | Sangre |
+|------|--------|--------|--------|
+| **A** | Gráfico y terrorífico: súper sangriento y detallado | A color, para que la sangre se vea roja | Mucha y detallada |
+| **B** | Terror analógico sangriento y detallado | VHS o vigilancia en blanco y negro o infrarrojos, con fallos de cinta | Mucha y detallada, en gris o casi negra |
+| **C** | Terror normal o terror analógico, sin sangre | Cualquiera | Ninguna |
+
+Orden: A → B → C, y vuelta a empezar.
+
+| Nº | Tipo |
+|----|------|
+| 1 | C |
+| 2 | C |
+| 3 | A |
+| 4 | B |
+| 5 | C |
+| 6 | A |
+
+Los vídeos de tipo A y B llevan en `publicacion.md` un aviso de contenido gráfico para cada plataforma.
