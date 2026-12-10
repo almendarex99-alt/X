@@ -457,7 +457,7 @@ for c in cues:
     elif ty == 'typing':
         k = at
         while k < end:
-            n = int(SR * .05); x = np.arange(n) / SR; add(bp(rng.normal(0, 1, n), 2000, 8000) * np.exp(-x*250) + np.sin(2*np.pi*rng.uniform(160, 230)*x) * np.exp(-x*90) * .5, k, .13, pan=.35)
+            n = int(SR * .05); x = np.arange(n) / SR; add(bp(rng.normal(0, 1, n), 2000, 8000) * np.exp(-x*250) + np.sin(2*np.pi*rng.uniform(160, 230)*x) * np.exp(-x*90) * .5, k, .13 * c.get('gain', 1.0), pan=.35)
             k += rng.uniform(.06, .19) if rng.uniform() < .85 else rng.uniform(.3, .7)
     elif ty == 'tvon':
         n = int(SR * 1.0); x = np.arange(n) / SR
@@ -615,7 +615,7 @@ for c in cues:
         add(s, at, .55, pan=-.45)
         if ty == 'timer': seg(at + .1, at + 6.0, lambda x, n: (np.sin(2*np.pi*100*x) + .4*np.sin(2*np.pi*200*x)) * .5, .02, pan=-.45)
     elif ty == 'paper':
-        n = int(SR * 1.2); x = np.arange(n) / SR; add(bp(rng.normal(0, 1, n), 1200, 9000) * (.4 + .6*np.abs(np.sin(2*np.pi*5*x))) * np.sin(np.pi*x/1.2) ** .6, at, .45, pan=-.35)
+        n = int(SR * 1.2); x = np.arange(n) / SR; add(bp(rng.normal(0, 1, n), 1200, 9000) * (.4 + .6*np.abs(np.sin(2*np.pi*5*x))) * np.sin(np.pi*x/1.2) ** .6, at, .45 * c.get('gain', 1.0), pan=-.35)
     elif ty == 'rainwin':
         seg(at, end, lambda x, n: bp(rng.normal(0, 1, n), 500, 9000) * .8, .12)
     elif ty == 'whine':

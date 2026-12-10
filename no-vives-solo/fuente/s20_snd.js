@@ -100,5 +100,8 @@ snd(L2END,'z_tapecut');snd(L2END,'z_static',{end:TITLE_IN[0]});snd(TITLE_IN[0],'
 // ---------- la última: el candado que se mueve solo ----------
 {const t0=LT(94);snd(t0+.4,'n_lock',{end:L95END,per:1.43,pan:P_ALT26});zoomS(t0,[[0,7.5]]);snd(LT(95),'z_sting',{gain:.9});snd(LT(95)+.2,'sub',{end:L95END})}
 snd(L95END,'z_tapecut');snd(L95END,'z_static',{end:TAPE_END+.05});snd(TAPE_END,'hit');snd(TAPE_END,'w_title');
+// el boli, el rotulador, el teletipo y el papel: bajos, y aún más bajos mientras habla la voz
+{const DRAW={pen:.22,z_marker:1,typing:1,paper:1};const talk=(a,b)=>TL.lines.some(l=>a<l.t+l.dur+.15&&b>l.t-.15);
+  SNDS.forEach(([t,ty,o])=>{if(!(ty in DRAW))return;const b=o.end||t+.6;o.gain=(o.gain??DRAW[ty])*(talk(t,b)?.22:.55)})}
 CUTS.forEach(t=>snd(t-.02,"glitch"));
 {const ex=[];SNDS.forEach(([t,ty,o])=>ex.push([t,ty,o]));window.EXTRA_CUES=ex}
