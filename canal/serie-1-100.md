@@ -12,8 +12,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 3 | DI MI NOMBRE | `di-mi-nombre/` |
 | 4 | NO LA MIRES | `no-la-mires/` |
 | 5 | LA DEL ESPEJO | `la-del-espejo/` |
+| 6 | LOS MUERTOS NO SANGRAN | `los-muertos-no-sangran/` |
 
-**Siguiente número: Nº 6/100** (tipo A).
+**Siguiente número: Nº 7/100** (tipo B).
 
 ## Rotación de tipos
 
@@ -35,5 +36,6 @@ Orden: A → B → C, y vuelta a empezar.
 | 4 | B |
 | 5 | C |
 | 6 | A |
+| 7 | B |
 
 Los vídeos de tipo A y B llevan en `publicacion.md` un aviso de contenido gráfico para cada plataforma.
