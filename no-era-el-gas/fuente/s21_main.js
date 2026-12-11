@@ -13,7 +13,7 @@ function world3DS(x,rs,o){if(window.DBGZ){o=Object.assign({},o,{zoom:DBGZ.z,at:D
   sleeperItem(Q,rs,lit,env);(rs.people||[]).forEach(f=>figPush20(Q,Object.assign({t:rs.t},f),lit,env));if(rs.extra)rs.extra(Q,lit,env);
   const cam=o.cam||CAMW,K=cam3((o.zoom||1)>1.001?zoomCam(cam,o.at,o.zoom):cam);
   rcx.setTransform(1,0,0,1,0,0);rcx.fillStyle='#000';rcx.fillRect(0,0,W,H);drawWorld(rcx,K,Q,env);if(o.post)o.post(rcx,K,rs);return K}
-function sShot(g,t,key,st,zl,u,o={}){const off=t-u;heldShot(g,t,key,(x,th)=>{const v=th-off,rs=st(v);world3DS(x,rs,Object.assign(zat(zl,v),{post:o.post}));wifiCam(x,RC,th,Object.assign({ir:rs.ir},o.grade?o.grade(v,rs):{}))});
+function sShot(g,t,key,st,zl,u,o={}){const off=t-u;heldShot(g,t,key,(x,th)=>{const v=Math.max(zl[0][0],th-off),rs=st(v);world3DS(x,rs,Object.assign(zat(zl,v),{post:o.post}));wifiCam(x,RC,th,Object.assign({ir:rs.ir},o.grade?o.grade(v,rs):{}))});
   const rs=st(tl(t)-off),z=mixAt(zl.map(([a,z])=>[a,z]),u);SHOT={kind:'wifi',date:rs.date||'11-12-2026',sec:rs.clock,ir:rs.ir,zoom:z,live:o.live,ff:rs.ff??o.ff,alerts:o.alerts};return rs}
 // ---------- las figuras ----------
 const herFig=(P,rs,o={})=>Object.assign({pose:P,cfg:VIEJA,lk:rs.ir?1.2:1,f:Object.assign({glow:rs.ir?1:0,old:1},o.f||{}),bias:o.bias??.3},o.fig||{});
@@ -57,7 +57,7 @@ function tarjetaState(u){const rs=sBase({ir:1,t:u,clock:hms(3,21,40)+u,date:'04-
 // todas las noches (cada vez más cerca); también después de cambiar la caldera
 const NIGHTS=[['06-11-2026',hms(2,58,0),[1.05,3.5,PI-.15],0],['13-11-2026',hms(3,40,0),[.3,3.4,PI-.1],0],['20-11-2026',hms(2,17,0),[-.35,3.38,PI-.3],0],
   ['27-11-2026',hms(4,5,0),[-.82,3.32,PI-.45],.1],['03-12-2026',hms(3,2,0),[-1.06,3.18,PI-.6],.35],['09-12-2026',hms(3,33,0),[-1.0,1.86,.75],.45]];
-function nochesState(u){const n=Math.min(NIGHTS.length-1,Math.floor(u/.74));const [date,c0,[x,z,yaw],bend]=NIGHTS[n];const v=u-n*.74;
+function nochesState(u){const n=clamp(Math.floor(u/.74),0,NIGHTS.length-1);const [date,c0,[x,z,yaw],bend]=NIGHTS[n];const v=u-n*.74;
   const rs=sBase({ir:1,t:u,clock:c0+v*16,date,boiler:n<4?'old':'new',det:{where:n<4?'none':'wall',on:1,ppm:0},sleep:sleepS({F:[0,.9,n===5?-.3:.4]}),ff:16});
   const P=herStand(x,z,yaw,{pitch:bend,hunch:.15+bend*.3,hp:.3+bend*.4});lookAtP(P,HEAD0,VIEJA,.9);rs.people.push(herFig(P,rs,{f:{look:HEAD0}}));return rs}
 // el giro: ella inclinada sobre él; levanta la vista a la cámara
