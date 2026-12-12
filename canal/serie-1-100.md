@@ -17,8 +17,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 8 | NO ERA EL GAS | `no-era-el-gas/` |
 | 9 | LLUEVE CARNE | `llueve-carne/` |
 | 10 | NO SE DESPIERTA | `no-se-despierta/` |
+| 11 | SIGUEN BAILANDO | `siguen-bailando/` |
 
-**Siguiente número: Nº 11/100** (tipo C).
+**Siguiente número: Nº 12/100** (tipo A).
 
 ## Rotación de tipos
 
@@ -45,5 +46,6 @@ Orden: A → B → C, y vuelta a empezar.
 | 9 | A |
 | 10 | B |
 | 11 | C |
+| 12 | A |
 
 Los vídeos de tipo A y B llevan en `publicacion.md` un aviso de contenido gráfico para cada plataforma.
