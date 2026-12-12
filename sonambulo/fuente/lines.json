@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de mi dormitorio, anoche. El que duerme soy yo. El que acaba de entrar, también.",
+"say": "Esta es la cámara de mi dormitorio, anoche. El que duerme soy yo. El que acaba de entrar, también.",
+"cap1": "EL QUE ENTRA",
+"cap2": "*TAMBIÉN SOY YO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "news",
+"voice": "n",
+"text": "En mil novecientos ochenta y siete, en Canadá, un hombre se levantó dormido, condujo unos veinte kilómetros y atacó a sus suegros.",
+"say": "En mil novecientos ochenta y siete, en Canadá, un hombre se levantó dormido, condujo unos veinte kilómetros y atacó a sus suegros.",
+"cap1": "DORMIDO",
+"cap2": "*1987*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "court",
+"voice": "n",
+"text": "No recordaba nada. Los médicos dijeron que era sonámbulo, y el jurado lo absolvió.",
+"say": "No recordaba nada. Los médicos dijeron que era sonámbulo, y el jurado lo absolvió.",
+"cap1": "EL JURADO",
+"cap2": "*LO ABSOLVIÓ*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "photos",
+"voice": "n",
+"text": "En mil novecientos noventa y nueve yo vivía solo, en un piso de Madrid. Empecé a despertarme con los pies llenos de barro.",
+"say": "En mil novecientos noventa y nueve yo vivía solo, en un piso de Madrid. Empecé a despertarme con los pies llenos de barro.",
+"cap1": "LOS PIES",
+"cap2": "*LLENOS DE BARRO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cams",
+"voice": "n",
+"text": "Puse dos cámaras, una en el dormitorio y otra en la entrada. La primera noche, a las tres y doce, me levanté.",
+"say": "Puse dos cámaras, una en el dormitorio y otra en la entrada. La primera noche, a las tres y doce, me levanté.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "out",
+"voice": "n",
+"text": "Con los ojos abiertos. Abrí la puerta de casa, y salí.",
+"say": "Con los ojos abiertos. Abrí la puerta de casa, y salí.",
+"cap1": "CON LOS OJOS",
+"cap2": "*ABIERTOS*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "back",
+"voice": "n",
+"text": "Volví a las cuatro y cuarenta, descalzo y lleno de barro. No me acuerdo de nada.",
+"say": "Volví a las cuatro y cuarenta, descalzo y lleno de barro. No me acuerdo de nada.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lock",
+"voice": "n",
+"text": "Así que cerré con llave, guardé la llave en el cajón, y até una campanilla al picaporte.",
+"say": "Así que cerré con llave, guardé la llave en el cajón, y até una campanilla al picaporte.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "door",
+"voice": "n",
+"text": "La segunda noche llegué hasta la puerta. Estaba cerrada. Me quedé ahí, de pie, una hora.",
+"say": "La segunda noche llegué hasta la puerta. Estaba cerrada. Me quedé ahí, de pie, una hora.",
+"cap1": "UNA",
+"cap2": "*HORA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "slept",
+"voice": "n",
+"text": "Anoche no me levanté. La cámara del dormitorio me grabó dormido toda la noche.",
+"say": "Anoche no me levanté. La cámara del dormitorio me grabó dormido toda la noche.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "bell",
+"voice": "n",
+"text": "Pero a las cuatro y cuarenta, sonó la campanilla. La cerradura giró desde fuera.",
+"say": "Pero a las cuatro y cuarenta, sonó la campanilla. La cerradura giró desde fuera.",
+"cap1": "DESDE",
+"cap2": "*FUERA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "enter",
+"voice": "n",
+"text": "Entró descalzo y lleno de barro. La llave seguía en el cajón.",
+"say": "Entró descalzo y lleno de barro. La llave seguía en el cajón.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "watch",
+"voice": "n",
+"text": "Fue derecho al dormitorio. Se quedó a los pies de la cama, mirándome dormir.",
+"say": "Fue derecho al dormitorio. Se quedó a los pies de la cama, mirándome dormir.",
+"cap1": "MIRÁNDOME",
+"cap2": "*DORMIR*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lean",
+"voice": "n",
+"text": "Luego se inclinó sobre mí. Y ahí se corta la cinta.",
+"say": "Luego se inclinó sobre mí. Y ahí se corta la cinta.",
+"cap1": "",
+"cap2": "",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "morning",
+"voice": "n",
+"text": "Esta mañana me he despertado con los pies llenos de barro.",
+"say": "Esta mañana me he despertado con los pies llenos de barro.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Y yo, anoche, no salí.",
+"say": "Y yo, anoche, no salí.",
+"cap1": "YO ANOCHE",
+"cap2": "*NO SALÍ*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 4.2
+}
+]

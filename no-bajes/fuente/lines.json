@@ -1,0 +1,112 @@
+[
+{
+"scene": "cold",
+"text": "Si a las 3 de la mañana tu madre te llama desde la cocina… no bajes.",
+"say": "Si a las tres de la mañana tu madre te llama desde la cocina... no bajes.",
+"cap1": "SI TU MADRE",
+"cap2": "TE LLAMA… *NO BAJES*",
+"fx": "",
+"pad": 0.5,
+"speed": 0.94
+},
+{
+"scene": "game",
+"text": "Eran las 3 de la mañana. Estaba jugando con los cascos puestos.",
+"say": "Eran las tres de la mañana. Estaba jugando con los cascos puestos.",
+"cap1": "3:00",
+"cap2": "DE LA *MAÑANA*",
+"fx": "",
+"pad": 0.2,
+"speed": 0.94
+},
+{
+"scene": "tvon",
+"text": "Entonces, la tele se encendió sola.",
+"say": "Entonces, la tele se encendió sola.",
+"cap1": "LA TELE SE",
+"cap2": "*ENCENDIÓ SOLA*",
+"fx": "hit",
+"pad": 0.3,
+"speed": 0.94
+},
+{
+"scene": "phones",
+"text": "Me quité los cascos.",
+"say": "Me quité los cascos.",
+"cap1": "ME QUITÉ",
+"cap2": "LOS *CASCOS*",
+"fx": "",
+"pad": 0.8,
+"speed": 0.94
+},
+{
+"scene": "eas",
+"text": "Era una alerta de emergencia: «No respondan a voces conocidas».",
+"say": "Era una alerta de emergencia: no respondan a voces conocidas.",
+"cap1": "ALERTA DE",
+"cap2": "*EMERGENCIA*",
+"fx": "",
+"pad": 0.3,
+"speed": 0.94
+},
+{
+"scene": "call",
+"text": "Y en ese momento, mi madre me llamó desde la cocina.",
+"say": "Y en ese momento, mi madre me llamó desde la cocina.",
+"cap1": "MI MADRE",
+"cap2": "ME *LLAMÓ*",
+"fx": "",
+"pad": 2.4,
+"speed": 0.94
+},
+{
+"scene": "stand",
+"text": "Me levanté de la silla y caminé hasta la puerta.",
+"say": "Me levanté de la silla y caminé hasta la puerta.",
+"cap1": "ME LEVANTÉ",
+"cap2": "Y FUI A LA *PUERTA*",
+"fx": "",
+"pad": 1.1,
+"speed": 0.94
+},
+{
+"scene": "knob",
+"text": "Puse la mano en el pomo…",
+"say": "Puse la mano en el pomo...",
+"cap1": "LA MANO",
+"cap2": "EN EL *POMO*",
+"fx": "",
+"pad": 0.2,
+"speed": 0.94
+},
+{
+"scene": "closet",
+"text": "…y desde el armario, mi madre me susurró:",
+"say": "Y desde el armario, mi madre me susurró:",
+"cap1": "DESDE EL",
+"cap2": "*ARMARIO*",
+"fx": "stinger",
+"pad": 3.0,
+"speed": 0.94
+},
+{
+"scene": "tvname",
+"text": "Miré la tele. Ahora decía mi nombre.",
+"say": "Miré la tele. Ahora decía mi nombre.",
+"cap1": "AHORA DECÍA",
+"cap2": "MI *NOMBRE*",
+"fx": "hit",
+"pad": 0.6,
+"speed": 0.94
+},
+{
+"scene": "end",
+"text": "¿Tú qué harías? Comenta: bajo o me quedo.",
+"say": "¿Tú qué harías? Comenta: bajo, o me quedo.",
+"cap1": "¿TÚ QUÉ",
+"cap2": "*HARÍAS*?",
+"fx": "",
+"pad": 0,
+"speed": 0.94
+}
+]

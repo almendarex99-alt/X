@@ -1,0 +1,168 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de la puerta de mi casa. No hay nadie. Pero en la nieve están apareciendo huellas. Y vienen hacia aquí.",
+"say": "Esta es la cámara de la puerta de mi casa. No hay nadie. Pero en la nieve están apareciendo huellas. Y vienen hacia aquí.",
+"cap1": "VIENEN",
+"cap2": "*HACIA AQUÍ*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "En mil novecientos veintidós, en una granja de Baviera, el granjero encontró huellas en la nieve. Venían del bosque. Ninguna volvía.",
+"say": "En mil novecientos veintidós, en una granja de Baviera, el granjero encontró huellas en la nieve. Venían del bosque. Ninguna volvía.",
+"cap1": "NINGUNA",
+"cap2": "*VOLVÍA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Oyó pasos en el desván, y le desapareció una llave de casa. Días después mataron a las seis personas de la granja. Nunca se supo quién.",
+"say": "Oyó pasos en el desván, y le desapareció una llave de casa. Días después mataron a las seis personas de la granja. Nunca se supo quién.",
+"cap1": "NUNCA SE SUPO",
+"cap2": "*QUIÉN*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real3",
+"voice": "n",
+"text": "Y los vecinos notaron algo más. Esos días, alguien dio de comer a los animales. Y salía humo por la chimenea.",
+"say": "Y los vecinos notaron algo más. Esos días, alguien dio de comer a los animales. Y salía humo por la chimenea.",
+"cap1": "SALÍA HUMO",
+"cap2": "*POR LA CHIMENEA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "En dos mil uno yo vivía solo en una casa del Pirineo de Huesca. Tenía dos cámaras: la de la puerta, y la de la entrada.",
+"say": "En dos mil uno yo vivía solo en una casa del Pirineo de Huesca. Tenía dos cámaras: la de la puerta, y la de la entrada.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "own",
+"voice": "n",
+"text": "El tres de febrero nevó. Salí a por leña. Mis huellas: de la puerta a la leñera, y vuelta.",
+"say": "El tres de febrero nevó. Salí a por leña. Mis huellas: de la puerta a la leñera, y vuelta.",
+"cap1": "DE LA PUERTA",
+"cap2": "*A LA LEÑERA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "night",
+"voice": "n",
+"text": "A las tres y veinte de esa noche aparecieron otras. Venían del bosque. Llegaban a mi puerta. Y ninguna volvía.",
+"say": "A las tres y veinte de esa noche aparecieron otras. Venían del bosque. Llegaban a mi puerta. Y ninguna volvía.",
+"cap1": "Y NINGUNA",
+"cap2": "*VOLVÍA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "inside",
+"voice": "n",
+"text": "La puerta seguía cerrada con llave. Pero dentro aparecieron huellas mojadas. Subían por la escalera.",
+"say": "La puerta seguía cerrada con llave. Pero dentro aparecieron huellas mojadas. Subían por la escalera.",
+"cap1": "SUBÍAN",
+"cap2": "*LA ESCALERA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hatch",
+"voice": "n",
+"text": "Hasta la trampilla del desván. Desde esa noche, oía pasos ahí arriba.",
+"say": "Hasta la trampilla del desván. Desde esa noche, oía pasos ahí arriba.",
+"cap1": "PASOS",
+"cap2": "*AHÍ ARRIBA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "keys",
+"voice": "n",
+"text": "El día cinco me faltaban las llaves de casa. Y comida de la despensa.",
+"say": "El día cinco me faltaban las llaves de casa. Y comida de la despensa.",
+"cap1": "ME FALTABAN",
+"cap2": "*LAS LLAVES*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "guards",
+"voice": "n",
+"text": "Vino la Guardia Civil. Subieron al desván. No había nadie. Solo una manta, latas vacías, y mis llaves.",
+"say": "Vino la Guardia Civil. Subieron al desván. No había nadie. Solo una manta, latas vacías, y mis llaves.",
+"cap1": "Y MIS",
+"cap2": "*LLAVES*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "leave",
+"voice": "n",
+"text": "Esa tarde me fui a casa de mi hermano, a Jaca. Las cámaras se quedaron grabando.",
+"say": "Esa tarde me fui a casa de mi hermano, a Jaca. Las cámaras se quedaron grabando.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "climax",
+"voice": "n",
+"text": "A las tres y veinte, la cámara de la entrada grabó esto.",
+"say": "A las tres y veinte, la cámara de la entrada grabó esto.",
+"cap1": "",
+"cap2": "",
+"pad": 8.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "morning",
+"voice": "n",
+"text": "Por la mañana salía humo por la chimenea. Y en la nieve había huellas: de la puerta a la leñera, y vuelta. Como las mías.",
+"say": "Por la mañana salía humo por la chimenea. Y en la nieve había huellas: de la puerta a la leñera, y vuelta. Como las mías.",
+"cap1": "COMO",
+"cap2": "*LAS MÍAS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "La casa está vacía desde entonces. Nunca desconecté la cámara de la puerta. Esto es de anoche. Ha vuelto a salir a por leña.",
+"say": "La casa está vacía desde entonces. Nunca desconecté la cámara de la puerta. Esto es de anoche. Ha vuelto a salir a por leña.",
+"cap1": "HA VUELTO A SALIR",
+"cap2": "*A POR LEÑA*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 8.9
+}
+]

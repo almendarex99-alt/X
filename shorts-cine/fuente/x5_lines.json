@@ -1,0 +1,102 @@
+[
+{
+"scene": "open",
+"text": "1 de octubre de 1998. Estados Unidos borra una ciudad entera del mapa.",
+"say": "Uno de octubre de mil novecientos noventa y ocho. Estados Unidos borra una ciudad entera del mapa.",
+"cap1": "1 OCT. 1998",
+"cap2": "BORRADA *DEL MAPA*",
+"fx": "hit",
+"speed": 0.95,
+"pad": 0.8
+},
+{
+"scene": "sign",
+"text": "Raccoon City. Una ciudad tranquila a los pies de las montañas Arklay.",
+"say": "Racún Siti. Una ciudad tranquila, a los pies de las montañas Árclei.",
+"cap1": "RACCOON",
+"cap2": "*CITY*",
+"fx": "",
+"speed": 0.95,
+"pad": 0.3
+},
+{
+"scene": "umbrella",
+"text": "Era el hogar de Umbrella, una gigantesca farmacéutica.",
+"say": "Era el hogar de Umbrela, una gigantesca farmacéutica.",
+"cap1": "HOGAR DE",
+"cap2": "*UMBRELLA*",
+"fx": "hit",
+"speed": 0.95,
+"pad": 1.0
+},
+{
+"scene": "lab",
+"text": "Pero bajo sus calles escondía laboratorios secretos. Allí nació el virus T.",
+"say": "Pero bajo sus calles escondía laboratorios secretos. Allí nació el virus Te.",
+"cap1": "LABORATORIOS",
+"cap2": "*SECRETOS*",
+"fx": "",
+"speed": 0.95,
+"pad": 0.3
+},
+{
+"scene": "mansion",
+"text": "En julio de 1998, el virus se escapa en una mansión del bosque. El equipo S.T.A.R.S. entra a investigar… y casi nadie sale.",
+"say": "En julio de mil novecientos noventa y ocho, el virus se escapa en una mansión del bosque. El equipo Stars entra a investigar... y casi nadie sale.",
+"cap1": "JULIO 1998",
+"cap2": "LA *MANSIÓN*",
+"fx": "",
+"speed": 0.95,
+"pad": 0
+},
+{
+"scene": "streets",
+"text": "El 29 de septiembre, la infección ya está en las calles.",
+"say": "El veintinueve de septiembre, la infección ya está en las calles.",
+"cap1": "29 SEPT. 1998",
+"cap2": "LA CIUDAD *CAE*",
+"fx": "stinger",
+"speed": 0.95,
+"pad": 0.4
+},
+{
+"scene": "rpd",
+"text": "La policía resiste en la comisaría, el R.P.D.… pero no aguanta.",
+"say": "La policía resiste en la comisaría, el erre pe de... pero no aguanta.",
+"cap1": "R.P.D.",
+"cap2": "*NO AGUANTA*",
+"fx": "",
+"speed": 0.95,
+"pad": 0.4
+},
+{
+"scene": "nemesis",
+"text": "Y Umbrella suelta a Némesis para cazar a los últimos miembros de S.T.A.R.S.",
+"say": "Y Umbrela suelta a Némesis, para cazar a los últimos miembros de Stars.",
+"cap1": "NÉMESIS",
+"cap2": "CAZA A *S.T.A.R.S.*",
+"fx": "hit",
+"speed": 0.95,
+"pad": 0.5
+},
+{
+"scene": "missile",
+"text": "Al amanecer del 1 de octubre cae el misil. Raccoon City desaparece.",
+"say": "Al amanecer del uno de octubre, cae el misil. Racún Siti desaparece.",
+"cap1": "AL",
+"cap2": "*AMANECER*",
+"fx": "",
+"speed": 0.95,
+"pad": 2.4
+},
+{
+"scene": "end",
+"text": "¿Habrías escapado de Raccoon City? Comenta UMBRELLA.",
+"say": "¿Habrías escapado de Racún Siti? Comenta Umbrela.",
+"cap1": "¿HABRÍAS",
+"cap2": "*ESCAPADO*?",
+"fx": "",
+"speed": 0.95,
+"pad": 0
+}
+]

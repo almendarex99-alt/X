@@ -1,0 +1,79 @@
+[
+{
+"scene": "grito1",
+"voice": "n",
+"text": "¡Íñigo!",
+"say": "¡Íñigo!",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 1.0
+},
+{
+"scene": "grito2",
+"voice": "n",
+"text": "¡Íñigo!",
+"say": "¡Íñigo!",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 0.95
+},
+{
+"scene": "grito3",
+"voice": "n",
+"text": "¡Íñigo!",
+"say": "¡Íñigo!",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 0.92
+},
+{
+"scene": "walkie1",
+"voice": "n",
+"text": "Aitor.",
+"say": "Aitor.",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 0.78
+},
+{
+"scene": "walkie2",
+"voice": "n",
+"text": "Aitor.",
+"say": "Aitor.",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 0.74
+},
+{
+"scene": "walkie3",
+"voice": "n",
+"text": "Aitor...",
+"say": "Aitor...",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 0.7
+},
+{
+"scene": "maite",
+"voice": "n",
+"text": "¿Aitor?",
+"say": "¿Aitor?",
+"cap1": "",
+"cap2": "",
+"pad": 0,
+"fx": "",
+"speed": 1.0
+}
+]

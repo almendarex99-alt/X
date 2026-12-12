@@ -1,0 +1,9 @@
+#!/bin/bash
+cd /tmp/claude-0/-home-user-X/841d1da9-cda0-50db-b713-e6aff5017506/scratchpad/eng
+N=$(python3 -c "import math;print(math.ceil(109.1*30))"); P=4; S=$(( (N+P-1)/P ))
+rm -f s21_part*.mp4
+for i in 0 1 2 3; do a=$((i*S)); b=$(( (i+1)*S )); [ $b -gt $N ] && b=$N; node frames_s21p.js $a $b s21_part$i.mp4 > s21_part$i.log 2>&1 & done
+wait
+printf "file 's21_part0.mp4'\nfile 's21_part1.mp4'\nfile 's21_part2.mp4'\nfile 's21_part3.mp4'\n" > s21_parts.txt
+ffmpeg -y -loglevel error -f concat -safe 0 -i s21_parts.txt -c copy s21_raw.mp4 && ffprobe -v error -show_entries format=duration -of csv=p=0 s21_raw.mp4 && grep -h ERR s21_part*.log | sort | uniq -c | head
+echo RENDER_DONE

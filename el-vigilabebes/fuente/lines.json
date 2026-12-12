@@ -1,0 +1,211 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Los vigilabebés antiguos ven en infrarrojo. Y hay cosas que solo existen en esa luz.",
+"say": "Los vigilabebés antiguos ven en infrarrojo. Y hay cosas que solo existen en esa luz.",
+"cap1": "INFRARROJO",
+"cap2": "*LUZ QUE NO VES*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "Acosté a Lía a las diez y dejé el monitor sobre la mesa de la cocina.",
+"say": "Acosté a Lía a las diez y dejé el monitor sobre la mesa de la cocina.",
+"cap1": "10:00 PM",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "night",
+"voice": "n",
+"text": "A las tres de la madrugada, el altavoz soltó un susurro.",
+"say": "A las tres de la madrugada, el altavoz soltó un susurro.",
+"cap1": "3:00 AM",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hum",
+"voice": "v",
+"text": "Duérmete, mi niña… duérmete ya…",
+"say": "Duérmete, mi niña... duérmete ya...",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.9
+},
+{
+"scene": "screen",
+"voice": "n",
+"text": "En la pantalla, Lía dormía. Y junto al balancín había alguien de pie.",
+"say": "En la pantalla, Lía dormía. Y junto al balancín había alguien de pie.",
+"cap1": "ALGUIEN",
+"cap2": "*DE PIE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "shadow",
+"voice": "n",
+"text": "Pensé que era la sombra del balancín.",
+"say": "Pensé que era la sombra del balancín.",
+"cap1": "",
+"cap2": "",
+"pad": 0.55,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "turn",
+"voice": "n",
+"text": "Entonces giró la cabeza hacia la cámara.",
+"say": "Entonces giró la cabeza hacia la cámara.",
+"cap1": "",
+"cap2": "",
+"pad": 0.6,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "run",
+"voice": "n",
+"text": "Cogí el monitor y corrí por el pasillo.",
+"say": "Cogí el monitor y corrí por el pasillo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "room",
+"voice": "n",
+"text": "Encendí la luz. Lía dormía. El rincón estaba vacío.",
+"say": "Encendí la luz. Lía dormía. El rincón estaba vacío.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dark",
+"voice": "n",
+"text": "Apagué la luz y miré la pantalla otra vez.",
+"say": "Apagué la luz y miré la pantalla otra vez.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "see",
+"voice": "n",
+"text": "Seguía ahí, a dos pasos de la cuna. Mis ojos no veían nada.",
+"say": "Seguía ahí, a dos pasos de la cuna. Mis ojos no veían nada.",
+"cap1": "MIS OJOS",
+"cap2": "*NO VEÍAN NADA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "warn",
+"voice": "v",
+"text": "No la despiertes.",
+"say": "No la despiertes.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.9
+},
+{
+"scene": "take",
+"voice": "n",
+"text": "Cogí a Lía y salí de espaldas, sin quitar los ojos de la pantalla.",
+"say": "Cogí a Lía y salí de espaldas, sin quitar los ojos de la pantalla.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "close",
+"voice": "n",
+"text": "Cerré la puerta. En la pantalla, ella se quedó mirando la cuna vacía.",
+"say": "Cerré la puerta. En la pantalla, ella se quedó mirando la cuna vacía.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tape",
+"voice": "n",
+"text": "Al amanecer tapé con cinta los LED infrarrojos de la cámara. Sin esa luz, ya no podía verla.",
+"say": "Al amanecer tapé con cinta los LED infrarrojos de la cámara. Sin esa luz, ya no podía verla.",
+"cap1": "CINTA SOBRE",
+"cap2": "*LOS LED*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "black",
+"voice": "n",
+"text": "La pantalla se quedó negra. Y entonces fue peor.",
+"say": "La pantalla se quedó negra. Y entonces fue peor.",
+"cap1": "",
+"cap2": "",
+"pad": 0.55,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "night2",
+"voice": "n",
+"text": "Esa noche, Lía dormía en mis brazos. El monitor no mostraba nada, pero el altavoz seguía encendido.",
+"say": "Esa noche, Lía dormía en mis brazos. El monitor no mostraba nada, pero el altavoz seguía encendido.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "smile",
+"voice": "n",
+"text": "Y Lía, con los ojos abiertos, sonreía a algo por encima de mi hombro.",
+"say": "Y Lía, con los ojos abiertos, sonreía a algo por encima de mi hombro.",
+"cap1": "POR ENCIMA",
+"cap2": "*DE MI HOMBRO*",
+"pad": 0.4,
+"fx": "stinger",
+"speed": 0.97
+},
+{
+"scene": "lull",
+"voice": "v",
+"text": "Duérmete ya…",
+"say": "Duérmete ya...",
+"cap1": "«DUÉRMETE YA»",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.9
+}
+]

@@ -1,0 +1,222 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Cuando la tele cerraba de madrugada, dejaba una imagen fija con un pitido. Se llamaba carta de ajuste.",
+"say": "Cuando la tele cerraba de madrugada, dejaba una imagen fija con un pitido. Se llamaba carta de ajuste.",
+"cap1": "CARTA DE",
+"cap2": "*AJUSTE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "rule",
+"voice": "n",
+"text": "Mi abuela decía que nunca había que quedarse mirándola.",
+"say": "Mi abuela decía que nunca había que quedarse mirándola.",
+"cap1": "NUNCA TE",
+"cap2": "*QUEDES MIRANDO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "sleep",
+"voice": "n",
+"text": "Yo tenía insomnio, y la dejaba puesta para dormirme con el pitido.",
+"say": "Yo tenía insomnio, y la dejaba puesta para dormirme con el pitido.",
+"cap1": "3:00 AM",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "n1",
+"voice": "n",
+"text": "Una noche, en el círculo del centro, había una silueta.",
+"say": "Una noche, en el círculo del centro, había una silueta.",
+"cap1": "UNA",
+"cap2": "*SILUETA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "n2",
+"voice": "n",
+"text": "La noche siguiente estaba más cerca.",
+"say": "La noche siguiente estaba más cerca.",
+"cap1": "",
+"cap2": "",
+"pad": 0.55,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "breath",
+"voice": "n",
+"text": "Y el pitido ya no era un pitido. Sonaba como alguien respirando.",
+"say": "Y el pitido ya no era un pitido. Sonaba como alguien respirando.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "n3",
+"voice": "n",
+"text": "La tercera noche, la carta de ajuste no salió. Salía un salón.",
+"say": "La tercera noche, la carta de ajuste no salió. Salía un salón.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "mine",
+"voice": "n",
+"text": "Mi salón. Visto desde la tele.",
+"say": "Mi salón. Visto desde la tele.",
+"cap1": "MI",
+"cap2": "*SALÓN*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hand",
+"voice": "n",
+"text": "Levanté la mano. En la pantalla, yo también la levanté.",
+"say": "Levanté la mano. En la pantalla, yo también la levanté.",
+"cap1": "",
+"cap2": "",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "behind",
+"voice": "n",
+"text": "Y detrás de mí, de pie, había alguien.",
+"say": "Y detrás de mí, de pie, había alguien.",
+"cap1": "DETRÁS",
+"cap2": "*DE MÍ*",
+"pad": 0.55,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "turn",
+"voice": "n",
+"text": "Me giré. No había nadie.",
+"say": "Me giré. No había nadie.",
+"cap1": "",
+"cap2": "",
+"pad": 0.55,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lean",
+"voice": "n",
+"text": "Volví a mirar la pantalla. Se había inclinado sobre mí.",
+"say": "Volví a mirar la pantalla. Se había inclinado sobre mí.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "off",
+"voice": "n",
+"text": "Apagué la tele con el mando.",
+"say": "Apagué la tele con el mando.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "glass",
+"voice": "n",
+"text": "En el cristal negro se reflejaba el salón.",
+"say": "En el cristal negro se reflejaba el salón.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "face",
+"voice": "n",
+"text": "Y en el reflejo, su cara estaba pegada a la mía.",
+"say": "Y en el reflejo, su cara estaba pegada a la mía.",
+"cap1": "SU CARA",
+"cap2": "*PEGADA A LA MÍA*",
+"pad": 0.6,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "dawn",
+"voice": "n",
+"text": "No me moví hasta que entró la luz por la ventana.",
+"say": "No me moví hasta que entró la luz por la ventana.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "day",
+"voice": "n",
+"text": "Con luz, el reflejo solo me mostraba a mí.",
+"say": "Con luz, el reflejo solo me mostraba a mí.",
+"cap1": "",
+"cap2": "",
+"pad": 0.55,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "on",
+"voice": "n",
+"text": "A las tres de la madrugada siguiente, la tele se encendió sola.",
+"say": "A las tres de la madrugada siguiente, la tele se encendió sola.",
+"cap1": "3:00 AM",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "empty",
+"voice": "n",
+"text": "Carta de ajuste. El círculo del centro estaba vacío.",
+"say": "Carta de ajuste. El círculo del centro estaba vacío.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Ya no le hacía falta la tele.",
+"say": "Ya no le hacía falta la tele.",
+"cap1": "YA NO LE HACÍA FALTA",
+"cap2": "*LA TELE*",
+"pad": 0.3,
+"fx": "stinger",
+"speed": 0.97
+}
+]

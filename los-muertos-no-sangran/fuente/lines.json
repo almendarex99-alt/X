@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Los muertos no sangran. Por eso, cuando el forense hizo el primer corte y el pecho empezó a sangrar, supo que el hombre de la mesa estaba vivo.",
+"say": "Los muertos no sangran. Por eso, cuando el forense hizo el primer corte y el pecho empezó a sangrar, supo que el hombre de la mesa estaba vivo.",
+"cap1": "LOS MUERTOS",
+"cap2": "*NO SANGRAN*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Pasó de verdad. En dos mil dieciocho, en Asturias, tres médicos dieron por muerto a un preso de veintinueve años.",
+"say": "Pasó de verdad. En dos mil dieciocho, en Asturias, tres médicos dieron por muerto a un preso de veintinueve años.",
+"cap1": "TRES MÉDICOS",
+"cap2": "*LO DIERON POR MUERTO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Despertó en la morgue, dentro de una bolsa, cuando ya le habían pintado en el cuerpo las líneas de la autopsia.",
+"say": "Despertó en la morgue, dentro de una bolsa, cuando ya le habían pintado en el cuerpo las líneas de la autopsia.",
+"cap1": "LAS LÍNEAS",
+"cap2": "*DE LA AUTOPSIA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "Yo era celador de noche en un depósito. En dos mil cuatro, a las dos y media, nos trajeron a un motorista.",
+"say": "Yo era celador de noche en un depósito. En dos mil cuatro, a las dos y media, nos trajeron a un motorista.",
+"cap1": "UN",
+"cap2": "*MOTORISTA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "bag",
+"voice": "n",
+"text": "A las tres menos cuarto, la bolsa se movió.",
+"say": "A las tres menos cuarto, la bolsa se movió.",
+"cap1": "LA BOLSA",
+"cap2": "*SE MOVIÓ*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "gas",
+"voice": "n",
+"text": "El forense dijo que eran gases. Que lo subiera a la mesa.",
+"say": "El forense dijo que eran gases. Que lo subiera a la mesa.",
+"cap1": "SON",
+"cap2": "*GASES*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lines",
+"voice": "n",
+"text": "Le pintó las líneas con un rotulador. De los hombros al pecho. Del pecho a la tripa.",
+"say": "Le pintó las líneas con un rotulador. De los hombros al pecho. Del pecho a la tripa.",
+"cap1": "LE PINTÓ",
+"cap2": "*LAS LÍNEAS*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cut",
+"voice": "n",
+"text": "Al primer corte salió sangre. Mucha. Caliente.",
+"say": "Al primer corte salió sangre. Mucha. Caliente.",
+"cap1": "SALIÓ",
+"cap2": "*SANGRE*",
+"pad": 1.0,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "eyes",
+"voice": "n",
+"text": "El motorista abrió los ojos. No se podía mover. Solo lloraba.",
+"say": "El motorista abrió los ojos. No se podía mover. Solo lloraba.",
+"cap1": "ABRIÓ",
+"cap2": "*LOS OJOS*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "look",
+"voice": "n",
+"text": "El forense lo vio. Levantó la vista a la cámara. Me miró a mí. Y siguió cortando.",
+"say": "El forense lo vio. Levantó la vista a la cámara. Me miró a mí. Y siguió cortando.",
+"cap1": "Y SIGUIÓ",
+"cap2": "*CORTANDO*",
+"pad": 1.0,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "nada",
+"voice": "n",
+"text": "Yo estaba delante del monitor. No hice nada.",
+"say": "Yo estaba delante del monitor. No hice nada.",
+"cap1": "NO HICE",
+"cap2": "*NADA*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tape",
+"voice": "n",
+"text": "Guardé la cinta veintidós años. No se la enseñé a nadie.",
+"say": "Guardé la cinta veintidós años. No se la enseñé a nadie.",
+"cap1": "GUARDÉ",
+"cap2": "*LA CINTA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "twist",
+"voice": "n",
+"text": "Esta noche me han traído a mí. Un infarto, dicen.",
+"say": "Esta noche me han traído a mí. Un infarto, dicen.",
+"cap1": "ME HAN TRAÍDO",
+"cap2": "*A MÍ*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "still",
+"voice": "n",
+"text": "No me puedo mover. Pero lo oigo todo. Ya me han pintado las líneas.",
+"say": "No me puedo mover. Pero lo oigo todo. Ya me han pintado las líneas.",
+"cap1": "YA ME HAN PINTADO",
+"cap2": "*LAS LÍNEAS*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "same",
+"voice": "n",
+"text": "El forense acaba de coger el bisturí. Es el mismo de entonces.",
+"say": "El forense acaba de coger el bisturí. Es el mismo de entonces.",
+"cap1": "ES",
+"cap2": "*EL MISMO*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Y ahora el que mira el monitor eres tú. No hagas lo que hice yo.",
+"say": "Y ahora el que mira el monitor eres tú. No hagas lo que hice yo.",
+"cap1": "NO HAGAS",
+"cap2": "*LO QUE HICE YO*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 7.4
+}
+]

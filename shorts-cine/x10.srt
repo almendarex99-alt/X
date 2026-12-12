@@ -1,0 +1,28 @@
+1
+00:00:00,250 --> 00:00:05,022
+Si entras a un servidor vacío y alguien te habla por el chat de voz... sigue estas reglas.
+
+2
+00:00:06,072 --> 00:00:09,079
+Uno: no respondas. Aunque diga tu nombre.
+
+3
+00:00:09,829 --> 00:00:14,345
+Dos: mira la lista de jugadores. Si solo apareces tú... sal de la partida.
+
+4
+00:00:15,294 --> 00:00:19,533
+Tres: si no puedes salir, no te muevas. Solo ve lo que se mueve.
+
+5
+00:00:21,432 --> 00:00:26,785
+Cuatro: si oyes tu propio micrófono, aunque lo tengas silenciado... quítate los cascos.
+
+6
+00:00:27,835 --> 00:00:33,152
+Cinco: si al día siguiente tu partida tiene horas jugadas que no recuerdas... no la cargues.
+
+7
+00:00:34,002 --> 00:00:36,161
+¿Te ha pasado? Comenta servidor.
+

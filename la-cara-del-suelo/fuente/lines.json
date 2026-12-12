@@ -1,0 +1,190 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esto lo grabó anoche la cámara de mi cocina. Esa cara del suelo no estaba ahí ayer.",
+"say": "Esto lo grabó anoche la cámara de mi cocina. Esa cara del suelo no estaba ahí ayer.",
+"cap1": "ESA CARA",
+"cap2": "*NO ESTABA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "news",
+"voice": "n",
+"text": "En mil novecientos setenta y uno, en Bélmez, un pueblo de Jaén, apareció una cara en el suelo de una cocina.",
+"say": "En mil novecientos setenta y uno, en Bélmez, un pueblo de Jaén, apareció una cara en el suelo de una cocina.",
+"cap1": "BÉLMEZ",
+"cap2": "*1971*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "belmez",
+"voice": "n",
+"text": "La picaron y echaron cemento nuevo. Volvió a salir. Y al cavar debajo, encontraron huesos humanos.",
+"say": "La picaron y echaron cemento nuevo. Volvió a salir. Y al cavar debajo, encontraron huesos humanos.",
+"cap1": "HUESOS",
+"cap2": "*HUMANOS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "rent",
+"voice": "n",
+"text": "En mil novecientos noventa y siete alquilé una casa vieja en un pueblo de la sierra.",
+"say": "En mil novecientos noventa y siete alquilé una casa vieja en un pueblo de la sierra.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cams",
+"voice": "n",
+"text": "El dueño anterior había dejado cámaras en la cocina y en el dormitorio. No me dijo por qué.",
+"say": "El dueño anterior había dejado cámaras en la cocina y en el dormitorio. No me dijo por qué.",
+"cap1": "NO ME DIJO",
+"cap2": "*POR QUÉ*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "stain",
+"voice": "n",
+"text": "A la semana salió una mancha en el suelo. Por más que frotaba, no se iba.",
+"say": "A la semana salió una mancha en el suelo. Por más que frotaba, no se iba.",
+"cap1": "NO SE",
+"cap2": "*IBA*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "eyes",
+"voice": "n",
+"text": "Al día siguiente, tenía ojos. Y boca.",
+"say": "Al día siguiente, tenía ojos. Y boca.",
+"cap1": "TENÍA",
+"cap2": "*OJOS*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "pick",
+"voice": "n",
+"text": "Hice lo mismo que en Bélmez. La piqué, y eché cemento nuevo.",
+"say": "Hice lo mismo que en Bélmez. La piqué, y eché cemento nuevo.",
+"cap1": "",
+"cap2": "",
+"pad": 1.1,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "night",
+"voice": "n",
+"text": "Esa noche dejé la cámara grabando. A las tres y diez, en el cemento fresco, volvió a salir.",
+"say": "Esa noche dejé la cámara grabando. A las tres y diez, en el cemento fresco, volvió a salir.",
+"cap1": "VOLVIÓ A",
+"cap2": "*SALIR*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dig",
+"voice": "n",
+"text": "Así que cavé. A un metro, la pala tocó algo.",
+"say": "Así que cavé. A un metro, la pala tocó algo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "bones",
+"voice": "n",
+"text": "Huesos. La casa estaba construida encima del cementerio viejo del pueblo.",
+"say": "Huesos. La casa estaba construida encima del cementerio viejo del pueblo.",
+"cap1": "EL CEMENTERIO",
+"cap2": "*VIEJO*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "guardia",
+"voice": "n",
+"text": "Vino la Guardia Civil y se llevó los huesos. Había cinco cráneos.",
+"say": "Vino la Guardia Civil y se llevó los huesos. Había cinco cráneos.",
+"cap1": "CINCO",
+"cap2": "*CRÁNEOS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "more",
+"voice": "n",
+"text": "Tapé el agujero. Pero las caras siguieron saliendo. Una cada noche. Hasta cinco.",
+"say": "Tapé el agujero. Pero las caras siguieron saliendo. Una cada noche. Hasta cinco.",
+"cap1": "UNA CADA",
+"cap2": "*NOCHE*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "sixth",
+"voice": "n",
+"text": "Anoche salió la sexta. Tiene gafas.",
+"say": "Anoche salió la sexta. Tiene gafas.",
+"cap1": "LA",
+"cap2": "*SEXTA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "mine",
+"voice": "n",
+"text": "Es mi cara.",
+"say": "Es mi cara.",
+"cap1": "ES MI",
+"cap2": "*CARA*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.97
+},
+{
+"scene": "rule",
+"voice": "n",
+"text": "En Bélmez, debajo de cada cara había un muerto.",
+"say": "En Bélmez, debajo de cada cara había un muerto.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Debajo de la mía, todavía no hay nadie.",
+"say": "Debajo de la mía, todavía no hay nadie.",
+"cap1": "TODAVÍA",
+"cap2": "*NO HAY NADIE*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 4.6
+}
+]
