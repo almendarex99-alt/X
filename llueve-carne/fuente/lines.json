@@ -1,0 +1,157 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara del patio de mi casa, ayer a mediodía. Eso que cae del cielo es carne cruda. Y no es la primera vez.",
+"say": "Esta es la cámara del patio de mi casa, ayer a mediodía. Eso que cae del cielo es carne cruda. Y no es la primera vez.",
+"cap1": "LLUEVE",
+"cap2": "*CARNE*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Ya ha pasado antes. El tres de marzo de mil ochocientos setenta y seis, en una granja de Kentucky, llovió carne durante varios minutos, con el cielo despejado.",
+"say": "Ya ha pasado antes. El tres de marzo de mil ochocientos setenta y seis, en una granja de Kentucky, llovió carne durante varios minutos, con el cielo despejado.",
+"cap1": "YA PASÓ",
+"cap2": "*EN 1876*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "La analizaron: era pulmón, músculo y cartílago. La explicación más aceptada: buitres. Cuando algo los asusta, vomitan para pesar menos y escapar.",
+"say": "La analizaron: era pulmón, músculo y cartílago. La explicación más aceptada: buitres. Cuando algo los asusta, vomitan para pesar menos y escapar.",
+"cap1": "ERAN",
+"cap2": "*BUITRES*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "Detrás de mi casa, en un pueblo de Teruel, hay un cortado lleno de buitres. Así que pensé lo mismo.",
+"say": "Detrás de mi casa, en un pueblo de Teruel, hay un cortado lleno de buitres. Así que pensé lo mismo.",
+"cap1": "PENSÉ",
+"cap2": "*LO MISMO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "pajar",
+"voice": "n",
+"text": "Pero aquí nada los asusta. Y la carne cae siempre en el mismo sitio: delante del pajar.",
+"say": "Pero aquí nada los asusta. Y la carne cae siempre en el mismo sitio: delante del pajar.",
+"cap1": "DELANTE",
+"cap2": "*DEL PAJAR*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noche",
+"voice": "n",
+"text": "Por la mañana, ya no está. Y mi perro no se acerca al pajar. Se pasa la noche ladrándole.",
+"say": "Por la mañana, ya no está. Y mi perro no se acerca al pajar. Se pasa la noche ladrándole.",
+"cap1": "YA NO",
+"cap2": "*ESTÁ*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "oreja",
+"voice": "n",
+"text": "El martes, entre la carne, cayó una oreja. Con un pendiente.",
+"say": "El martes, entre la carne, cayó una oreja. Con un pendiente.",
+"cap1": "UNA",
+"cap2": "*OREJA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "chica",
+"voice": "n",
+"text": "Desde el domingo buscan a una chica que se perdió haciendo una ruta por la sierra.",
+"say": "Desde el domingo buscan a una chica que se perdió haciendo una ruta por la sierra.",
+"cap1": "SE PERDIÓ",
+"cap2": "*EN LA SIERRA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "puerta",
+"voice": "n",
+"text": "Anoche dejé la cámara grabando. A las tres y diez, la puerta del pajar se abrió desde dentro.",
+"say": "Anoche dejé la cámara grabando. A las tres y diez, la puerta del pajar se abrió desde dentro.",
+"cap1": "SE ABRIÓ",
+"cap2": "*DESDE DENTRO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "crias",
+"voice": "n",
+"text": "Los buitres no solo vomitan cuando tienen miedo. También lo hacen para dar de comer a sus crías.",
+"say": "Los buitres no solo vomitan cuando tienen miedo. También lo hacen para dar de comer a sus crías.",
+"cap1": "DAN DE COMER",
+"cap2": "*A SUS CRÍAS*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "giro",
+"voice": "n",
+"text": "Llevan un mes dando de comer a algo que vive en mi pajar.",
+"say": "Llevan un mes dando de comer a algo que vive en mi pajar.",
+"cap1": "ALGO VIVE",
+"cap2": "*EN MI PAJAR*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hoy",
+"voice": "n",
+"text": "Hoy no ha caído carne. Y la cadena del perro está rota.",
+"say": "Hoy no ha caído carne. Y la cadena del perro está rota.",
+"cap1": "LA CADENA",
+"cap2": "*ROTA*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "ahora",
+"voice": "n",
+"text": "Ahora mismo, la puerta del pajar está abierta. Y tiene hambre.",
+"say": "Ahora mismo, la puerta del pajar está abierta. Y tiene hambre.",
+"cap1": "TIENE",
+"cap2": "*HAMBRE*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Si ves buitres dando vueltas encima de tu casa, no es por ti. Es por lo que vive dentro.",
+"say": "Si ves buitres dando vueltas encima de tu casa, no es por ti. Es por lo que vive dentro.",
+"cap1": "NO ES",
+"cap2": "*POR TI*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 7.4
+}
+]
