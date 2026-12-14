@@ -18,8 +18,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 9 | LLUEVE CARNE | `llueve-carne/` |
 | 10 | NO SE DESPIERTA | `no-se-despierta/` |
 | 11 | SIGUEN BAILANDO | `siguen-bailando/` |
+| 12 | ME COMEN VIVO | `me-comen-vivo/` |
 
-**Siguiente número: Nº 12/100** (tipo A).
+**Siguiente número: Nº 13/100** (tipo B).
 
 ## Rotación de tipos
 
@@ -47,5 +48,6 @@ Orden: A → B → C, y vuelta a empezar.
 | 10 | B |
 | 11 | C |
 | 12 | A |
+| 13 | B |
 
 Los vídeos de tipo A y B llevan en `publicacion.md` un aviso de contenido gráfico para cada plataforma.
