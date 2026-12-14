@@ -19,8 +19,9 @@ Cada vídeo nuevo lleva su número de capítulo y es el siguiente al anterior:
 | 10 | NO SE DESPIERTA | `no-se-despierta/` |
 | 11 | SIGUEN BAILANDO | `siguen-bailando/` |
 | 12 | ME COMEN VIVO | `me-comen-vivo/` |
+| 13 | YA NO BRILLA | `ya-no-brilla/` |
 
-**Siguiente número: Nº 13/100** (tipo B).
+**Siguiente número: Nº 14/100** (tipo C).
 
 ## Rotación de tipos
 
@@ -49,5 +50,6 @@ Orden: A → B → C, y vuelta a empezar.
 | 11 | C |
 | 12 | A |
 | 13 | B |
+| 14 | C |
 
 Los vídeos de tipo A y B llevan en `publicacion.md` un aviso de contenido gráfico para cada plataforma.
