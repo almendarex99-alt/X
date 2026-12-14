@@ -1,0 +1,157 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Son las cuatro de la mañana. Hace una hora que no suena la música. Y nadie ha dejado de bailar.",
+"say": "Son las cuatro de la mañana. Hace una hora que no suena la música. Y nadie ha dejado de bailar.",
+"cap1": "SIGUEN",
+"cap2": "*BAILANDO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cinta",
+"voice": "n",
+"text": "Es una cinta de las fiestas de mi pueblo, de agosto del 98. La grabó mi tío.",
+"say": "Es una cinta de las fiestas de mi pueblo, de agosto del noventa y ocho. La grabó mi tío.",
+"cap1": "AGOSTO",
+"cap2": "*DE 1998*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "una",
+"voice": "n",
+"text": "A la una, la orquesta paró a descansar. Todos aplaudieron. Menos una mujer, que siguió bailando sola.",
+"say": "A la una, la orquesta paró a descansar. Todos aplaudieron. Menos una mujer, que siguió bailando sola.",
+"cap1": "SIGUIÓ",
+"cap2": "*BAILANDO SOLA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "nopodia",
+"voice": "n",
+"text": "Al principio, la gente se reía. Luego, ya no: ella lloraba, y decía que no podía parar.",
+"say": "Al principio, la gente se reía. Luego, ya no: ella lloraba, y decía que no podía parar.",
+"cap1": "NO PODÍA",
+"cap2": "*PARAR*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "En julio de 1518, en Estrasburgo, pasó lo mismo. Una mujer empezó a bailar en la calle, y no paró en casi una semana.",
+"say": "En julio de mil quinientos dieciocho, en Estrasburgo, pasó lo mismo. Una mujer empezó a bailar en la calle, y no paró en casi una semana.",
+"cap1": "ESTRASBURGO",
+"cap2": "*1518*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Antes de una semana, ya eran más de treinta. En un mes, unas 400 personas bailaban sin poder parar.",
+"say": "Antes de una semana, ya eran más de treinta. En un mes, unas cuatrocientas personas bailaban sin poder parar.",
+"cap1": "400",
+"cap2": "*SIN PODER PARAR*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real3",
+"voice": "n",
+"text": "Los médicos dijeron que la cura era bailar más. Les montaron un escenario, y pagaron músicos para que no pararan.",
+"say": "Los médicos dijeron que la cura era bailar más. Les montaron un escenario, y pagaron músicos para que no pararan.",
+"cap1": "LA CURA:",
+"cap2": "*BAILAR MÁS*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real4",
+"voice": "n",
+"text": "Fue peor: cuanta más gente los miraba, más gente se ponía a bailar. Dicen que llegaron a morir quince al día.",
+"say": "Fue peor: cuanta más gente los miraba, más gente se ponía a bailar. Dicen que llegaron a morir quince al día.",
+"cap1": "SE CONTAGIABA",
+"cap2": "*AL MIRARLOS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "alcalde",
+"voice": "n",
+"text": "En mi pueblo hicieron lo mismo: el alcalde mandó volver a la orquesta, para que la mujer se cansara.",
+"say": "En mi pueblo hicieron lo mismo: el alcalde mandó volver a la orquesta, para que la mujer se cansara.",
+"cap1": "VOLVIÓ",
+"cap2": "*LA MÚSICA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tres",
+"voice": "n",
+"text": "A las tres, bailaban cuarenta. Los músicos también: soltaron los instrumentos y bajaron a la plaza.",
+"say": "A las tres, bailaban cuarenta. Los músicos también: soltaron los instrumentos y bajaron a la plaza.",
+"cap1": "LOS MÚSICOS",
+"cap2": "*TAMBIÉN*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cuatro",
+"voice": "n",
+"text": "A las cuatro ya no había música. Solo se oían sus pies. Y fíjate: la cámara también se mueve.",
+"say": "A las cuatro ya no había música. Solo se oían sus pies. Y fíjate: la cámara también se mueve.",
+"cap1": "LA CÁMARA",
+"cap2": "*TAMBIÉN SE MUEVE*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tio",
+"voice": "n",
+"text": "Mi tío no podía soltar la cámara. Estaba bailando.",
+"say": "Mi tío no podía soltar la cámara. Estaba bailando.",
+"cap1": "ÉL TAMBIÉN",
+"cap2": "*BAILABA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "bar",
+"voice": "n",
+"text": "Al día siguiente, la pusieron en el bar, para que la viera todo el pueblo. Esa noche, los que la vieron salieron a bailar.",
+"say": "Al día siguiente, la pusieron en el bar, para que la viera todo el pueblo. Esa noche, los que la vieron salieron a bailar.",
+"cap1": "LOS QUE LA VIERON",
+"cap2": "*SALIERON*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Ahora la estás viendo tú. Ese golpe que oyes son sus pies. Si los tuyos lo siguen... ya es tarde.",
+"say": "Ahora la estás viendo tú. Ese golpe que oyes son sus pies. Si los tuyos lo siguen... ya es tarde.",
+"cap1": "YA ES",
+"cap2": "*TARDE*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 7.4
+}
+]

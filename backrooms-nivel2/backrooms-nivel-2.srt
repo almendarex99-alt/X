@@ -1,0 +1,40 @@
+1
+00:00:00,250 --> 00:00:08,086
+Si en el Nivel 1 caminas lo bastante lejos, empiezan a aparecer tuberías y diales en las paredes. Ya estás en el Nivel 2.
+
+2
+00:00:08,537 --> 00:00:14,133
+Los Pasillos de Servicio Abandonados: túneles estrechos de hormigón gastado o ladrillo marrón y negro.
+
+3
+00:00:14,583 --> 00:00:21,269
+Siguen un patrón: giran en ángulos de 45 grados, y sus tramos miden múltiplos de unos cinco metros.
+
+4
+00:00:21,719 --> 00:00:25,899
+Las paredes parecen de tiza: si las tocas, te dejan polvo en la mano.
+
+5
+00:00:26,350 --> 00:00:33,652
+Hay máquinas del suelo al techo que casi nunca funcionan, pero zumban. Y tuberías que llevan líquidos, electricidad y gases.
+
+6
+00:00:34,101 --> 00:00:40,022
+Las luces están conectadas en serie: si se rompe una sola, toda la zona se queda a oscuras.
+
+7
+00:00:41,222 --> 00:00:44,763
+Puede pasar por accidente, por sabotaje… o porque algo lo ha roto.
+
+8
+00:00:45,213 --> 00:00:50,600
+Al final de algunos pasillos hay ventanas. No te acerques: se consideran un peligro.
+
+9
+00:00:51,051 --> 00:00:55,927
+Y si ves puertas tapiadas y llenas de carteles, hazles caso: llevan al Nivel 3.
+
+10
+00:00:56,378 --> 00:01:01,962
+Basado en la wiki de las Backrooms, con licencia Creative Commons. ¿Abrirías esa puerta? Coméntalo.
+

@@ -1,0 +1,189 @@
+[
+{
+"scene": "hook",
+"text": "Si alguien te sigue hasta casa, no enciendas la luz.",
+"say": "Si alguien te sigue hasta casa, no enciendas la luz.",
+"cap1": "SI ALGUIEN TE SIGUE",
+"cap2": "*NO ENCIENDAS* LA LUZ",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "hook2",
+"text": "Y sobre todo… no pierdas las llaves.",
+"say": "Y sobre todo... no pierdas las llaves.",
+"cap1": "Y SOBRE TODO…",
+"cap2": "NO PIERDAS *LAS LLAVES*",
+"pad": 0.7,
+"fx": "hit",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "street",
+"text": "Volvía del trabajo. Once de la noche, lloviendo.",
+"say": "Volvía del trabajo. Once de la noche, lloviendo.",
+"cap1": "11:00 PM",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "street",
+"text": "A mitad de la calle, oí pasos detrás de mí.",
+"say": "A mitad de la calle, oí pasos detrás de mí.",
+"cap1": "PASOS",
+"cap2": "*DETRÁS DE MÍ*",
+"pad": 0.15,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "street",
+"text": "Me paré. Los pasos también.",
+"say": "Me paré. Los pasos también.",
+"cap1": "ME PARÉ…",
+"cap2": "*Y ELLOS TAMBIÉN*",
+"pad": 1.1,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "look",
+"text": "Bajo la farola de la esquina había alguien. Quieto.",
+"say": "Bajo la farola de la esquina había alguien. Quieto.",
+"cap1": "BAJO LA FAROLA",
+"cap2": "*HABÍA ALGUIEN*",
+"pad": 0.5,
+"fx": "stinger",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "keys",
+"text": "Puse las llaves entre los dedos y caminé más rápido.",
+"say": "Puse las llaves entre los dedos y caminé más rápido.",
+"cap1": "LAS LLAVES",
+"cap2": "*ENTRE LOS DEDOS*",
+"pad": 0.2,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "portal",
+"text": "En el portal, las manos me temblaban tanto que se me cayeron.",
+"say": "En el portal, las manos me temblaban tanto que se me cayeron.",
+"cap1": "SE ME",
+"cap2": "*CAYERON*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "portal2",
+"text": "Las recogí, entré y cerré de golpe.",
+"say": "Las recogí, entré y cerré de golpe.",
+"cap1": "",
+"cap2": "",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "apt",
+"text": "Subí a oscuras y cerré con dos vueltas.",
+"say": "Subí a oscuras y cerré con dos vueltas.",
+"cap1": "DOS",
+"cap2": "*VUELTAS*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "switch",
+"text": "No encendí la luz. Así no sabría cuál era mi ventana.",
+"say": "No encendí la luz. Así no sabría cuál era mi ventana.",
+"cap1": "NO ENCENDÍ",
+"cap2": "*LA LUZ*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "window",
+"text": "Me asomé. La calle estaba vacía.",
+"say": "Me asomé. La calle estaba vacía.",
+"cap1": "LA CALLE",
+"cap2": "*VACÍA*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "phone",
+"text": "Entonces vibró el móvil. Número desconocido.",
+"say": "Entonces vibró el móvil. Número desconocido.",
+"cap1": "NÚMERO",
+"cap2": "*DESCONOCIDO*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "phone",
+"text": "«Buena idea, lo de la luz. Pero se te cayó esto.»",
+"say": "Buena idea, lo de la luz. Pero se te cayó esto.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "hit",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "phone2",
+"text": "Era mi llavero. Con el número de mi piso.",
+"say": "Era mi llavero. Con el número de mi piso.",
+"cap1": "MI LLAVERO",
+"cap2": "*3º B*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "knock",
+"text": "Y alguien llamó a mi puerta.",
+"say": "Y alguien llamó a mi puerta.",
+"cap1": "TOC",
+"cap2": "*TOC TOC*",
+"pad": 1.9,
+"fx": "",
+"speed": 0.97,
+"voice": "n"
+},
+{
+"scene": "under",
+"text": "Por debajo, asomó una foto. Era yo, en mi ventana. A oscuras.",
+"say": "Por debajo, asomó una foto. Era yo, en mi ventana. A oscuras.",
+"cap1": "ERA YO",
+"cap2": "*A OSCURAS*",
+"pad": 0.3,
+"fx": "stinger",
+"speed": 0.97,
+"voice": "n"
+}
+]

@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de la sala de un museo. Ese muñeco lleva cien años quieto. Y ahora está abriendo la vitrina desde dentro.",
+"say": "Esta es la cámara de la sala de un museo. Ese muñeco lleva cien años quieto. Y ahora está abriendo la vitrina desde dentro.",
+"cap1": "LA ABRE",
+"cap2": "*DESDE DENTRO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "En Key West, Florida, hay un muñeco de mil novecientos cuatro llamado Robert. Su dueño, de niño, le echaba la culpa de todo.",
+"say": "En Key West, Florida, hay un muñeco de mil novecientos cuatro llamado Robert. Su dueño, de niño, le echaba la culpa de todo.",
+"cap1": "SE LLAMA",
+"cap2": "*ROBERT*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "letters",
+"voice": "n",
+"text": "Hoy está en un museo. Hay que pedirle permiso para hacerle una foto. Y al lado hay una pared llena de cartas pidiéndole perdón.",
+"say": "Hoy está en un museo. Hay que pedirle permiso para hacerle una foto. Y al lado hay una pared llena de cartas pidiéndole perdón.",
+"cap1": "CARTAS",
+"cap2": "*PIDIENDO PERDÓN*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "note",
+"voice": "n",
+"text": "En mil novecientos noventa y siete yo era vigilante de noche en un museo de Asturias. Nos donaron un muñeco antiguo, con una nota: «No le hagáis fotos sin pedirle permiso».",
+"say": "En mil novecientos noventa y siete yo era vigilante de noche en un museo de Asturias. Nos donaron un muñeco antiguo, con una nota: No le hagáis fotos sin pedirle permiso.",
+"cap1": "NO LE HAGÁIS",
+"cap2": "*FOTOS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cams",
+"voice": "n",
+"text": "La sala tenía una cámara. Yo la veía desde la garita, en un monitor.",
+"say": "La sala tenía una cámara. Yo la veía desde la garita, en un monitor.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "flash",
+"voice": "n",
+"text": "El primer día, el director le hizo fotos para el catálogo. Con flash. Sin pedirle permiso.",
+"say": "El primer día, el director le hizo fotos para el catálogo. Con flash. Sin pedirle permiso.",
+"cap1": "SIN PEDIRLE",
+"cap2": "*PERMISO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "turn",
+"voice": "n",
+"text": "Esa noche, a las tres y diez, giró la cabeza hacia la cámara. Y ya no la volvió a girar.",
+"say": "Esa noche, a las tres y diez, giró la cabeza hacia la cámara. Y ya no la volvió a girar.",
+"cap1": "GIRÓ",
+"cap2": "*LA CABEZA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "prints",
+"voice": "n",
+"text": "El director reveló el carrete. En las doce fotos, el muñeco miraba al objetivo.",
+"say": "El director reveló el carrete. En las doce fotos, el muñeco miraba al objetivo.",
+"cap1": "MIRABA",
+"cap2": "*AL OBJETIVO*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "wrists",
+"voice": "n",
+"text": "Esa semana se cayó por las escaleras. Se rompió las dos muñecas.",
+"say": "Esa semana se cayó por las escaleras. Se rompió las dos muñecas.",
+"cap1": "LAS DOS",
+"cap2": "*MUÑECAS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "letter",
+"voice": "n",
+"text": "Yo le escribí una carta pidiéndole perdón, y la dejé encima de la vitrina.",
+"say": "Yo le escribí una carta pidiéndole perdón, y la dejé encima de la vitrina.",
+"cap1": "",
+"cap2": "",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "inside",
+"voice": "n",
+"text": "A las tres y diez, la carta estaba dentro, en sus manos. Y la vitrina seguía cerrada con llave.",
+"say": "A las tres y diez, la carta estaba dentro, en sus manos. Y la vitrina seguía cerrada con llave.",
+"cap1": "DENTRO",
+"cap2": "*CERRADA CON LLAVE*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "stand",
+"voice": "n",
+"text": "La noche siguiente lo vi en el monitor. Se puso de pie.",
+"say": "La noche siguiente lo vi en el monitor. Se puso de pie.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "open",
+"voice": "n",
+"text": "Abrió la vitrina, bajó, y vino andando hasta debajo de la cámara.",
+"say": "Abrió la vitrina, bajó, y vino andando hasta debajo de la cámara.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "fall",
+"voice": "n",
+"text": "Tiró del cable. La cámara se cayó al suelo. Y lo último que grabó fue esto.",
+"say": "Tiró del cable. La cámara se cayó al suelo. Y lo último que grabó fue esto.",
+"cap1": "",
+"cap2": "",
+"pad": 2.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "morning",
+"voice": "n",
+"text": "Por la mañana estaba otra vez en su vitrina, cerrada con llave, mirando al suelo. Colgamos otra cámara.",
+"say": "Por la mañana estaba otra vez en su vitrina, cerrada con llave, mirando al suelo. Colgamos otra cámara.",
+"cap1": "",
+"cap2": "",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Un vídeo son veinticinco fotos por segundo. Llevas casi cien segundos mirándolo. Son más de dos mil fotos. Y no le has pedido permiso.",
+"say": "Un vídeo son veinticinco fotos por segundo. Llevas casi cien segundos mirándolo. Son más de dos mil fotos. Y no le has pedido permiso.",
+"cap1": "Y NO LE HAS",
+"cap2": "*PEDIDO PERMISO*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 3.8
+}
+]

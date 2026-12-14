@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es mi mujer, dormida. Lo negro de la almohada es sangre. Le sale por la piel. Y cuanto más la miras, más sale.",
+"say": "Esta es mi mujer, dormida. Lo negro de la almohada es sangre. Le sale por la piel. Y cuanto más la miras, más sale.",
+"cap1": "CUANTO MÁS LA MIRAS",
+"cap2": "*MÁS SALE*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Existe. Se llama hematidrosis. En dos mil diecisiete, unos médicos de Florencia publicaron el caso de una chica de veintiún años que sudaba sangre por la cara y las manos.",
+"say": "Existe. Se llama ematidrosis. En dos mil diecisiete, unos médicos de Florencia publicaron el caso de una chica de veintiún años que sudaba sangre por la cara y las manos.",
+"cap1": "SUDABA",
+"cap2": "*SANGRE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Le pasaba con la angustia o el miedo extremo. A veces, mientras dormía. Hasta cinco minutos seguidos.",
+"say": "Le pasaba con la angustia o el miedo extremo. A veces, mientras dormía. Hasta cinco minutos seguidos.",
+"cap1": "MIENTRAS",
+"cap2": "*DORMÍA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "En mil novecientos noventa y nueve, Marta empezó a despertarse con la almohada empapada. Y decía que no había soñado nada.",
+"say": "En mil novecientos noventa y nueve, Marta empezó a despertarse con la almohada empapada. Y decía que no había soñado nada.",
+"cap1": "LA ALMOHADA",
+"cap2": "*EMPAPADA*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cam",
+"voice": "n",
+"text": "Puse una cámara con infrarrojos en el dormitorio. A las tres y siete empezó a sudar sangre.",
+"say": "Puse una cámara con infrarrojos en el dormitorio. A las tres y siete empezó a sudar sangre.",
+"cap1": "A LAS",
+"cap2": "*3:07*",
+"pad": 2.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "eyes",
+"voice": "n",
+"text": "En la habitación no había nada. Pero tenía los ojos abiertos. Y miraba a la cámara.",
+"say": "En la habitación no había nada. Pero tenía los ojos abiertos. Y miraba a la cámara.",
+"cap1": "MIRABA",
+"cap2": "*A LA CÁMARA*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "test",
+"voice": "n",
+"text": "La noche siguiente me quedé en el salón y puse esa cinta.",
+"say": "La noche siguiente me quedé en el salón y puse esa cinta.",
+"cap1": "PUSE",
+"cap2": "*ESA CINTA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "proof",
+"voice": "n",
+"text": "A la misma hora, en el dormitorio, empezó a sangrar. Le di al stop, y paró. Al play, y otra vez.",
+"say": "A la misma hora, en el dormitorio, empezó a sangrar. Le di al stop, y paró. Al play, y otra vez.",
+"cap1": "LE DI",
+"cap2": "*AL PLAY*",
+"pad": 1.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "realize",
+"voice": "n",
+"text": "No le daba miedo nada de la habitación. Le daba miedo que la mirasen.",
+"say": "No le daba miedo nada de la habitación. Le daba miedo que la mirasen.",
+"cap1": "QUE LA",
+"cap2": "*MIRASEN*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "brother",
+"voice": "n",
+"text": "Para que me creyera, se la puse a mi hermano. Dos mirándola.",
+"say": "Para que me creyera, se la puse a mi hermano. Dos mirándola.",
+"cap1": "DOS",
+"cap2": "*MIRÁNDOLA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "climax",
+"voice": "n",
+"text": "Marta se levantó sangrando por los ojos, vino hasta la cámara y la tapó con la mano.",
+"say": "Marta se levantó sangrando por los ojos, vino hasta la cámara y la tapó con la mano.",
+"cap1": "LA TAPÓ",
+"cap2": "*CON LA MANO*",
+"pad": 2.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "after",
+"voice": "n",
+"text": "Estuvo una semana ingresada. Guardé las cintas en una caja y no las volví a poner.",
+"say": "Estuvo una semana ingresada. Guardé las cintas en una caja y no las volví a poner.",
+"cap1": "NO LAS VOLVÍ",
+"cap2": "*A PONER*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "upload",
+"voice": "n",
+"text": "Ayer las encontré, y las subí a internet.",
+"say": "Ayer las encontré, y las subí a internet.",
+"cap1": "LAS SUBÍ",
+"cap2": "*A INTERNET*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "twist",
+"voice": "n",
+"text": "Esta es Marta, esta noche. Llevaba veintisiete años durmiendo tranquila.",
+"say": "Esta es Marta, esta noche. Llevaba veintisiete años durmiendo tranquila.",
+"cap1": "",
+"cap2": "",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Empezó a sangrar cuando le diste al play.",
+"say": "Empezó a sangrar cuando le diste al play.",
+"cap1": "CUANDO LE DISTE",
+"cap2": "*AL PLAY*",
+"pad": 1.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Y ya sabe quién la está mirando.",
+"say": "Y ya sabe quién la está mirando.",
+"cap1": "YA SABE QUIÉN",
+"cap2": "*LA ESTÁ MIRANDO*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 5.6
+}
+]

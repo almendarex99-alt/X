@@ -1,0 +1,168 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esto lo grabó la cámara de mi relojería a las tres de la mañana. No hay ninguna luz encendida. Lo que brilla… es su boca.",
+"say": "Esto lo grabó la cámara de mi relojería, a las tres de la mañana. No hay ninguna luz encendida. Lo que brilla... es su boca.",
+"cap1": "LO QUE BRILLA",
+"cap2": "*ES SU BOCA*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "rastro",
+"voice": "n",
+"text": "Compré en un rastro una caja de relojes de los años veinte. Las esferas ya no brillaban.",
+"say": "Compré en un rastro una caja de relojes de los años veinte. Las esferas ya no brillaban.",
+"cap1": "AÑOS 20",
+"cap2": "*YA NO BRILLAN*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Esos números los pintaban chicas jóvenes en Estados Unidos, con pintura de radio.",
+"say": "Esos números los pintaban chicas jóvenes en Estados Unidos, con pintura de radio.",
+"cap1": "PINTURA",
+"cap2": "*DE RADIO*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Les enseñaron a afilar el pincel con los labios. Labio, tinta, pinta. Les dijeron que era inofensivo.",
+"say": "Les enseñaron a afilar el pincel con los labios. Labio. Tinta. Pinta. Les dijeron que era inofensivo.",
+"cap1": "LABIO, TINTA,",
+"cap2": "*PINTA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real3",
+"voice": "n",
+"text": "Algunas se pintaban los dientes para brillar en la oscuridad.",
+"say": "Algunas se pintaban los dientes para brillar en la oscuridad.",
+"cap1": "SE PINTABAN",
+"cap2": "*LOS DIENTES*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real4",
+"voice": "n",
+"text": "El radio se queda en los huesos, como el calcio. Les sangraban las encías, se les caían los dientes… y se les deshacía la mandíbula.",
+"say": "El radio se queda en los huesos, como el calcio. Les sangraban las encías, se les caían los dientes... y se les deshacía la mandíbula.",
+"cap1": "SE LES DESHACÍA",
+"cap2": "*LA MANDÍBULA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real5",
+"voice": "n",
+"text": "La pintura deja de brillar con los años. El radio no: tarda 1.600 años en perder la mitad.",
+"say": "La pintura deja de brillar con los años. El radio no: tarda mil seiscientos años en perder la mitad.",
+"cap1": "1.600 AÑOS",
+"cap2": "*Y SIGUE AHÍ*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noche1",
+"voice": "n",
+"text": "La primera noche, la cámara grabó una de las esferas muertas… encendida.",
+"say": "La primera noche, la cámara grabó una de las esferas muertas... encendida.",
+"cap1": "UNA ESFERA",
+"cap2": "*ENCENDIDA*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noche2",
+"voice": "n",
+"text": "La segunda, la grabó a ella. Moja el pincel, se lo mete en la boca… y pinta mis relojes.",
+"say": "La segunda, la grabó a ella. Moja el pincel, se lo mete en la boca... y pinta mis relojes.",
+"cap1": "MOJA. AFILA.",
+"cap2": "*PINTA.*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noche3",
+"voice": "n",
+"text": "Cada noche brillaba más. Y le quedaban menos dientes.",
+"say": "Cada noche brillaba más. Y le quedaban menos dientes.",
+"cap1": "CADA NOCHE",
+"cap2": "*MENOS DIENTES*",
+"pad": 1.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noche4",
+"voice": "n",
+"text": "La cuarta noche escupió algo en mi mesa. Por la mañana seguía ahí: un trozo de mandíbula.",
+"say": "La cuarta noche escupió algo en mi mesa. Por la mañana seguía ahí. Un trozo de mandíbula.",
+"cap1": "UN TROZO",
+"cap2": "*DE MANDÍBULA*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tiro",
+"voice": "n",
+"text": "Lo tiré todo al contenedor y dejé un contador Geiger encendido. Esa noche, la cinta salió negra.",
+"say": "Lo tiré todo al contenedor, y dejé un contador Gáiguer encendido. Esa noche, la cinta salió negra.",
+"cap1": "LA CINTA",
+"cap2": "*SALIÓ NEGRA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "geiger",
+"voice": "n",
+"text": "Pero el contador no paró de crepitar en toda la noche.",
+"say": "Pero el contador no paró de crepitar en toda la noche.",
+"cap1": "NO PARÓ",
+"cap2": "*DE CREPITAR*",
+"pad": 1.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "brillo",
+"voice": "n",
+"text": "Subí el brillo de la cinta al máximo.",
+"say": "Subí el brillo de la cinta al máximo.",
+"cap1": "BRILLO",
+"cap2": "*AL MÁXIMO*",
+"pad": 2.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Ya no brilla. Pero sigue ahí.",
+"say": "Ya no brilla. Pero sigue ahí.",
+"cap1": "YA NO BRILLA",
+"cap2": "*SIGUE AHÍ*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 6.4
+}
+]

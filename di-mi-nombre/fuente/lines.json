@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de la nave donde trabajaba. Eso de detrás de la cizalla es la cabeza de mi compañero. Y acaba de abrir los ojos.",
+"say": "Esta es la cámara de la nave donde trabajaba. Eso de detrás de la cizalla es la cabeza de mi compañero. Y acaba de abrir los ojos.",
+"cap1": "ACABA DE",
+"cap2": "*ABRIR LOS OJOS*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "En mil novecientos cinco, en Orléans, guillotinaron a un hombre llamado Henri Languille. Un médico se acercó a la cabeza y gritó su nombre.",
+"say": "En mil novecientos cinco, en Orleáns, guillotinaron a un hombre llamado Henri Languille. Un médico se acercó a la cabeza y gritó su nombre.",
+"cap1": "GRITÓ",
+"cap2": "*SU NOMBRE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Los párpados se levantaron, y los ojos le miraron. Lo llamó otra vez, y volvió a mirarle. A la tercera, nada. Fueron unos treinta segundos.",
+"say": "Los párpados se levantaron, y los ojos le miraron. Lo llamó otra vez, y volvió a mirarle. A la tercera, nada. Fueron unos treinta segundos.",
+"cap1": "UNOS TREINTA",
+"cap2": "*SEGUNDOS*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "En mil novecientos noventa y seis yo hacía el turno de noche en un taller de Barakaldo, con Íñigo. A la cizalla grande la llamábamos la guillotina.",
+"say": "En mil novecientos noventa y seis yo hacía el turno de noche en un taller de Barakaldo, con Íñigo. A la cizalla grande la llamábamos la guillotina.",
+"cap1": "LA LLAMÁBAMOS",
+"cap2": "*LA GUILLOTINA*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "jam",
+"voice": "n",
+"text": "A las dos y catorce se atascó una chapa. Íñigo levantó el protector y metió la cabeza para verla.",
+"say": "A las dos y catorce se atascó una chapa. Íñigo levantó el protector y metió la cabeza para verla.",
+"cap1": "METIÓ",
+"cap2": "*LA CABEZA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "drop",
+"voice": "n",
+"text": "Y pisó el pedal.",
+"say": "Y pisó el pedal.",
+"cap1": "PISÓ",
+"cap2": "*EL PEDAL*",
+"pad": 7.2,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "call",
+"voice": "n",
+"text": "Corrí hacia él y grité su nombre. Abrió los ojos. Me estaba mirando.",
+"say": "Corrí hacia él y grité su nombre. Abrió los ojos. Me estaba mirando.",
+"cap1": "ME ESTABA",
+"cap2": "*MIRANDO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "call2",
+"voice": "n",
+"text": "Le llamé otra vez. Movió los labios. A la tercera, ya no.",
+"say": "Le llamé otra vez. Movió los labios. A la tercera, ya no.",
+"cap1": "MOVIÓ",
+"cap2": "*LOS LABIOS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "after",
+"voice": "n",
+"text": "Precintaron la guillotina. Fregamos el suelo con lejía. La mancha no se fue nunca.",
+"say": "Precintaron la guillotina. Fregamos el suelo con lejía. La mancha no se fue nunca.",
+"cap1": "LA MANCHA",
+"cap2": "*NO SE FUE*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "back",
+"voice": "n",
+"text": "Un mes después volví al turno de noche, solo. A las dos y catorce, el pedal bajó solo. Y la cuchilla también.",
+"say": "Un mes después volví al turno de noche, solo. A las dos y catorce, el pedal bajó solo. Y la cuchilla también.",
+"cap1": "BAJÓ",
+"cap2": "*LA CUCHILLA*",
+"pad": 0.45,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "walkie",
+"voice": "n",
+"text": "Entonces sonó el walkie de Íñigo, el que guardábamos en la oficina. Dijo mi nombre.",
+"say": "Entonces sonó el guoki de Íñigo, el que guardábamos en la oficina. Dijo mi nombre.",
+"cap1": "DIJO",
+"cap2": "*MI NOMBRE*",
+"pad": 1.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "go",
+"voice": "n",
+"text": "Era su voz. Me llamaba desde la nave. Y fui.",
+"say": "Era su voz. Me llamaba desde la nave. Y fui.",
+"cap1": "ME LLAMABA",
+"cap2": "*DESDE LA NAVE*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "climax",
+"voice": "n",
+"text": "A las dos y dieciséis, la cámara de la nave grabó esto.",
+"say": "A las dos y dieciséis, la cámara de la nave grabó esto.",
+"cap1": "",
+"cap2": "",
+"pad": 8.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "twist",
+"voice": "n",
+"text": "Desde esa noche, cada vez que alguien dice mi nombre, abro los ojos.",
+"say": "Desde esa noche, cada vez que alguien dice mi nombre, abro los ojos.",
+"cap1": "ABRO",
+"cap2": "*LOS OJOS*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "El taller está cerrado desde entonces. La cámara sigue grabando. Esto es de anoche.",
+"say": "El taller está cerrado desde entonces. La cámara sigue grabando. Esto es de anoche.",
+"cap1": "",
+"cap2": "",
+"pad": 4.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Acabas de leer mi nombre.",
+"say": "Acabas de leer mi nombre.",
+"cap1": "ACABAS DE LEER",
+"cap2": "*MI NOMBRE*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 5.2
+}
+]

@@ -1,0 +1,157 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esto es mi pierna. Lo blanco que se mueve no es pus. Llevan cinco días comiéndome vivo.",
+"say": "Esto es mi pierna. Lo blanco que se mueve no es pus. Llevan cinco días comiéndome vivo.",
+"cap1": "ME COMEN",
+"cap2": "*VIVO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "costa",
+"voice": "n",
+"text": "Volví de Costa Rica con un arañazo en el tobillo. Picaba un poco. Pensé que era un mosquito.",
+"say": "Volví de Costa Rica con un arañazo en el tobillo. Picaba un poco. Pensé que era un mosquito.",
+"cap1": "COSTA RICA",
+"cap2": "*UN ARAÑAZO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "agujero",
+"voice": "n",
+"text": "Al tercer día ya era un agujero. Esos puntos negros no son costra. Comen cabeza abajo, y respiran por ahí.",
+"say": "Al tercer día ya era un agujero. Esos puntos negros no son costra. Comen cabeza abajo, y respiran por ahí.",
+"cap1": "COMEN",
+"cap2": "*CABEZA ABAJO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Es el gusano barrenador. Una mosca pone hasta trescientos huevos en una herida. En un día, ya han nacido.",
+"say": "Es el gusano barrenador. Una mosca pone hasta trescientos huevos en una herida. En un día, ya han nacido.",
+"cap1": "300 HUEVOS",
+"cap2": "*EN UNA HERIDA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "En latín, su nombre significa «devoradora de hombres». Come carne viva. Y si la tocas, se mete más adentro.",
+"say": "En latín, su nombre significa: devoradora de hombres. Come carne viva. Y si la tocas, se mete más adentro.",
+"cap1": "DEVORADORA",
+"cap2": "*DE HOMBRES*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real3",
+"voice": "n",
+"text": "Comen durante una semana. Luego se dejan caer al suelo, se entierran… y salen convertidas en moscas.",
+"say": "Comen durante una semana. Luego se dejan caer al suelo, se entierran... y salen convertidas en moscas.",
+"cap1": "CAEN AL SUELO",
+"cap2": "*Y SE ENTIERRAN*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real4",
+"voice": "n",
+"text": "En 1966, Estados Unidos la echó soltando moscas estériles desde aviones. Pero ha vuelto: este año ya ha infectado a más de 1.300 personas.",
+"say": "En mil novecientos sesenta y seis, Estados Unidos la echó soltando moscas estériles desde aviones. Pero ha vuelto: este año ya ha infectado a más de mil trescientas personas.",
+"cap1": "ESTE AÑO",
+"cap2": "*+1.300 PERSONAS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "urgencias",
+"voice": "n",
+"text": "En urgencias me sacaron cuarenta y dos. Con pinzas, una a una. Se agarraban a la carne, y había que tirar.",
+"say": "En urgencias me sacaron cuarenta y dos. Con pinzas, una a una. Se agarraban a la carne, y había que tirar.",
+"cap1": "42",
+"cap2": "*CON PINZAS*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cama",
+"voice": "n",
+"text": "Volví a casa. En la sábana había gotitas de sangre, en fila. Bajaban de la cama… hasta la maceta.",
+"say": "Volví a casa. En la sábana había gotitas de sangre, en fila. Bajaban de la cama... hasta la maceta.",
+"cap1": "HASTA",
+"cap2": "*LA MACETA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "maceta",
+"voice": "n",
+"text": "En la tierra había diecinueve cápsulas: las que se cayeron de mí antes del hospital. Todas abiertas. Vacías.",
+"say": "En la tierra había diecinueve cápsulas: las que se cayeron de mí antes del hospital. Todas abiertas. Vacías.",
+"cap1": "19",
+"cap2": "*VACÍAS*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "moscas",
+"voice": "n",
+"text": "Y en la ventana, estas. Azul metálico. La cara naranja.",
+"say": "Y en la ventana, estas. Azul metálico. La cara naranja.",
+"cap1": "AZUL METÁLICO",
+"cap2": "*CARA NARANJA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "ventana",
+"voice": "n",
+"text": "Dormí toda la semana con la ventana abierta. Esta mosca no vivía en España. Ahora sí.",
+"say": "Dormí toda la semana con la ventana abierta. Esta mosca no vivía en España. Ahora sí.",
+"cap1": "AHORA",
+"cap2": "*SÍ*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "venda",
+"voice": "n",
+"text": "Esta mañana, la herida me picaba otra vez. Debajo de la venda.",
+"say": "Esta mañana, la herida me picaba otra vez. Debajo de la venda.",
+"cap1": "ME PICABA",
+"cap2": "*OTRA VEZ*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "No se fueron. Volvieron a la herida donde nacieron. Su casa… soy yo.",
+"say": "No se fueron. Volvieron a la herida donde nacieron. Su casa... soy yo.",
+"cap1": "SU CASA",
+"cap2": "*SOY YO*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 6.6
+}
+]

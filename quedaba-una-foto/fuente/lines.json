@@ -1,0 +1,189 @@
+[
+{
+"scene": "hook",
+"text": "Alguien me dejó una cámara desechable en el buzón. Le quedaba una sola foto.",
+"say": "Alguien me dejó una cámara desechable en el buzón. Le quedaba una sola foto.",
+"cap1": "LE QUEDABA",
+"cap2": "*UNA SOLA FOTO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "note",
+"text": "No tenía remitente. Solo una nota pegada: «Revela las demás».",
+"say": "No tenía remitente. Solo una nota pegada: Revela las demás.",
+"cap1": "«REVELA",
+"cap2": "*LAS DEMÁS*»",
+"pad": 0.5,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "photos",
+"text": "Las revelé esa misma tarde. La primera era mi portal, de noche.",
+"say": "Las revelé esa misma tarde. La primera era mi portal, de noche.",
+"cap1": "MI PORTAL",
+"cap2": "*DE NOCHE*",
+"pad": 0.25,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "photos",
+"text": "Luego, mi puerta. Mi pasillo. Mi habitación.",
+"say": "Luego, mi puerta. Mi pasillo. Mi habitación.",
+"cap1": "MI PUERTA",
+"cap2": "*MI PASILLO*",
+"pad": 0.25,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "photos",
+"text": "Y en la última… estaba yo, durmiendo.",
+"say": "Y en la última... estaba yo, durmiendo.",
+"cap1": "ESTABA YO",
+"cap2": "*DURMIENDO*",
+"pad": 0.9,
+"fx": "stinger",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "bed",
+"text": "Esa noche dejé la cámara en la mesilla. A las tres, se fue la luz.",
+"say": "Esa noche dejé la cámara en la mesilla. A las tres, se fue la luz.",
+"cap1": "A LAS 3",
+"cap2": "*SE FUE LA LUZ*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "whine",
+"text": "Y en la oscuridad, oí el silbido del flash cargándose.",
+"say": "Y en la oscuridad, oí el silbido del flash cargándose.",
+"cap1": "EL FLASH",
+"cap2": "*CARGÁNDOSE*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "grab",
+"text": "Cogí la cámara. Era lo único que podía iluminar algo.",
+"say": "Cogí la cámara. Era lo único que podía iluminar algo.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "flash",
+"text": "Disparé hacia la puerta. Nada.",
+"say": "Disparé hacia la puerta. Nada.",
+"cap1": "",
+"cap2": "*NADA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "counter",
+"text": "El contador estaba a cero. Pero el flash volvió a cargarse.",
+"say": "El contador estaba a cero. Pero el flash volvió a cargarse.",
+"cap1": "CONTADOR",
+"cap2": "*A CERO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "flash",
+"text": "Disparé otra vez. Había alguien al fondo del pasillo.",
+"say": "Disparé otra vez. Había alguien al fondo del pasillo.",
+"cap1": "ALGUIEN",
+"cap2": "*EN EL PASILLO*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "flash",
+"text": "Otra vez. Estaba en mi puerta.",
+"say": "Otra vez. Estaba en mi puerta.",
+"cap1": "EN MI",
+"cap2": "*PUERTA*",
+"pad": 0.5,
+"fx": "hit",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "flash",
+"text": "Otra. Ya no estaba.",
+"say": "Otra. Ya no estaba.",
+"cap1": "YA NO",
+"cap2": "*ESTABA*",
+"pad": 1.2,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "behind",
+"text": "Entonces, el flash se disparó solo. Detrás de mí.",
+"say": "Entonces, el flash se disparó solo. Detrás de mí.",
+"cap1": "DETRÁS",
+"cap2": "*DE MÍ*",
+"pad": 1.0,
+"fx": "stinger",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "morning",
+"text": "Por la mañana, en mi buzón había una foto nueva.",
+"say": "Por la mañana, en mi buzón había una foto nueva.",
+"cap1": "UNA FOTO",
+"cap2": "*NUEVA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "lastphoto",
+"text": "Era yo, de espaldas, con la cámara en la mano.",
+"say": "Era yo, de espaldas, con la cámara en la mano.",
+"cap1": "ERA YO",
+"cap2": "*DE ESPALDAS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+},
+{
+"scene": "loop",
+"text": "Y en la cámara… volvía a quedar una foto.",
+"say": "Y en la cámara... volvía a quedar una foto.",
+"cap1": "VOLVÍA A QUEDAR",
+"cap2": "*UNA FOTO*",
+"pad": 0.2,
+"fx": "",
+"speed": 0.95,
+"voice": "n"
+}
+]

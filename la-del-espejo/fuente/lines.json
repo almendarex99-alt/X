@@ -1,0 +1,179 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Mi hermana lleva nueve minutos mirándose al espejo. Fíjate en el reflejo. No la está mirando a ella. Te está mirando a ti.",
+"say": "Mi hermana lleva nueve minutos mirándose al espejo. Fíjate en el reflejo. No la está mirando a ella. Te está mirando a ti.",
+"cap1": "TE ESTÁ",
+"cap2": "*MIRANDO A TI*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Es un experimento real. En dos mil diez, un psicólogo italiano sentó a cincuenta personas frente a un espejo, con muy poca luz, durante diez minutos.",
+"say": "Es un experimento real. En dos mil diez, un psicólogo italiano sentó a cincuenta personas frente a un espejo, con muy poca luz, durante diez minutos.",
+"cap1": "DIEZ MINUTOS",
+"cap2": "*FRENTE AL ESPEJO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Dos de cada tres vieron cómo se les deformaba la cara. Casi la mitad vio monstruos. Y algunos, la cara de un familiar muerto.",
+"say": "Dos de cada tres vieron cómo se les deformaba la cara. Casi la mitad vio monstruos. Y algunos, la cara de un familiar muerto.",
+"cap1": "UN FAMILIAR",
+"cap2": "*MUERTO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "En mil novecientos noventa y ocho, mi hermana Lucía lo hizo para un trabajo de clase. Yo lo grababa con la cámara de mi padre.",
+"say": "En mil novecientos noventa y ocho, mi hermana Lucía lo hizo para un trabajo de clase. Yo lo grababa con la cámara de mi padre.",
+"cap1": "UN TRABAJO",
+"cap2": "*DE CLASE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "min3",
+"voice": "n",
+"text": "Al minuto tres, al reflejo se le borraron los ojos.",
+"say": "Al minuto tres, al reflejo se le borraron los ojos.",
+"cap1": "SE LE BORRARON",
+"cap2": "*LOS OJOS*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "min6",
+"voice": "n",
+"text": "Al seis, la cara del espejo ya no era la suya. Era la de una mujer mayor.",
+"say": "Al seis, la cara del espejo ya no era la suya. Era la de una mujer mayor.",
+"cap1": "YA NO",
+"cap2": "*ERA LA SUYA*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "min9",
+"voice": "n",
+"text": "Al nueve, le pedí que cerrara los ojos. Los cerró. El reflejo, no.",
+"say": "Al nueve, le pedí que cerrara los ojos. Los cerró. El reflejo, no.",
+"cap1": "EL REFLEJO",
+"cap2": "*NO*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "turn",
+"voice": "n",
+"text": "Le dije que parara. Lucía se giró hacia mí. El reflejo se quedó mirando a la cámara.",
+"say": "Le dije que parara. Lucía se giró hacia mí. El reflejo se quedó mirando a la cámara.",
+"cap1": "SE QUEDÓ",
+"cap2": "*MIRANDO*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dark",
+"voice": "n",
+"text": "Y se fue la luz.",
+"say": "Y se fue la luz.",
+"cap1": "SE FUE",
+"cap2": "*LA LUZ*",
+"pad": 1.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "knock",
+"voice": "n",
+"text": "En la oscuridad, alguien dio tres golpes en el cristal. Desde dentro.",
+"say": "En la oscuridad, alguien dio tres golpes en el cristal. Desde dentro.",
+"cap1": "DESDE",
+"cap2": "*DENTRO*",
+"pad": 1.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "light",
+"voice": "n",
+"text": "Cuando volvió la luz, Lucía me sonrió. Mi hermana nunca sonreía así.",
+"say": "Cuando volvió la luz, Lucía me sonrió. Mi hermana nunca sonreía así.",
+"cap1": "NUNCA SONREÍA",
+"cap2": "*ASÍ*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "left",
+"voice": "n",
+"text": "Desde esa noche, escribe al revés, como en un espejo. Y el lunar que tenía en la mejilla derecha ahora lo tiene en la izquierda.",
+"say": "Desde esa noche, escribe al revés, como en un espejo. Y el lunar que tenía en la mejilla derecha ahora lo tiene en la izquierda.",
+"cap1": "ESCRIBE",
+"cap2": "*AL REVÉS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "twist",
+"voice": "n",
+"text": "Mi madre dice que es la misma. Pero la que salió del baño era la del espejo.",
+"say": "Mi madre dice que es la misma. Pero la que salió del baño era la del espejo.",
+"cap1": "LA DEL",
+"cap2": "*ESPEJO*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "inside",
+"voice": "n",
+"text": "La de verdad se quedó dentro. Y lleva veintiocho años buscando otro espejo por donde salir.",
+"say": "La de verdad se quedó dentro. Y lleva veintiocho años buscando otro espejo por donde salir.",
+"cap1": "BUSCANDO",
+"cap2": "*OTRO ESPEJO*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "end",
+"voice": "n",
+"text": "Cuando acabe este vídeo, tu pantalla se va a quedar negra.",
+"say": "Cuando acabe este vídeo, tu pantalla se va a quedar negra.",
+"cap1": "TU PANTALLA",
+"cap2": "*SE QUEDA NEGRA*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "No te mires en ella.",
+"say": "No te mires en ella.",
+"cap1": "NO TE",
+"cap2": "*MIRES EN ELLA*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 6.2
+}
+]

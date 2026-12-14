@@ -1,0 +1,211 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "En el juego del ascensor hay una regla: nunca mires a la mujer de la quinta.",
+"say": "En el juego del ascensor hay una regla: nunca mires a la mujer de la quinta.",
+"cap1": "NUNCA MIRES",
+"cap2": "A LA MUJER *DE LA QUINTA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "lobby",
+"voice": "n",
+"text": "Lo jugué a las dos de la mañana, en el edificio vacío de mi oficina.",
+"say": "Lo jugué a las dos de la mañana, en el edificio vacío de mi oficina.",
+"cap1": "2:00 AM",
+"cap2": "*EDIFICIO VACÍO*",
+"pad": 0.35,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "seq",
+"voice": "n",
+"text": "Entré solo y pulsé la secuencia. Cuatro. Dos. Seis. Dos. Diez.",
+"say": "Entré solo y pulsé la secuencia. Cuatro. Dos. Seis. Dos. Diez.",
+"cap1": "4 · 2 · 6",
+"cap2": "*2 · 10*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "floors",
+"voice": "n",
+"text": "En cada planta, las puertas se abrían a un pasillo a oscuras.",
+"say": "En cada planta, las puertas se abrían a un pasillo a oscuras.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "five",
+"voice": "n",
+"text": "En la décima, pulsé el cinco.",
+"say": "En la décima, pulsé el cinco.",
+"cap1": "PULSÉ",
+"cap2": "*EL CINCO*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "enter",
+"voice": "n",
+"text": "Quinta planta. Y entró alguien.",
+"say": "Quinta planta. Y entró alguien.",
+"cap1": "Y ENTRÓ",
+"cap2": "*ALGUIEN*",
+"pad": 0.8,
+"fx": "stinger",
+"speed": 0.96
+},
+{
+"scene": "refl",
+"voice": "n",
+"text": "No la miré. Solo vi sus zapatos en el reflejo de la puerta.",
+"say": "No la miré. Solo vi sus zapatos en el reflejo de la puerta.",
+"cap1": "NO LA MIRÉ",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "up",
+"voice": "n",
+"text": "Pulsé el uno. Pero el ascensor empezó a subir.",
+"say": "Pulsé el uno. Pero el ascensor empezó a subir.",
+"cap1": "EMPEZÓ",
+"cap2": "*A SUBIR*",
+"pad": 0.2,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "count",
+"voice": "n",
+"text": "Seis. Siete. Ocho. Nueve. Diez.",
+"say": "Seis. Siete. Ocho. Nueve. Diez.",
+"cap1": "",
+"cap2": "",
+"pad": 0.5,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "ten",
+"voice": "n",
+"text": "Las puertas se abrieron a un pasillo rojo. Al fondo, una cruz encendida.",
+"say": "Las puertas se abrieron a un pasillo rojo. Al fondo, una cruz encendida.",
+"cap1": "UN PASILLO",
+"cap2": "*ROJO*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "again",
+"voice": "n",
+"text": "Sabía que no debía salir. Volví a pulsar la secuencia.",
+"say": "Sabía que no debía salir. Volví a pulsar la secuencia.",
+"cap1": "",
+"cap2": "",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "whisper",
+"voice": "n",
+"text": "Entonces ella habló, pegada a mi nuca.",
+"say": "Entonces ella habló, pegada a mi nuca.",
+"cap1": "",
+"cap2": "",
+"pad": 0.15,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "whisper",
+"voice": "w",
+"text": "¿No te bajas?",
+"say": "¿No te bajas?",
+"cap1": "¿NO TE",
+"cap2": "*BAJAS?*",
+"pad": 0.9,
+"fx": "hit",
+"speed": 1.0
+},
+{
+"scene": "down",
+"voice": "n",
+"text": "No contesté. Pulsé el uno. Y esta vez, bajamos.",
+"say": "No contesté. Pulsé el uno. Y esta vez, bajamos.",
+"cap1": "",
+"cap2": "",
+"pad": 0.6,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "cctv",
+"voice": "n",
+"text": "Al día siguiente, el vigilante me enseñó la grabación.",
+"say": "Al día siguiente, el vigilante me enseñó la grabación.",
+"cap1": "LA",
+"cap2": "*GRABACIÓN*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "cctv",
+"voice": "n",
+"text": "El ascensor no se movió en toda la noche.",
+"say": "El ascensor no se movió en toda la noche.",
+"cap1": "NO SE",
+"cap2": "*MOVIÓ*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "cctv",
+"voice": "n",
+"text": "Yo estaba ahí, pulsando botones durante veinte minutos.",
+"say": "Yo estaba ahí, pulsando botones durante veinte minutos.",
+"cap1": "20",
+"cap2": "*MINUTOS*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+},
+{
+"scene": "cctv2",
+"voice": "n",
+"text": "Y detrás de mí, quieta, había una mujer. Desde el principio.",
+"say": "Y detrás de mí, quieta, había una mujer. Desde el principio.",
+"cap1": "DESDE",
+"cap2": "*EL PRINCIPIO*",
+"pad": 0.6,
+"fx": "stinger",
+"speed": 0.96
+},
+{
+"scene": "face",
+"voice": "n",
+"text": "En el último fotograma, levanta la cabeza… y mira a la cámara.",
+"say": "En el último fotograma, levanta la cabeza... y mira a la cámara.",
+"cap1": "",
+"cap2": "*MIRA A LA CÁMARA*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.96
+}
+]

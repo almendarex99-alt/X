@@ -1,0 +1,92 @@
+[
+{
+"scene": "exit1",
+"text": "Si en el Nivel 1 caminas lo bastante lejos, empiezan a aparecer tuberías y diales en las paredes. Ya estás en el Nivel 2.",
+"say": "Si en el Nivel uno caminas lo bastante lejos, empiezan a aparecer tuberías y diales en las paredes. Ya estás en el Nivel dos.",
+"cap1": "ASÍ SE ENTRA",
+"cap2": "AL *NIVEL 2*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "tunnel",
+"text": "Los Pasillos de Servicio Abandonados: túneles estrechos de hormigón gastado o ladrillo marrón y negro.",
+"say": "Los Pasillos de Servicio Abandonados: túneles estrechos de hormigón gastado o ladrillo marrón y negro.",
+"cap1": "PASILLOS DE",
+"cap2": "*SERVICIO*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "turn",
+"text": "Siguen un patrón: giran en ángulos de 45 grados, y sus tramos miden múltiplos de unos cinco metros.",
+"say": "Siguen un patrón: giran en ángulos de cuarenta y cinco grados, y sus tramos miden múltiplos de unos cinco metros.",
+"cap1": "GIROS DE",
+"cap2": "*45 GRADOS*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "chalk",
+"text": "Las paredes parecen de tiza: si las tocas, te dejan polvo en la mano.",
+"say": "Las paredes parecen de tiza: si las tocas, te dejan polvo en la mano.",
+"cap1": "PAREDES",
+"cap2": "DE *TIZA*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "machines",
+"text": "Hay máquinas del suelo al techo que casi nunca funcionan, pero zumban. Y tuberías que llevan líquidos, electricidad y gases.",
+"say": "Hay máquinas del suelo al techo que casi nunca funcionan, pero zumban. Y tuberías que llevan líquidos, electricidad y gases.",
+"cap1": "MÁQUINAS",
+"cap2": "QUE *ZUMBAN*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "series",
+"text": "Las luces están conectadas en serie: si se rompe una sola, toda la zona se queda a oscuras.",
+"say": "Las luces están conectadas en serie: si se rompe una sola, toda la zona se queda a oscuras.",
+"cap1": "SI SE ROMPE UNA",
+"cap2": "*SE APAGAN TODAS*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "series2",
+"text": "Puede pasar por accidente, por sabotaje… o porque algo lo ha roto.",
+"say": "Puede pasar por accidente, por sabotaje... o porque algo lo ha roto.",
+"cap1": "O PORQUE",
+"cap2": "*ALGO LO ROMPIÓ*",
+"fx": "stinger",
+"speed": 0.93
+},
+{
+"scene": "window",
+"text": "Al final de algunos pasillos hay ventanas. No te acerques: se consideran un peligro.",
+"say": "Al final de algunos pasillos hay ventanas. No te acerques: se consideran un peligro.",
+"cap1": "VENTANAS",
+"cap2": "*NO TE ACERQUES*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "doors",
+"text": "Y si ves puertas tapiadas y llenas de carteles, hazles caso: llevan al Nivel 3.",
+"say": "Y si ves puertas tapiadas y llenas de carteles, hazles caso: llevan al Nivel tres.",
+"cap1": "PUERTAS",
+"cap2": "*TAPIADAS*",
+"fx": "",
+"speed": 0.93
+},
+{
+"scene": "doors",
+"text": "Basado en la wiki de las Backrooms, con licencia Creative Commons. ¿Abrirías esa puerta? Coméntalo.",
+"say": "Basado en la wiki de las Backrooms, con licencia Creative Commons. ¿Abrirías esa puerta? Coméntalo.",
+"cap1": "¿LA",
+"cap2": "*ABRIRÍAS*?",
+"fx": "",
+"speed": 0.93
+}
+]

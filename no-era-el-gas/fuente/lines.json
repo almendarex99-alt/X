@@ -1,0 +1,168 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esta es la cámara de mi estudio, anoche. Ese aparato de la pared mide el monóxido de carbono. Marca cero. Así que esta vez no es el gas.",
+"say": "Esta es la cámara de mi estudio, anoche. Ese aparato de la pared mide el monóxido de carbono. Marca cero. Así que esta vez no es el gas.",
+"cap1": "ESTA VEZ",
+"cap2": "*NO ES EL GAS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Pasó de verdad. En mil novecientos veintiuno, un médico publicó el caso de una familia que oía pasos de noche, se despertaba con dolor de cabeza y veía gente que no estaba.",
+"say": "Pasó de verdad. En mil novecientos veintiuno, un médico publicó el caso de una familia que oía pasos de noche, se despertaba con dolor de cabeza y veía gente que no estaba.",
+"cap1": "VEÍAN GENTE",
+"cap2": "*QUE NO ESTABA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Era la caldera. Llenaba la casa de monóxido de carbono, un gas que no se ve ni se huele. Cuando la arreglaron, los fantasmas se fueron.",
+"say": "Era la caldera. Llenaba la casa de monóxido de carbono, un gas que no se ve ni se huele. Cuando la arreglaron, los fantasmas se fueron.",
+"cap1": "ERA",
+"cap2": "*LA CALDERA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "setup",
+"voice": "n",
+"text": "Yo me mudé en octubre a un estudio viejo de Burgos. La cama, a dos metros de una caldera de gas de los ochenta.",
+"say": "Yo me mudé en octubre a un estudio viejo de Burgos. La cama, a dos metros de una caldera de gas de los ochenta.",
+"cap1": "UNA CALDERA",
+"cap2": "*DE LOS OCHENTA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "cam",
+"voice": "n",
+"text": "De noche oía pasos alrededor de la cama. Puse una cámara que avisa si algo se mueve. Nunca avisó.",
+"say": "De noche oía pasos alrededor de la cama. Puse una cámara que avisa si algo se mueve. Nunca avisó.",
+"cap1": "NUNCA",
+"cap2": "*AVISÓ*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "dolor",
+"voice": "n",
+"text": "Me despertaba con la cabeza a punto de estallar. Una noche abrí los ojos, y vi a una señora mayor, de pie junto a mi cama.",
+"say": "Me despertaba con la cabeza a punto de estallar. Una noche abrí los ojos, y vi a una señora mayor, de pie junto a mi cama.",
+"cap1": "DE PIE",
+"cap2": "*JUNTO A MI CAMA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "detector",
+"voice": "n",
+"text": "Compré un detector de monóxido. Nada más enchufarlo, empezó a pitar. La salida de humos de la caldera estaba atascada.",
+"say": "Compré un detector de monóxido. Nada más enchufarlo, empezó a pitar. La salida de humos de la caldera estaba atascada.",
+"cap1": "EMPEZÓ",
+"cap2": "*A PITAR*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "arreglo",
+"voice": "n",
+"text": "Me cambiaron la caldera. Se me quitó el dolor de cabeza, y dejé de verla. Igual que aquella familia.",
+"say": "Me cambiaron la caldera. Se me quitó el dolor de cabeza, y dejé de verla. Igual que aquella familia.",
+"cap1": "DEJÉ",
+"cap2": "*DE VERLA*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "hoy",
+"voice": "n",
+"text": "Esta mañana me he despertado otra vez con la cabeza a punto de estallar. Y el detector, desenchufado.",
+"say": "Esta mañana me he despertado otra vez con la cabeza a punto de estallar. Y el detector, desenchufado.",
+"cap1": "EL DETECTOR",
+"cap2": "*DESENCHUFADO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "tarjeta",
+"voice": "n",
+"text": "He mirado la tarjeta de la cámara. Solo avisa si detecta calor. Y ella no da calor.",
+"say": "He mirado la tarjeta de la cámara. Solo avisa si detecta calor. Y ella no da calor.",
+"cap1": "ELLA",
+"cap2": "*NO DA CALOR*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "noches",
+"voice": "n",
+"text": "Sale todas las noches, de pie junto a mi cama. También después de cambiar la caldera.",
+"say": "Sale todas las noches, de pie junto a mi cama. También después de cambiar la caldera.",
+"cap1": "TODAS",
+"cap2": "*LAS NOCHES*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "giro",
+"voice": "n",
+"text": "El gas no me hacía ver cosas. Era lo único que me dejaba verla.",
+"say": "El gas no me hacía ver cosas. Era lo único que me dejaba verla.",
+"cap1": "ME DEJABA",
+"cap2": "*VERLA*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "anoche",
+"voice": "n",
+"text": "Anoche, a las tres y doce, desenchufó el detector, soltó el tubo de la caldera, y se sentó en mi cama. A esperar.",
+"say": "Anoche, a las tres y doce, desenchufó el detector, soltó el tubo de la caldera, y se sentó en mi cama. A esperar.",
+"cap1": "A",
+"cap2": "*ESPERAR*",
+"pad": 0.7,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "ahora",
+"voice": "n",
+"text": "Ahora mismo, mientras te hablo, la estoy viendo. Y no me puedo levantar.",
+"say": "Ahora mismo, mientras te hablo, la estoy viendo. Y no me puedo levantar.",
+"cap1": "LA ESTOY",
+"cap2": "*VIENDO*",
+"pad": 0.8,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Si tienes un detector de monóxido, mira esta noche si sigue enchufado.",
+"say": "Si tienes un detector de monóxido, mira esta noche si sigue enchufado.",
+"cap1": "MIRA SI SIGUE",
+"cap2": "*ENCHUFADO*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 7.2
+}
+]

@@ -1,0 +1,157 @@
+[
+{
+"scene": "hook",
+"voice": "n",
+"text": "Esto lo grabó anoche la cámara de mi corral. Cada noche baja algo a beber de la misma oveja. Y ella no se despierta.",
+"say": "Esto lo grabó anoche la cámara de mi corral. Cada noche baja algo a beber de la misma oveja. Y ella no se despierta.",
+"cap1": "NO SE",
+"cap2": "*DESPIERTA*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "empezo",
+"voice": "n",
+"text": "Empezó hace tres semanas. Una oveja amanecía cada día con el cuello empapado de sangre.",
+"say": "Empezó hace tres semanas. Una oveja amanecía cada día con el cuello empapado de sangre.",
+"cap1": "EL CUELLO",
+"cap2": "*EMPAPADO*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "vet",
+"voice": "n",
+"text": "El veterinario le encontró dos cortes pequeños. Y una sangre que no coagulaba.",
+"say": "El veterinario le encontró dos cortes pequeños. Y una sangre que no coagulaba.",
+"cap1": "NO",
+"cap2": "*COAGULABA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real1",
+"voice": "n",
+"text": "Solo hay un animal que hace eso: el murciélago vampiro. Se acerca andando mientras duermes, te hace un corte y te lame la sangre.",
+"say": "Solo hay un animal que hace eso: el murciélago vampiro. Se acerca andando mientras duermes, te hace un corte y te lame la sangre.",
+"cap1": "TE LAME",
+"cap2": "*LA SANGRE*",
+"pad": 0.3,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "real2",
+"voice": "n",
+"text": "Su saliva no deja que la sangre coagule: la herida sangra durante horas. Y vuelve a por la misma víctima, noche tras noche.",
+"say": "Su saliva no deja que la sangre coagule: la herida sangra durante horas. Y vuelve a por la misma víctima, noche tras noche.",
+"cap1": "NOCHE",
+"cap2": "*TRAS NOCHE*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "brasil",
+"voice": "n",
+"text": "En dos mil cinco, en un pueblo de Brasil que se quedó sin luz, mordieron a cincuenta y siete personas en mes y medio.",
+"say": "En dos mil cinco, en un pueblo de Brasil que se quedó sin luz, mordieron a cincuenta y siete personas en mes y medio.",
+"cap1": "57",
+"cap2": "*PERSONAS*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "camara",
+"voice": "n",
+"text": "Pero los vampiros solo viven en América, y esto es Soria. Así que puse esta cámara.",
+"say": "Pero los vampiros solo viven en América, y esto es Soria. Así que puse esta cámara.",
+"cap1": "Y ESTO",
+"cap2": "*ES SORIA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "lovi",
+"voice": "n",
+"text": "La tercera noche lo vi bajar. No es un murciélago. Es más grande que un perro, y viene andando.",
+"say": "La tercera noche lo vi bajar. No es un murciélago. Es más grande que un perro, y viene andando.",
+"cap1": "NO ES UN",
+"cap2": "*MURCIÉLAGO*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "murio",
+"voice": "n",
+"text": "La oveja aguantó once noches. Al día siguiente, empezó con otra.",
+"say": "La oveja aguantó once noches. Al día siguiente, empezó con otra.",
+"cap1": "ONCE",
+"cap2": "*NOCHES*",
+"pad": 0.6,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "mancha",
+"voice": "n",
+"text": "¿Ves esa mancha de la esquina? Sale en todas las imágenes. Creía que era la lente, que estaba sucia.",
+"say": "¿Ves esa mancha de la esquina? Sale en todas las imágenes. Creía que era la lente, que estaba sucia.",
+"cap1": "LA MANCHA",
+"cap2": "*DE LA ESQUINA*",
+"pad": 0.4,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "limpiar",
+"voice": "n",
+"text": "Ayer fui a limpiarla. La mancha no estaba en la lente.",
+"say": "Ayer fui a limpiarla. La mancha no estaba en la lente.",
+"cap1": "NO ESTABA",
+"cap2": "*EN LA LENTE*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "calor",
+"voice": "n",
+"text": "Los vampiros encuentran la sangre por el calor. Y esta cámara, con los infrarrojos, está caliente toda la noche.",
+"say": "Los vampiros encuentran la sangre por el calor. Y esta cámara, con los infrarrojos, está caliente toda la noche.",
+"cap1": "BUSCAN",
+"cap2": "*EL CALOR*",
+"pad": 0.5,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "ahora",
+"voice": "n",
+"text": "Lleva todo este tiempo colgado al lado de la cámara. Esto es en directo. Y la mancha no está.",
+"say": "Lleva todo este tiempo colgado al lado de la cámara. Esto es en directo. Y la mancha no está.",
+"cap1": "LA MANCHA",
+"cap2": "*NO ESTÁ*",
+"pad": 0.9,
+"fx": "",
+"speed": 0.97
+},
+{
+"scene": "last",
+"voice": "n",
+"text": "Si tienes una cámara de infrarrojos en casa, mira la esquina de la imagen.",
+"say": "Si tienes una cámara de infrarrojos en casa, mira la esquina de la imagen.",
+"cap1": "MIRA",
+"cap2": "*LA ESQUINA*",
+"pad": 0,
+"fx": "",
+"speed": 0.97,
+"tail": 7.6
+}
+]
